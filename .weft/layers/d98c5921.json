@@ -1,0 +1,23 @@
+{
+  "id": "d98c5921",
+  "name": "Mobile Account Footer",
+  "tag": "footer",
+  "parentId": "4314ce25",
+  "children": [
+    "d2b5a61e",
+    "bad3beac"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

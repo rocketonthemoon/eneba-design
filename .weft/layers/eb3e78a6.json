@@ -7,6 +7,9 @@
     "614d06f4"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k79",
+  "componentRootId": "12b07af6",
   "styles": {
     "borderTop": "1px solid var(--color-border-subtle)",
     "paddingTop": "var(--space-10)",

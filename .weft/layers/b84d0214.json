@@ -5,6 +5,9 @@
   "parentId": "747ffdbe",
   "children": [],
   "text": "€16.81",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k7",
+  "componentRootId": "34c0ce76",
   "styles": {
     "fontSize": "var(--fs-30)",
     "fontWeight": "800",

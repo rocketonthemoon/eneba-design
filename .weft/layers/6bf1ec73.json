@@ -1,0 +1,17 @@
+{
+  "id": "6bf1ec73",
+  "name": "Copyright © 2026 Eneba. All R…",
+  "tag": "span",
+  "parentId": "a657bc14",
+  "children": [],
+  "text": "Copyright © 2026 Eneba. All Rights Reserved.",
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "k2",
+  "componentRootId": "a657bc14",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)",
+    "textAlign": "center"
+  },
+  "attrs": {}
+}

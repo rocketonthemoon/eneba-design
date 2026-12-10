@@ -5,6 +5,9 @@
   "parentId": "e6e6094b",
   "children": [],
   "text": "Order summary",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k1",
+  "componentRootId": "e6e6094b",
   "styles": {
     "fontSize": "var(--fs-18)",
     "fontWeight": "800",

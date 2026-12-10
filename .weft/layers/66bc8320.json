@@ -5,6 +5,9 @@
   "parentId": "5cbee0a4",
   "children": [],
   "text": "VISA",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k14",
+  "componentRootId": "f7263e9b",
   "styles": {
     "fontSize": "var(--fs-16)",
     "fontWeight": "800",

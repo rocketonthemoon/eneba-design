@@ -9,6 +9,9 @@
     "c525153d"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k5",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "display": "flex",
     "alignItems": "center",

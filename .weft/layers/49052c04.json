@@ -5,6 +5,9 @@
   "parentId": "a12851ee",
   "children": [],
   "text": "€35.10",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k13",
+  "componentRootId": "9800fa22",
   "styles": {
     "fontSize": "var(--fs-18)",
     "fontWeight": "800",

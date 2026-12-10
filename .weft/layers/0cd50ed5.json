@@ -5,6 +5,9 @@
   "parentId": "720c123b",
   "children": [],
   "text": "OUT-OF-STOCK MODAL",
+  "componentId": "eneba-out-of-stock-modal",
+  "componentKey": "k1",
+  "componentRootId": "720c123b",
   "styles": {
     "fontSize": "var(--fs-11)",
     "fontWeight": "800",

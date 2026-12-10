@@ -5,6 +5,9 @@
   "parentId": "34b1f426",
   "children": [],
   "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k27",
+  "componentRootId": "cc23e0c7",
   "styles": {},
   "attrs": {
     "d": "M3 4h2l2.4 10.5a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6.5",

@@ -5,6 +5,9 @@
   "parentId": "5240e955",
   "children": [],
   "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k10",
+  "componentRootId": "f7263e9b",
   "styles": {},
   "attrs": {
     "fill": "#1f9175",

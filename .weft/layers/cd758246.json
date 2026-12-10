@@ -5,6 +5,9 @@
   "parentId": "b1afddd4",
   "children": [],
   "text": "Trust score 100/100",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k13",
+  "componentRootId": "3c98b097",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-secondary)"

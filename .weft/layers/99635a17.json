@@ -5,6 +5,9 @@
   "parentId": "81e0e446",
   "children": [],
   "text": "Enter your email",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k73",
+  "componentRootId": "12b07af6",
   "styles": {
     "width": "290px",
     "height": "38px",

@@ -5,6 +5,9 @@
   "parentId": "c0fe1633",
   "children": [],
   "text": "Best cashback",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k11",
+  "componentRootId": "34c0ce76",
   "styles": {
     "border": "1px solid var(--color-lime)",
     "borderRadius": "var(--radius-pill)",

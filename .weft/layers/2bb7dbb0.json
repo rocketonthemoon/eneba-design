@@ -8,6 +8,9 @@
   "classes": [
     "eneba-btn-primary"
   ],
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k14",
+  "componentRootId": "9800fa22",
   "styles": {},
   "attrs": {
     "type": "button"

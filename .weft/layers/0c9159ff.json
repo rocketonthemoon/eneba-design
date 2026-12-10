@@ -8,6 +8,8 @@
     "25addc80"
   ],
   "text": "",
+  "componentId": "eneba-important-notice",
+  "componentKey": "root",
   "styles": {
     "border": "1px solid var(--color-yellow)",
     "backgroundColor": "var(--color-bg-section-alt)",

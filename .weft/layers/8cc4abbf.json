@@ -5,6 +5,9 @@
   "parentId": "3c05023e",
   "children": [],
   "text": "+",
+  "componentId": "eneba-cart-item",
+  "componentKey": "k11",
+  "componentRootId": "8d15a5a7",
   "styles": {
     "width": "30px",
     "height": "32px",

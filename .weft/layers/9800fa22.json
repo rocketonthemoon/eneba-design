@@ -10,6 +10,8 @@
     "2bb7dbb0"
   ],
   "text": "",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "root",
   "styles": {
     "backgroundColor": "var(--color-bg-tile)",
     "boxShadow": "var(--shadow-dropdown)",

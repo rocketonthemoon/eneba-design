@@ -8,6 +8,9 @@
     "3f36db36"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k48",
+  "componentRootId": "12b07af6",
   "styles": {
     "display": "flex",
     "alignItems": "center",

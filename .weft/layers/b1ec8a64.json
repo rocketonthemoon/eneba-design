@@ -8,6 +8,9 @@
     "e0c51730"
   ],
   "text": "",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k7",
+  "componentRootId": "9800fa22",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

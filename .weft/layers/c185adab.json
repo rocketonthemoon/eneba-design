@@ -5,6 +5,9 @@
   "parentId": "b121aaeb",
   "children": [],
   "text": "€29.99",
+  "componentId": "eneba-cart-item",
+  "componentKey": "k13",
+  "componentRootId": "8d15a5a7",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-muted)",

@@ -8,6 +8,9 @@
     "159f4a59"
   ],
   "text": "",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k1",
+  "componentRootId": "3e50d6ad",
   "styles": {
     "display": "flex",
     "alignItems": "center",

@@ -13,6 +13,8 @@
     "64737753"
   ],
   "text": "",
+  "componentId": "eneba-categories-drawer",
+  "componentKey": "root",
   "styles": {
     "width": "300px",
     "backgroundColor": "var(--color-bg-primary)",

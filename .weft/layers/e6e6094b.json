@@ -11,6 +11,8 @@
     "a301b87a"
   ],
   "text": "",
+  "componentId": "eneba-order-summary",
+  "componentKey": "root",
   "styles": {
     "width": "376px",
     "backgroundColor": "var(--color-bg-tile)",

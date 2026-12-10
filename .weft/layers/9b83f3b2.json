@@ -5,6 +5,9 @@
   "parentId": "8cb27d9d",
   "children": [],
   "text": "Trusted Payment Methods",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k3",
+  "componentRootId": "3c98b097",
   "styles": {
     "fontSize": "var(--fs-12)",
     "color": "var(--color-text-secondary)"

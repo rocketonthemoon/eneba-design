@@ -8,6 +8,9 @@
     "cd758246"
   ],
   "text": "",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k11",
+  "componentRootId": "3c98b097",
   "styles": {
     "borderTop": "1px solid var(--color-border-subtle)",
     "paddingTop": "var(--space-6)",

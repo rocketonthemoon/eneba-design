@@ -5,6 +5,9 @@
   "parentId": "8f8f8cb1",
   "children": [],
   "text": "You can unsubscribe at any time. Visit Privacy notice for more information",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k75",
+  "componentRootId": "12b07af6",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-muted)"

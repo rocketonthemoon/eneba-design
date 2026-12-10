@@ -8,6 +8,9 @@
     "12ad5b00"
   ],
   "text": "",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k9",
+  "componentRootId": "e6e6094b",
   "styles": {
     "display": "flex",
     "justifyContent": "space-between",

@@ -5,6 +5,9 @@
   "parentId": "3ae87dac",
   "children": [],
   "text": "€35.10",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k14",
+  "componentRootId": "e6e6094b",
   "styles": {
     "fontSize": "var(--fs-26)",
     "fontWeight": "800",

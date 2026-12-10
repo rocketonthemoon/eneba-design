@@ -5,6 +5,9 @@
   "parentId": "e705a54e",
   "children": [],
   "text": "Cart",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k12",
+  "componentRootId": "3e50d6ad",
   "styles": {
     "fontSize": "var(--fs-16)",
     "fontWeight": "800",

@@ -1,0 +1,20 @@
+{
+  "id": "625041e8",
+  "name": "PDP Footer",
+  "tag": "footer",
+  "parentId": "4c1eb0d3",
+  "children": [
+    "fffd867f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-compact",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

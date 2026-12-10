@@ -5,6 +5,9 @@
   "parentId": "25addc80",
   "children": [],
   "text": "Microsoft account is required in order to activate the code. Code can be redeemed on Microsoft or Official Minecraft website.",
+  "componentId": "eneba-important-notice",
+  "componentKey": "k6",
+  "componentRootId": "0c9159ff",
   "styles": {
     "fontSize": "var(--fs-12)",
     "lineHeight": "18px",

@@ -8,6 +8,9 @@
   "classes": [
     "eneba-card-discount"
   ],
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k5",
+  "componentRootId": "34c0ce76",
   "styles": {},
   "attrs": {}
 }

@@ -5,6 +5,9 @@
   "parentId": "237d8671",
   "children": [],
   "text": "Game",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k24",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "color": "var(--color-text)",
     "fontWeight": "800"

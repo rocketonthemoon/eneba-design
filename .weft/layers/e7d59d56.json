@@ -5,6 +5,9 @@
   "parentId": "a98811a4",
   "children": [],
   "text": "Got a discount code?",
+  "componentId": "eneba-promo-box",
+  "componentKey": "k1",
+  "componentRootId": "a98811a4",
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

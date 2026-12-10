@@ -5,6 +5,9 @@
   "parentId": "0193bd90",
   "children": [],
   "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k15",
+  "componentRootId": "15304f34",
   "styles": {},
   "attrs": {
     "d": "M12 20.5s-7.5-4.7-9.2-9.2C1.6 8 3.4 4.5 6.8 4.5c2 0 3.6 1 5.2 2.9 1.6-1.9 3.2-2.9 5.2-2.9 3.4 0 5.2 3.5 4 6.8-1.7 4.5-9.2 9.2-9.2 9.2z",

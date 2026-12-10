@@ -5,6 +5,9 @@
   "parentId": "b1afddd4",
   "children": [],
   "text": "SCAMADVISER",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k12",
+  "componentRootId": "3c98b097",
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

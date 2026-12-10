@@ -10,6 +10,8 @@
     "63c7b31e"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "root",
   "styles": {
     "width": "220px",
     "backgroundColor": "var(--color-bg-section-alt)",

@@ -1,0 +1,17 @@
+{
+  "id": "2825ed05",
+  "name": "Shopping on Eneba is risk-fre…",
+  "tag": "span",
+  "parentId": "fffd867f",
+  "children": [],
+  "text": "Shopping on Eneba is risk-free \u0026 easy! ",
+  "componentId": "eneba-footer-compact",
+  "componentKey": "k2",
+  "componentRootId": "625041e8",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

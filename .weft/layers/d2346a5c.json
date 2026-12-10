@@ -5,6 +5,9 @@
   "parentId": "81808cbe",
   "children": [],
   "text": "",
+  "componentId": "eneba-auth-card",
+  "componentKey": "k16",
+  "componentRootId": "e29c9bb2",
   "styles": {
     "flex": "1",
     "height": "1px",

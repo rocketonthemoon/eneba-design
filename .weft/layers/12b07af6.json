@@ -10,6 +10,8 @@
   "classes": [
     "eneba-footer"
   ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "root",
   "styles": {},
   "attrs": {}
 }

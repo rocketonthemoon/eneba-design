@@ -8,6 +8,9 @@
   "classes": [
     "eneba-card-from"
   ],
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k4",
+  "componentRootId": "34c0ce76",
   "styles": {
     "textDecoration": "line-through",
     "color": "var(--color-text-secondary)"

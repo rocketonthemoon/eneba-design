@@ -8,6 +8,9 @@
   "classes": [
     "eneba-card-cashback-text"
   ],
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k12",
+  "componentRootId": "15304f34",
   "styles": {},
   "attrs": {}
 }

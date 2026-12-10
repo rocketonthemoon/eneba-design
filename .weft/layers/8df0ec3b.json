@@ -8,6 +8,9 @@
   "classes": [
     "eneba-btn-primary"
   ],
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k16",
+  "componentRootId": "34c0ce76",
   "styles": {
     "flex": "1",
     "height": "38px"

@@ -10,6 +10,9 @@
   "classes": [
     "eneba-card-platform"
   ],
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k3",
+  "componentRootId": "15304f34",
   "styles": {},
   "attrs": {}
 }

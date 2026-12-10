@@ -1,0 +1,23 @@
+{
+  "id": "d8c08481",
+  "name": "Mobile Step 3 Footer",
+  "tag": "footer",
+  "parentId": "9609a8bb",
+  "children": [
+    "451a4ec9",
+    "17c5119c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

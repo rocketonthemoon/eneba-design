@@ -10,6 +10,9 @@
     "e04a4454"
   ],
   "text": "",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k2",
+  "componentRootId": "34c0ce76",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

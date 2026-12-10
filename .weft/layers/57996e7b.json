@@ -5,6 +5,9 @@
   "parentId": "8cb27d9d",
   "children": [],
   "text": "Safe Checkout Guaranteed",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k2",
+  "componentRootId": "3c98b097",
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

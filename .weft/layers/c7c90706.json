@@ -5,6 +5,9 @@
   "parentId": "66abaae3",
   "children": [],
   "text": "Copyright © 2026 Eneba. All Rights Reserved.",
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "k2",
+  "componentRootId": "66abaae3",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-muted)",

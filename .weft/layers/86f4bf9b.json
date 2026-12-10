@@ -5,6 +5,9 @@
   "parentId": "3ae87dac",
   "children": [],
   "text": "Subtotal",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k13",
+  "componentRootId": "e6e6094b",
   "styles": {
     "fontSize": "var(--fs-16)",
     "fontWeight": "800",

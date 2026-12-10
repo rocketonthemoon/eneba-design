@@ -8,6 +8,9 @@
   "classes": [
     "eneba-btn-outline"
   ],
+  "componentId": "eneba-auth-card",
+  "componentKey": "k14",
+  "componentRootId": "e29c9bb2",
   "styles": {
     "flex": "1",
     "height": "40px",

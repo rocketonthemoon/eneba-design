@@ -8,6 +8,9 @@
   "classes": [
     "eneba-btn-outline"
   ],
+  "componentId": "eneba-out-of-stock-modal",
+  "componentKey": "k3",
+  "componentRootId": "720c123b",
   "styles": {},
   "attrs": {
     "type": "button"

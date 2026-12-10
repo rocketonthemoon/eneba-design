@@ -5,6 +5,9 @@
   "parentId": "34c0ce76",
   "children": [],
   "text": "+22 offers from €15.27",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k22",
+  "componentRootId": "34c0ce76",
   "styles": {
     "borderTop": "1px solid var(--color-border-subtle)",
     "paddingTop": "var(--space-6)",

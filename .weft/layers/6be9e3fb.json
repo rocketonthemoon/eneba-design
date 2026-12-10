@@ -5,6 +5,9 @@
   "parentId": "d1aa1a6e",
   "children": [],
   "text": "Discount",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k7",
+  "componentRootId": "e6e6094b",
   "styles": {},
   "attrs": {}
 }

@@ -9,6 +9,9 @@
     "3c1e9ff5"
   ],
   "text": "",
+  "componentId": "eneba-auth-card",
+  "componentKey": "k15",
+  "componentRootId": "e29c9bb2",
   "styles": {
     "display": "flex",
     "alignItems": "center",

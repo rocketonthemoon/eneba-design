@@ -11,6 +11,8 @@
     "4ea1bfea"
   ],
   "text": "",
+  "componentId": "eneba-auth-card",
+  "componentKey": "root",
   "styles": {
     "width": "380px",
     "backgroundColor": "var(--color-bg-primary)",

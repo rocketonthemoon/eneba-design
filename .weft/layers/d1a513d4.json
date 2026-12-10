@@ -8,6 +8,9 @@
     "52d1e387"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k2",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "display": "flex",
     "justifyContent": "space-between",

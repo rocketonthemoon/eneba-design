@@ -8,6 +8,9 @@
   "classes": [
     "eneba-footer-link"
   ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k6",
+  "componentRootId": "12b07af6",
   "styles": {},
   "attrs": {
     "href": "#"

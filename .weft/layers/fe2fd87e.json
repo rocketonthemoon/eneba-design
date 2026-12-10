@@ -5,6 +5,9 @@
   "parentId": "abb8836e",
   "children": [],
   "text": "-",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k7",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "color": "var(--color-text-muted)"
   },

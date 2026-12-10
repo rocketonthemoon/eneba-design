@@ -5,6 +5,9 @@
   "parentId": "bdf87547",
   "children": [],
   "text": "Shopping on Eneba is risk-free \u0026 easy! ",
+  "componentId": "eneba-footer-compact",
+  "componentKey": "k2",
+  "componentRootId": "943c388a",
   "styles": {
     "fontSize": "var(--fs-14)",
     "fontWeight": "800",

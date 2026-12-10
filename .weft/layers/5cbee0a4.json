@@ -13,6 +13,9 @@
     "b7c41191"
   ],
   "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k1",
+  "componentRootId": "f7263e9b",
   "styles": {
     "width": "1240px",
     "marginLeft": "auto",

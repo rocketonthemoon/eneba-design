@@ -5,6 +5,9 @@
   "parentId": "486ecba6",
   "children": [],
   "text": "Apple Pay",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k8",
+  "componentRootId": "3c98b097",
   "styles": {
     "backgroundColor": "var(--color-bg-white)",
     "color": "#111827",

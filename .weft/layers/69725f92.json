@@ -8,6 +8,9 @@
     "ea24be10"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k52",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "display": "flex",
     "justifyContent": "space-between"

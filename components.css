@@ -2572,6 +2572,11 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-2);
 }
 
+.frame-20 {
+  gap: var(--space-6);
+  align-items: center;
+}
+
 .product-detail-mobile-390px {
   position: relative;
   width: 390px;
@@ -2805,6 +2810,14 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   padding: var(--space-10);
 }
 
+.shopping-on-eneba-is-risk-fre {
+  font-size: var(--fs-12);
+  font-weight: 800;
+  color: var(--color-text);
+  text-align: center;
+  margin-bottom: var(--space-3);
+}
+
 .copyright-2026-eneba-all-r-2 {
   font-size: var(--fs-11);
   color: var(--color-text-muted);
@@ -2843,7 +2856,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   height: 42px;
 }
 
-.frame-20 {
+.frame-21 {
   width: 110px;
   height: 1px;
   background-color: var(--color-border-subtle);
@@ -3025,11 +3038,6 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: #003087;
   font-size: var(--fs-14);
   font-weight: 800;
-}
-
-.frame-21 {
-  gap: var(--space-6);
-  align-items: center;
 }
 
 .layer-1-2 {
@@ -3236,14 +3244,6 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-12);
   color: var(--color-cashback);
   font-weight: 800;
-}
-
-.shopping-on-eneba-is-risk-fre {
-  font-size: var(--fs-12);
-  font-weight: 800;
-  color: var(--color-text);
-  text-align: center;
-  margin-bottom: var(--space-3);
 }
 
 .column-30 {
@@ -3969,12 +3969,6 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 100px;
   height: 36px;
   font-size: var(--fs-13);
-}
-
-.link-12 {
-  width: 44px;
-  height: 44px;
-  color: var(--color-yellow);
 }
 
 .column-42 {

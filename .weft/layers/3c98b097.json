@@ -8,6 +8,8 @@
     "b1afddd4"
   ],
   "text": "",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "root",
   "styles": {
     "width": "350px",
     "backgroundColor": "var(--color-bg-section-alt)",

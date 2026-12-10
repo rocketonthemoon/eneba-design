@@ -5,6 +5,9 @@
   "parentId": "3e50d6ad",
   "children": [],
   "text": "Step 1 of 3",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k13",
+  "componentRootId": "3e50d6ad",
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

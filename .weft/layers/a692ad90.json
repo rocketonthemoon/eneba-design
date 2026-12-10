@@ -5,6 +5,9 @@
   "parentId": "b1ec8a64",
   "children": [],
   "text": "Minecraft (PC) Key",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k8",
+  "componentRootId": "9800fa22",
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

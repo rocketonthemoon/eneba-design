@@ -5,6 +5,9 @@
   "parentId": "d6c37019",
   "children": [],
   "text": "✕",
+  "componentId": "eneba-categories-drawer",
+  "componentKey": "k13",
+  "componentRootId": "37fc2bd0",
   "styles": {
     "fontSize": "var(--fs-16)",
     "fontWeight": "800",

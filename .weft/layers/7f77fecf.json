@@ -1,0 +1,27 @@
+{
+  "id": "7f77fecf",
+  "name": "Mobile PDP Header",
+  "tag": "header",
+  "parentId": "071011f7",
+  "children": [
+    "da0594c0",
+    "ccc27f61"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

@@ -8,6 +8,9 @@
     "cc2d13fb"
   ],
   "text": "",
+  "componentId": "eneba-promo-box",
+  "componentKey": "k2",
+  "componentRootId": "a98811a4",
   "styles": {
     "display": "flex",
     "alignItems": "center",

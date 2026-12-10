@@ -8,6 +8,9 @@
     "7563ed6c"
   ],
   "text": "",
+  "componentId": "eneba-important-notice",
+  "componentKey": "k4",
+  "componentRootId": "0c9159ff",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

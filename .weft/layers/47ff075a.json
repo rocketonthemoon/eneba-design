@@ -1,0 +1,20 @@
+{
+  "id": "47ff075a",
+  "name": "Payment Footer",
+  "tag": "footer",
+  "parentId": "108712d5",
+  "children": [
+    "dada76ef"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-compact",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

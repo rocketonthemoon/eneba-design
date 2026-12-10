@@ -1,0 +1,20 @@
+{
+  "id": "6d228da8",
+  "name": "Step 1 of 3",
+  "tag": "span",
+  "parentId": "79a64d42",
+  "children": [],
+  "text": "Step 3 of 3",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k13",
+  "componentRootId": "79a64d42",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

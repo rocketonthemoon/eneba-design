@@ -8,6 +8,9 @@
     "65430860"
   ],
   "text": "",
+  "componentId": "eneba-cart-item",
+  "componentKey": "k1",
+  "componentRootId": "8d15a5a7",
   "styles": {
     "display": "flex",
     "alignItems": "center",

@@ -9,6 +9,8 @@
     "a626b728"
   ],
   "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "root",
   "styles": {
     "width": "350px",
     "backgroundColor": "var(--color-bg-card)",

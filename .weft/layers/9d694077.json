@@ -11,6 +11,9 @@
     "f403ebf1"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k35",
+  "componentRootId": "12b07af6",
   "styles": {
     "display": "flex",
     "alignItems": "center",

@@ -5,6 +5,9 @@
   "parentId": "3a5b7161",
   "children": [],
   "text": "€18.29",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k11",
+  "componentRootId": "15304f34",
   "styles": {
     "fontSize": "var(--fs-18)",
     "fontWeight": "800",

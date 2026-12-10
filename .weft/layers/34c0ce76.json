@@ -13,6 +13,8 @@
   "classes": [
     "eneba-featured-box"
   ],
+  "componentId": "eneba-featured-offer",
+  "componentKey": "root",
   "styles": {},
   "attrs": {}
 }

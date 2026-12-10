@@ -5,6 +5,9 @@
   "parentId": "65430860",
   "children": [],
   "text": "+€2.35 Cashback (14%)",
+  "componentId": "eneba-cart-item",
+  "componentKey": "k6",
+  "componentRootId": "8d15a5a7",
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

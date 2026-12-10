@@ -8,6 +8,9 @@
     "52b355b1"
   ],
   "text": "",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k13",
+  "componentRootId": "34c0ce76",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

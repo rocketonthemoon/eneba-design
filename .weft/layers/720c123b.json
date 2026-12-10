@@ -9,6 +9,8 @@
     "489e9346"
   ],
   "text": "",
+  "componentId": "eneba-out-of-stock-modal",
+  "componentKey": "root",
   "styles": {
     "backgroundColor": "var(--color-bg-primary)",
     "border": "1px solid var(--color-border-subtle)",

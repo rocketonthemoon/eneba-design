@@ -5,6 +5,9 @@
   "parentId": "34c0ce76",
   "children": [],
   "text": "FEATURED OFFER ",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k1",
+  "componentRootId": "34c0ce76",
   "styles": {
     "fontSize": "var(--fs-11)",
     "fontWeight": "800",

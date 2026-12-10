@@ -8,6 +8,8 @@
     "6b9ccd67"
   ],
   "text": "",
+  "componentId": "eneba-cart-item",
+  "componentKey": "root",
   "styles": {
     "backgroundColor": "var(--color-bg-section-alt)",
     "border": "1px solid var(--color-border-subtle)",

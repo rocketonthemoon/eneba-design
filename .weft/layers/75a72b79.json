@@ -8,6 +8,9 @@
     "8a57a5e3"
   ],
   "text": "",
+  "componentId": "eneba-categories-drawer",
+  "componentKey": "k15",
+  "componentRootId": "37fc2bd0",
   "styles": {
     "padding": "var(--space-4) var(--space-5)",
     "backgroundColor": "var(--color-bg-section-alt)",

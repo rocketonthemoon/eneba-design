@@ -1,0 +1,27 @@
+{
+  "id": "53ac81e1",
+  "name": "Mobile Payment Header",
+  "tag": "header",
+  "parentId": "8b4f5471",
+  "children": [
+    "74930fc7",
+    "acc01bbf"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "390px",
+    "height": "56px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "paddingLeft": "var(--space-10)",
+    "paddingRight": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

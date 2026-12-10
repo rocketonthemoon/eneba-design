@@ -9,6 +9,9 @@
     "83226477"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k51",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

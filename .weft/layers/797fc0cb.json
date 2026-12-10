@@ -12,6 +12,9 @@
   "classes": [
     "eneba-container"
   ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k1",
+  "componentRootId": "12b07af6",
   "styles": {
     "gap": "var(--space-16)"
   },

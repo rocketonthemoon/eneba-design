@@ -5,6 +5,9 @@
   "parentId": "25addc80",
   "children": [],
   "text": "Important Notice:",
+  "componentId": "eneba-important-notice",
+  "componentKey": "k5",
+  "componentRootId": "0c9159ff",
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

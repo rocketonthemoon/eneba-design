@@ -11,6 +11,8 @@
   "classes": [
     "eneba-footer"
   ],
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "root",
   "styles": {
     "padding": "var(--space-10)"
   },

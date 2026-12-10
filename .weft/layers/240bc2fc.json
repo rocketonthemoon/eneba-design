@@ -5,6 +5,9 @@
   "parentId": "a12851ee",
   "children": [],
   "text": "Subtotal",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k12",
+  "componentRootId": "9800fa22",
   "styles": {
     "fontSize": "var(--fs-13)",
     "color": "var(--color-text-secondary)"

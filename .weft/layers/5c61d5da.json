@@ -5,6 +5,9 @@
   "parentId": "e0fa2f78",
   "children": [],
   "text": "Cashback to Eneba Wallet",
+  "componentId": "eneba-order-summary",
+  "componentKey": "k10",
+  "componentRootId": "e6e6094b",
   "styles": {},
   "attrs": {}
 }

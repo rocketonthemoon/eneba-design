@@ -5,6 +5,9 @@
   "parentId": "21ab5e29",
   "children": [],
   "text": "Enter promo code",
+  "componentId": "eneba-promo-box",
+  "componentKey": "k3",
+  "componentRootId": "a98811a4",
   "styles": {
     "width": "220px",
     "height": "36px",

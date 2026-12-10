@@ -5,6 +5,9 @@
   "parentId": "c0fe1633",
   "children": [],
   "text": "14% Cashback",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k10",
+  "componentRootId": "34c0ce76",
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

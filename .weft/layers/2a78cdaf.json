@@ -8,6 +8,9 @@
     "9046a1ef"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k76",
+  "componentRootId": "12b07af6",
   "styles": {
     "height": "38px",
     "paddingLeft": "var(--space-8)",

@@ -5,6 +5,9 @@
   "parentId": "bd802b04",
   "children": [],
   "text": "",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k19",
+  "componentRootId": "34c0ce76",
   "styles": {},
   "attrs": {
     "d": "M3 4h2l2.4 10.5a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6.5",

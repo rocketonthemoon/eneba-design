@@ -5,6 +5,9 @@
   "parentId": "65430860",
   "children": [],
   "text": "GLOBAL · Windows Store · Verified by Eneba",
+  "componentId": "eneba-cart-item",
+  "componentKey": "k5",
+  "componentRootId": "8d15a5a7",
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

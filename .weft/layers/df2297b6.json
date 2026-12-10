@@ -1,0 +1,23 @@
+{
+  "id": "df2297b6",
+  "name": "Mobile Payment Footer",
+  "tag": "footer",
+  "parentId": "8b4f5471",
+  "children": [
+    "b4e9ec9d",
+    "4fc36b65"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-mobile-footer",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

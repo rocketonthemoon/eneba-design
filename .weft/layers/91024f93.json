@@ -1,0 +1,22 @@
+{
+  "id": "91024f93",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "be74aa0f",
+  "children": [
+    "4dfc9c78",
+    "53ca3715"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k31",
+  "componentRootId": "bafb3c71",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

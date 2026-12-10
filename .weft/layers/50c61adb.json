@@ -5,6 +5,9 @@
   "parentId": "486ecba6",
   "children": [],
   "text": "PayPal",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k7",
+  "componentRootId": "3c98b097",
   "styles": {
     "backgroundColor": "var(--color-bg-white)",
     "color": "#003087",

@@ -12,6 +12,9 @@
     "1f4ceb4d"
   ],
   "text": "",
+  "componentId": "eneba-safe-checkout",
+  "componentKey": "k4",
+  "componentRootId": "3c98b097",
   "styles": {
     "display": "flex",
     "flexWrap": "wrap",

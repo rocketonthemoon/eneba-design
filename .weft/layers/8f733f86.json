@@ -1,0 +1,20 @@
+{
+  "id": "8f733f86",
+  "name": "Account Footer",
+  "tag": "footer",
+  "parentId": "7f5f3dee",
+  "children": [
+    "ddef28ad"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-compact",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

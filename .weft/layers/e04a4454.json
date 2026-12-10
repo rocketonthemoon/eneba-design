@@ -5,6 +5,9 @@
   "parentId": "e16463f4",
   "children": [],
   "text": "Promotion ends in 19 days!",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k12",
+  "componentRootId": "34c0ce76",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-secondary)"

@@ -1,0 +1,28 @@
+{
+  "id": "95b9fa52",
+  "name": "eneba-mark",
+  "tag": "svg",
+  "parentId": "4b0095ca",
+  "children": [
+    "084e6448",
+    "68898f80",
+    "cff8d8e2",
+    "02579e9e",
+    "4e97ef53",
+    "dc4de07b",
+    "3cb45841",
+    "2be62ad2",
+    "804ef271"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k2",
+  "componentRootId": "79a64d42",
+  "styles": {
+    "width": "28px",
+    "height": "28px"
+  },
+  "attrs": {
+    "viewBox": "0 0 69 69"
+  }
+}

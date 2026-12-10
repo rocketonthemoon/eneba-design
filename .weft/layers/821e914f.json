@@ -8,6 +8,9 @@
     "9c2d27e9"
   ],
   "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k1",
+  "componentRootId": "cc23e0c7",
   "styles": {
     "display": "flex",
     "alignItems": "center",

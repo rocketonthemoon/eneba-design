@@ -5,6 +5,9 @@
   "parentId": "85b58b66",
   "children": [],
   "text": "My shopping cart (2)",
+  "componentId": "eneba-cart-popover",
+  "componentKey": "k2",
+  "componentRootId": "9800fa22",
   "styles": {
     "fontSize": "var(--fs-15)",
     "fontWeight": "800",

@@ -8,6 +8,9 @@
     "c2b2358a"
   ],
   "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k6",
+  "componentRootId": "15304f34",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

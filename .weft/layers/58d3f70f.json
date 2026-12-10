@@ -10,6 +10,9 @@
     "12976e87"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k46",
+  "componentRootId": "12b07af6",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

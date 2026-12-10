@@ -8,6 +8,9 @@
     "89563de1"
   ],
   "text": "",
+  "componentId": "eneba-categories-drawer",
+  "componentKey": "k24",
+  "componentRootId": "37fc2bd0",
   "styles": {
     "padding": "var(--space-4) var(--space-5)",
     "display": "flex",

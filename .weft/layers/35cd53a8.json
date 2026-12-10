@@ -1,0 +1,19 @@
+{
+  "id": "35cd53a8",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "b544d149",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k20",
+  "componentRootId": "bafb3c71",
+  "styles": {},
+  "attrs": {
+    "cx": "11",
+    "cy": "11",
+    "r": "7",
+    "stroke": "currentColor",
+    "stroke-width": "2"
+  }
+}

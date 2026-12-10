@@ -9,6 +9,9 @@
     "e053c5a9"
   ],
   "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k42",
+  "componentRootId": "12b07af6",
   "styles": {
     "fontSize": "var(--fs-11)",
     "fontWeight": "800",

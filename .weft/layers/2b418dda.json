@@ -5,6 +5,9 @@
   "parentId": "f127c737",
   "children": [],
   "text": "PayPal",
+  "componentId": "eneba-featured-offer",
+  "componentKey": "k14",
+  "componentRootId": "34c0ce76",
   "styles": {
     "width": "100%",
     "height": "38px",

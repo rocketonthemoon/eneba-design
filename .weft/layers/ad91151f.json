@@ -1,0 +1,20 @@
+{
+  "id": "ad91151f",
+  "name": "Cart",
+  "tag": "span",
+  "parentId": "74930fc7",
+  "children": [],
+  "text": "Payment",
+  "componentId": "eneba-mobile-checkout-header",
+  "componentKey": "k12",
+  "componentRootId": "53ac81e1",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

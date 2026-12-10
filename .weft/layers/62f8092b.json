@@ -12,6 +12,9 @@
     "3808ef2d"
   ],
   "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k20",
+  "componentRootId": "c1f62cb3",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

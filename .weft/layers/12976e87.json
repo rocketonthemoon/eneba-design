@@ -5,6 +5,9 @@
   "parentId": "58d3f70f",
   "children": [],
   "text": "TrustScore 4.4 · 339,309 reviews",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k68",
+  "componentRootId": "12b07af6",
   "styles": {
     "fontSize": "var(--fs-11)",
     "color": "var(--color-text-secondary)"

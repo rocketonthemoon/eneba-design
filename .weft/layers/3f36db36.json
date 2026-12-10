@@ -5,6 +5,9 @@
   "parentId": "b4af5de6",
   "children": [],
   "text": "Trustpilot",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k51",
+  "componentRootId": "12b07af6",
   "styles": {
     "fontSize": "var(--fs-14)",
     "fontWeight": "800",

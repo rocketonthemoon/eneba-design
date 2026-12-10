@@ -9,6 +9,9 @@
     "2994dfd5"
   ],
   "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k9",
+  "componentRootId": "15304f34",
   "styles": {
     "display": "flex",
     "flexDirection": "column",

@@ -5,6 +5,9 @@
   "parentId": "720c123b",
   "children": [],
   "text": "Sorry, Roblox - 2000 Robux Key GLOBAL is out of stock.",
+  "componentId": "eneba-out-of-stock-modal",
+  "componentKey": "k2",
+  "componentRootId": "720c123b",
   "styles": {
     "width": "100%",
     "backgroundColor": "var(--color-bg-card)",
