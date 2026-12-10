@@ -1,0 +1,20 @@
+{
+  "id": "b1442789",
+  "name": "genre-sim",
+  "tag": "svg",
+  "parentId": "b1bd3e12",
+  "children": [
+    "76110b7b",
+    "70e6259f",
+    "300f4b37"
+  ],
+  "text": "",
+  "styles": {
+    "width": "30px",
+    "height": "30px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 40 40"
+  }
+}

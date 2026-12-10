@@ -1,0 +1,13 @@
+{
+  "id": "a0bef2d4",
+  "name": "Categories",
+  "tag": "h2",
+  "parentId": "23e04915",
+  "children": [],
+  "text": "Categories",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

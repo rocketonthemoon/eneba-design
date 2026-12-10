@@ -1,0 +1,23 @@
+{
+  "id": "6fa87669",
+  "name": "search",
+  "tag": "svg",
+  "parentId": "743a513e",
+  "children": [
+    "4b6faf92",
+    "fd5343ee"
+  ],
+  "text": "",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "k3",
+  "componentRootId": "02e194df",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

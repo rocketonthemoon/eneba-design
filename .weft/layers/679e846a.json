@@ -1,0 +1,20 @@
+{
+  "id": "679e846a",
+  "name": "Wishlist Footer",
+  "tag": "footer",
+  "parentId": "df9573da",
+  "children": [
+    "269bc040"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

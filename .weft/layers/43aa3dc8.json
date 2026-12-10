@@ -1,0 +1,19 @@
+{
+  "id": "43aa3dc8",
+  "name": "Wishlist Empty Main",
+  "tag": "section",
+  "parentId": "b13e3f16",
+  "children": [
+    "aac35a38"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-16)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

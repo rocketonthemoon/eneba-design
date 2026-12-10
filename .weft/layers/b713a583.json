@@ -1,0 +1,15 @@
+{
+  "id": "b713a583",
+  "name": "Load more",
+  "tag": "button",
+  "parentId": "ecae7972",
+  "children": [],
+  "text": "Load more",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

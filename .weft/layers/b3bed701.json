@@ -1,0 +1,17 @@
+{
+  "id": "b3bed701",
+  "name": "Apple Pay",
+  "tag": "span",
+  "parentId": "b954879d",
+  "children": [],
+  "text": "Apple Pay",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k19",
+  "componentRootId": "f779c9a7",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "#111827"
+  },
+  "attrs": {}
+}

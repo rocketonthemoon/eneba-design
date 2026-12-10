@@ -1,0 +1,18 @@
+{
+  "id": "eda63df3",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "4174f55f",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "k5",
+  "componentRootId": "509fc353",
+  "styles": {},
+  "attrs": {
+    "d": "M16.2 16.2L21 21",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round"
+  }
+}

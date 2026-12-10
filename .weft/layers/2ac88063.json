@@ -1,0 +1,18 @@
+{
+  "id": "2ac88063",
+  "name": "Discounts",
+  "tag": "a",
+  "parentId": "40dffffb",
+  "children": [],
+  "text": "Discounts",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k15",
+  "componentRootId": "679e846a",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

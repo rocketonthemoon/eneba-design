@@ -1,0 +1,18 @@
+{
+  "id": "335c454a",
+  "name": "Follow us",
+  "tag": "span",
+  "parentId": "d7a23831",
+  "children": [],
+  "text": "Follow us",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k34",
+  "componentRootId": "679e846a",
+  "styles": {
+    "marginBottom": "0"
+  },
+  "attrs": {}
+}

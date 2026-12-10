@@ -1,0 +1,16 @@
+{
+  "id": "ffe584fe",
+  "name": "Search wishlist",
+  "tag": "span",
+  "parentId": "743a513e",
+  "children": [],
+  "text": "Search wishlist",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "filter-placeholder",
+  "componentRootId": "02e194df",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

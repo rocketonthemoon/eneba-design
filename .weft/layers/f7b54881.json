@@ -1,0 +1,19 @@
+{
+  "id": "f7b54881",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "25930fce",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "k13",
+  "componentRootId": "4e24ac54",
+  "styles": {},
+  "attrs": {
+    "cx": "8",
+    "cy": "8",
+    "r": "6.8",
+    "stroke": "currentColor",
+    "stroke-width": "1.2"
+  }
+}

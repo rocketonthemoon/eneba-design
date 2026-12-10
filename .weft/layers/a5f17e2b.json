@@ -1,0 +1,18 @@
+{
+  "id": "a5f17e2b",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "4d1cf0bc",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k21",
+  "componentRootId": "318e74a1",
+  "styles": {},
+  "attrs": {
+    "d": "M16.2 16.2L21 21",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round"
+  }
+}

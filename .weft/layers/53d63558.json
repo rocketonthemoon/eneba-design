@@ -1,0 +1,18 @@
+{
+  "id": "53d63558",
+  "name": "genre-fps",
+  "tag": "svg",
+  "parentId": "5d6df3e6",
+  "children": [
+    "5793b6d4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "42px",
+    "height": "42px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 40 40"
+  }
+}

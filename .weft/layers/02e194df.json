@@ -1,0 +1,26 @@
+{
+  "id": "02e194df",
+  "name": "Populated Filter Card",
+  "tag": "aside",
+  "parentId": "b0ade5ec",
+  "children": [
+    "c77a4cdd",
+    "743a513e"
+  ],
+  "text": "",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "220px",
+    "backgroundColor": "var(--color-bg-tile)",
+    "padding": "var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

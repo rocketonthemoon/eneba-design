@@ -1,0 +1,16 @@
+{
+  "id": "f359eff6",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "371014d2",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k55",
+  "componentRootId": "679e846a",
+  "styles": {},
+  "attrs": {
+    "fill": "currentColor",
+    "d": "M12 2l2.9 6.6 7.1.7-5.3 4.8 1.5 7L12 17.5 5.8 21.1l1.5-7L2 9.3l7.1-.7z"
+  }
+}

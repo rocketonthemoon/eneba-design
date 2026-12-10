@@ -1,0 +1,28 @@
+{
+  "id": "b13e3f16",
+  "name": "Wishlist — Empty State (1440px)",
+  "tag": "div",
+  "parentId": "e6f4ff6c",
+  "children": [
+    "273c6b25",
+    "43aa3dc8",
+    "aced8c21",
+    "f779c9a7",
+    "97ed2c66"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

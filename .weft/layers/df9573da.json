@@ -1,0 +1,28 @@
+{
+  "id": "df9573da",
+  "name": "Wishlist — Populated (1440px)",
+  "tag": "div",
+  "parentId": "e6f4ff6c",
+  "children": [
+    "48207c94",
+    "a6996291",
+    "628de8cf",
+    "2ff02529",
+    "679e846a"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

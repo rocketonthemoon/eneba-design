@@ -1,0 +1,13 @@
+{
+  "id": "33e02867",
+  "name": "€9.89",
+  "tag": "span",
+  "parentId": "344aaba0",
+  "children": [],
+  "text": "€9.89",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

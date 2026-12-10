@@ -1,0 +1,19 @@
+{
+  "id": "64d2c7b8",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "059741b3",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "78px",
+    "height": "108px",
+    "objectFit": "cover",
+    "display": "block",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/da06e5ca.jpg",
+    "alt": "GTA V"
+  }
+}

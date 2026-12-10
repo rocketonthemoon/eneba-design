@@ -1,0 +1,17 @@
+{
+  "id": "20396ce2",
+  "name": "Get personalized game deals",
+  "tag": "span",
+  "parentId": "8bb4080f",
+  "children": [],
+  "text": "Get personalized game deals",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k71",
+  "componentRootId": "679e846a",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

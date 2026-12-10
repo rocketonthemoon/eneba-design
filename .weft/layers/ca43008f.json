@@ -1,0 +1,17 @@
+{
+  "id": "ca43008f",
+  "name": "Product name",
+  "tag": "span",
+  "parentId": "509fc353",
+  "children": [],
+  "text": "Product name",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "k1",
+  "componentRootId": "509fc353",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

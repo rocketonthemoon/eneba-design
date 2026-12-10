@@ -1,0 +1,19 @@
+{
+  "id": "62723201",
+  "name": "bell",
+  "tag": "svg",
+  "parentId": "1d16620c",
+  "children": [
+    "d32c7c77"
+  ],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "b0ade5ec",
+  "name": "Populated Two Cols",
+  "tag": "div",
+  "parentId": "50d9c275",
+  "children": [
+    "02e194df",
+    "1a7e0bf5"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-start",
+    "gap": "var(--space-12)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

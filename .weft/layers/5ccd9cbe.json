@@ -1,0 +1,14 @@
+{
+  "id": "5ccd9cbe",
+  "name": "Log in or Register",
+  "tag": "span",
+  "parentId": "f2e70952",
+  "children": [],
+  "text": "Log in or Register",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

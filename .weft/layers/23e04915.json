@@ -1,0 +1,20 @@
+{
+  "id": "23e04915",
+  "name": "Mobile Wishlist Categories",
+  "tag": "section",
+  "parentId": "162eb1ac",
+  "children": [
+    "a0bef2d4",
+    "98b08614"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

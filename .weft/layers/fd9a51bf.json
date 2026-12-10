@@ -1,0 +1,14 @@
+{
+  "id": "fd9a51bf",
+  "name": "Sort by: Price drop % ▼",
+  "tag": "span",
+  "parentId": "0eb55e72",
+  "children": [],
+  "text": "Sort by: Price drop % ▼",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

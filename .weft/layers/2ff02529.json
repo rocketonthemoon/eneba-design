@@ -1,0 +1,23 @@
+{
+  "id": "2ff02529",
+  "name": "Wishlist Payment Strip",
+  "tag": "section",
+  "parentId": "df9573da",
+  "children": [
+    "d62e84dd"
+  ],
+  "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "1440px",
+    "height": "58px",
+    "backgroundColor": "var(--color-bg-white)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

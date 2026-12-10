@@ -1,0 +1,17 @@
+{
+  "id": "c7e93fc2",
+  "name": "Crypto",
+  "tag": "span",
+  "parentId": "b954879d",
+  "children": [],
+  "text": "Crypto",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k22",
+  "componentRootId": "f779c9a7",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "#1f2937"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "b0896e31",
+  "name": "Community",
+  "tag": "span",
+  "parentId": "73271cb6",
+  "children": [],
+  "text": "Community",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k24",
+  "componentRootId": "679e846a",
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "49256a06",
+  "name": "Set email notifications when …",
+  "tag": "span",
+  "parentId": "f2e70952",
+  "children": [],
+  "text": "Set email notifications when the price is down for any Wishlisted products.",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

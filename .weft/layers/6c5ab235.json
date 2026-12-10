@@ -1,0 +1,27 @@
+{
+  "id": "6c5ab235",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "0687af34",
+  "children": [
+    "412108ff",
+    "2ed59c43"
+  ],
+  "text": "",
+  "styles": {
+    "height": "44px",
+    "padding": "0 var(--space-8)",
+    "border": "none",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

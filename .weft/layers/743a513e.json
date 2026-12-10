@@ -1,0 +1,24 @@
+{
+  "id": "743a513e",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "02e194df",
+  "children": [
+    "ffe584fe",
+    "6fa87669"
+  ],
+  "text": "",
+  "componentId": "eneba-wishlist-filter",
+  "componentKey": "k2",
+  "componentRootId": "02e194df",
+  "styles": {
+    "height": "38px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "0 var(--space-5)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

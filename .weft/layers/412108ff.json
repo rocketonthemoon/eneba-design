@@ -1,0 +1,21 @@
+{
+  "id": "412108ff",
+  "name": "sliders",
+  "tag": "svg",
+  "parentId": "6c5ab235",
+  "children": [
+    "a5450d0f",
+    "a863271f",
+    "0fedba5a",
+    "d1b2486e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

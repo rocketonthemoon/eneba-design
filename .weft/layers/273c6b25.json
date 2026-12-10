@@ -1,0 +1,21 @@
+{
+  "id": "273c6b25",
+  "name": "Empty Wishlist Header",
+  "tag": "header",
+  "parentId": "b13e3f16",
+  "children": [
+    "dab50365",
+    "4fb7347f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

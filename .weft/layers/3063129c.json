@@ -1,0 +1,25 @@
+{
+  "id": "3063129c",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "435693f1",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-icon",
+  "componentRootId": "4e24ac54",
+  "componentOverrides": {
+    "attrs": [
+      "src"
+    ]
+  },
+  "styles": {
+    "width": "14px",
+    "height": "14px",
+    "objectFit": "contain"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/4be8cbc3.png",
+    "alt": "Platform"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "05935344",
+  "name": "genre-adventure",
+  "tag": "svg",
+  "parentId": "727d055e",
+  "children": [
+    "b7f46ae2",
+    "94fc386a"
+  ],
+  "text": "",
+  "styles": {
+    "width": "30px",
+    "height": "30px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 40 40"
+  }
+}

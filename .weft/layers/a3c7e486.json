@@ -1,0 +1,19 @@
+{
+  "id": "a3c7e486",
+  "name": "Populated Wishlist Cards",
+  "tag": "div",
+  "parentId": "1a7e0bf5",
+  "children": [
+    "aaf2b7bd",
+    "33f3a05f",
+    "4e24ac54",
+    "891338bc"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-10)",
+    "flexWrap": "wrap"
+  },
+  "attrs": {}
+}

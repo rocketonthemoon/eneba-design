@@ -1,0 +1,16 @@
+{
+  "id": "03aa2fb8",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "435693f1",
+  "children": [],
+  "text": "Roblox",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "4e24ac54",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

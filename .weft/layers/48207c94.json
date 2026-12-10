@@ -1,0 +1,21 @@
+{
+  "id": "48207c94",
+  "name": "Wishlist Header",
+  "tag": "header",
+  "parentId": "df9573da",
+  "children": [
+    "1ea561cd",
+    "eb0183fe"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

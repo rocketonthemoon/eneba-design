@@ -1,0 +1,23 @@
+{
+  "id": "08294278",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "6523ced7",
+  "children": [
+    "e79e70c4"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k5",
+  "componentRootId": "318e74a1",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "width": "102px",
+    "height": "44px",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

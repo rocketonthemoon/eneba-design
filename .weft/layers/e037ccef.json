@@ -1,0 +1,20 @@
+{
+  "id": "e037ccef",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "aedddae6",
+  "children": [
+    "b5ceda8a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-nav-link"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k47",
+  "componentRootId": "48207c94",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

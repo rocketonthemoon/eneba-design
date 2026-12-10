@@ -1,0 +1,17 @@
+{
+  "id": "95e6631b",
+  "name": "Trustpilot",
+  "tag": "span",
+  "parentId": "bbf59221",
+  "children": [],
+  "text": "Trustpilot",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k51",
+  "componentRootId": "97ed2c66",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

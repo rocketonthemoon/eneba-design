@@ -1,0 +1,23 @@
+{
+  "id": "cc5e2a72",
+  "name": "Mobile Wishlist Main",
+  "tag": "section",
+  "parentId": "162eb1ac",
+  "children": [
+    "e994d21d",
+    "3896cf97",
+    "0687af34",
+    "d50d5ef9",
+    "059741b3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

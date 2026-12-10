@@ -1,0 +1,22 @@
+{
+  "id": "996d80de",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "9f30bc95",
+  "children": [
+    "99bee8ea"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k65",
+  "componentRootId": "679e846a",
+  "styles": {
+    "width": "24px",
+    "height": "24px",
+    "backgroundColor": "var(--color-trustpilot)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

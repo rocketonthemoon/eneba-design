@@ -1,0 +1,12 @@
+{
+  "id": "aaf3235b",
+  "name": "2",
+  "tag": "strong",
+  "parentId": "055fe32b",
+  "children": [],
+  "text": "2",
+  "styles": {
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

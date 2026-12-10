@@ -1,0 +1,23 @@
+{
+  "id": "8c1ab3c2",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "e0cf8dc4",
+  "children": [
+    "d4c1a94d",
+    "63da5906",
+    "b350e45d"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k26",
+  "componentRootId": "273c6b25",
+  "styles": {
+    "width": "22px",
+    "height": "22px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

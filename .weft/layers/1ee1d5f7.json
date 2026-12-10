@@ -1,0 +1,18 @@
+{
+  "id": "1ee1d5f7",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "ffb6f636",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k18",
+  "componentRootId": "48207c94",
+  "styles": {},
+  "attrs": {
+    "d": "M16.2 16.2L21 21",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "a05f202a",
+  "name": "G Pay",
+  "tag": "span",
+  "parentId": "d62e84dd",
+  "children": [],
+  "text": "G Pay",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k20",
+  "componentRootId": "2ff02529",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "#3c4043"
+  },
+  "attrs": {}
+}

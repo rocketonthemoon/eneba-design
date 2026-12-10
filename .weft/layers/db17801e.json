@@ -1,0 +1,19 @@
+{
+  "id": "db17801e",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "b3f680bd",
+  "children": [
+    "f7e2538d",
+    "7ead6b25",
+    "ff25de34"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-genre-tile"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

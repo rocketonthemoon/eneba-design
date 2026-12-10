@@ -1,0 +1,22 @@
+{
+  "id": "891338bc",
+  "name": "Fav Steam 20 EUR",
+  "tag": "div",
+  "parentId": "a3c7e486",
+  "children": [
+    "8db47c76",
+    "8dd6376e"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

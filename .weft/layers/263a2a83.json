@@ -1,0 +1,13 @@
+{
+  "id": "263a2a83",
+  "name": "Action",
+  "tag": "span",
+  "parentId": "68c94dd1",
+  "children": [],
+  "text": "Action",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

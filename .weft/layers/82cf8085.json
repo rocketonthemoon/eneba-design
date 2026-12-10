@@ -1,0 +1,16 @@
+{
+  "id": "82cf8085",
+  "name": "Buy",
+  "tag": "span",
+  "parentId": "ff0fa9cf",
+  "children": [],
+  "text": "Buy",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k11",
+  "componentRootId": "97ed2c66",
+  "styles": {},
+  "attrs": {}
+}

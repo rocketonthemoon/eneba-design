@@ -1,0 +1,22 @@
+{
+  "id": "aaf2b7bd",
+  "name": "Fav Minecraft",
+  "tag": "div",
+  "parentId": "a3c7e486",
+  "children": [
+    "114d0c08",
+    "c3765c13"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "7f8bb525",
+  "name": "FPS / TPS",
+  "tag": "span",
+  "parentId": "35628f98",
+  "children": [],
+  "text": "FPS / TPS",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

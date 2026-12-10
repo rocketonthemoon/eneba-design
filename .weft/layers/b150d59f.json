@@ -1,0 +1,17 @@
+{
+  "id": "b150d59f",
+  "name": "mastercard",
+  "tag": "span",
+  "parentId": "15eacf50",
+  "children": [],
+  "text": "mastercard",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k18",
+  "componentRootId": "2ff02529",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "#111827"
+  },
+  "attrs": {}
+}

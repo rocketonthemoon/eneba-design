@@ -1,0 +1,16 @@
+{
+  "id": "aced8c21",
+  "name": "Empty Wishlist Categories",
+  "tag": "section",
+  "parentId": "b13e3f16",
+  "children": [
+    "c5fda318"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-section",
+    "eneba-section--alt"
+  ],
+  "styles": {},
+  "attrs": {}
+}

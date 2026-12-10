@@ -58,6 +58,14 @@ Open any screen's HTML file in a browser to see it.
 | Account, Wishlist & Wallet — Desktop (1440px) | 1440px × fit-content | [account-wishlist-wallet/account-wishlist-wallet-desktop-1440px.html](account-wishlist-wallet/account-wishlist-wallet-desktop-1440px.html) |
 | Account, Wishlist & Wallet — Mobile (390px) | 390px × fit-content | [account-wishlist-wallet/account-wishlist-wallet-mobile-390px.html](account-wishlist-wallet/account-wishlist-wallet-mobile-390px.html) |
 
+### Favourites (Wishlist)
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Wishlist — Populated (1440px) | 1440px × fit-content | [favourites-wishlist/wishlist-populated-1440px.html](favourites-wishlist/wishlist-populated-1440px.html) |
+| Wishlist — Empty State (1440px) | 1440px × fit-content | [favourites-wishlist/wishlist-empty-state-1440px.html](favourites-wishlist/wishlist-empty-state-1440px.html) |
+| Wishlist — Mobile (390px) | 390px × fit-content | [favourites-wishlist/wishlist-mobile-390px.html](favourites-wishlist/wishlist-mobile-390px.html) |
+
 ## What's in here
 
 - **One folder per page**, with an HTML file per screen.

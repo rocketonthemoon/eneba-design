@@ -1,0 +1,18 @@
+{
+  "id": "d26c478c",
+  "name": "Empty Two Cols",
+  "tag": "div",
+  "parentId": "aac35a38",
+  "children": [
+    "509fc353",
+    "529aebd4"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-start",
+    "gap": "var(--space-12)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "f8faffdf",
+  "name": "Giveaways",
+  "tag": "a",
+  "parentId": "73271cb6",
+  "children": [],
+  "text": "Giveaways",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k26",
+  "componentRootId": "679e846a",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

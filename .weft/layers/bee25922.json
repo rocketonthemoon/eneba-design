@@ -1,0 +1,18 @@
+{
+  "id": "bee25922",
+  "name": "Advertise with Us",
+  "tag": "a",
+  "parentId": "44a98b46",
+  "children": [],
+  "text": "Advertise with Us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k32",
+  "componentRootId": "97ed2c66",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

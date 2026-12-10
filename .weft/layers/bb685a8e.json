@@ -1,0 +1,12 @@
+{
+  "id": "bb685a8e",
+  "name": "4 favourited items",
+  "tag": "strong",
+  "parentId": "883fbb54",
+  "children": [],
+  "text": "4 favourited items",
+  "styles": {
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

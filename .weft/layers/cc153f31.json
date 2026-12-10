@@ -1,0 +1,15 @@
+{
+  "id": "cc153f31",
+  "name": "€29.99",
+  "tag": "span",
+  "parentId": "6f4319b1",
+  "children": [],
+  "text": "€29.99",
+  "classes": [
+    "eneba-card-from"
+  ],
+  "styles": {
+    "textDecoration": "line-through"
+  },
+  "attrs": {}
+}

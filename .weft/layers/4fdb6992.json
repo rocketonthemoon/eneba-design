@@ -1,0 +1,23 @@
+{
+  "id": "4fdb6992",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "529aebd4",
+  "children": [
+    "c0f3c998"
+  ],
+  "text": "",
+  "componentId": "eneba-wishlist-empty",
+  "componentKey": "k1",
+  "componentRootId": "529aebd4",
+  "styles": {
+    "width": "66px",
+    "height": "86px",
+    "backgroundColor": "var(--color-bg-tile)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "boxShadow": "var(--shadow-tile)"
+  },
+  "attrs": {}
+}

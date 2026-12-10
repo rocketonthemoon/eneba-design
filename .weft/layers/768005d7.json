@@ -1,0 +1,22 @@
+{
+  "id": "768005d7",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "7382c0dd",
+  "children": [
+    "5add23da",
+    "e16f39d7",
+    "d3dd5505",
+    "33197d39",
+    "e8981727"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k52",
+  "componentRootId": "97ed2c66",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-1)"
+  },
+  "attrs": {}
+}

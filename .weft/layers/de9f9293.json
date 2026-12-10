@@ -1,0 +1,18 @@
+{
+  "id": "de9f9293",
+  "name": "Rect",
+  "tag": "rect",
+  "parentId": "a210f925",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "x": "6",
+    "y": "9",
+    "width": "28",
+    "height": "22",
+    "rx": "2",
+    "stroke": "currentColor",
+    "stroke-width": "2"
+  }
+}

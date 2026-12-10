@@ -1,0 +1,18 @@
+{
+  "id": "1a7e0bf5",
+  "name": "Populated Right Col",
+  "tag": "div",
+  "parentId": "b0ade5ec",
+  "children": [
+    "0eb55e72",
+    "a3c7e486"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

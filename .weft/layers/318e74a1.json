@@ -1,0 +1,27 @@
+{
+  "id": "318e74a1",
+  "name": "Mobile Wishlist Header",
+  "tag": "header",
+  "parentId": "162eb1ac",
+  "children": [
+    "6523ced7",
+    "f33e3e35"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

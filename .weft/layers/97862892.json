@@ -1,0 +1,17 @@
+{
+  "id": "97862892",
+  "name": "VI",
+  "tag": "span",
+  "parentId": "7d33f5ea",
+  "children": [],
+  "text": "VI",
+  "componentId": "eneba-header",
+  "componentKey": "k51",
+  "componentRootId": "48207c94",
+  "styles": {
+    "color": "var(--color-gta-vi)",
+    "fontWeight": "800",
+    "fontSize": "var(--fs-15)"
+  },
+  "attrs": {}
+}

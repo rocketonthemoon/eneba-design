@@ -1,0 +1,22 @@
+{
+  "id": "33f3a05f",
+  "name": "Fav GTA V Premium",
+  "tag": "div",
+  "parentId": "a3c7e486",
+  "children": [
+    "70d79783",
+    "b6698441"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

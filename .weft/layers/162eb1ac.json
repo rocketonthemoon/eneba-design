@@ -1,0 +1,27 @@
+{
+  "id": "162eb1ac",
+  "name": "Wishlist — Mobile (390px)",
+  "tag": "div",
+  "parentId": "e6f4ff6c",
+  "children": [
+    "318e74a1",
+    "cc5e2a72",
+    "23e04915",
+    "02e0ba34"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "3040px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

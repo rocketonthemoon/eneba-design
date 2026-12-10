@@ -1,0 +1,12 @@
+{
+  "id": "2b58a6ac",
+  "name": "4",
+  "tag": "strong",
+  "parentId": "08d541a5",
+  "children": [],
+  "text": "4",
+  "styles": {
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

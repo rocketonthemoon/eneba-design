@@ -1,0 +1,23 @@
+{
+  "id": "0139d61e",
+  "name": "Enter your email",
+  "tag": "div",
+  "parentId": "a99ae593",
+  "children": [],
+  "text": "Enter your email",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k73",
+  "componentRootId": "679e846a",
+  "styles": {
+    "width": "290px",
+    "height": "38px",
+    "border": "1px solid var(--color-border-muted)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

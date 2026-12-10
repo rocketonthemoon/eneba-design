@@ -1,0 +1,19 @@
+{
+  "id": "a6996291",
+  "name": "Wishlist Populated Main",
+  "tag": "section",
+  "parentId": "df9573da",
+  "children": [
+    "50d9c275"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-16)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

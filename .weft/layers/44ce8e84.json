@@ -1,0 +1,13 @@
+{
+  "id": "44ce8e84",
+  "name": "Adventure",
+  "tag": "span",
+  "parentId": "69c3a8b3",
+  "children": [],
+  "text": "Adventure",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

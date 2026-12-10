@@ -1,0 +1,24 @@
+{
+  "id": "13911187",
+  "name": "Logo Link",
+  "tag": "a",
+  "parentId": "feb71a73",
+  "children": [
+    "8a627a8a"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k3",
+  "componentRootId": "48207c94",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "width": "155px",
+    "height": "48px",
+    "flexShrink": "0",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}
