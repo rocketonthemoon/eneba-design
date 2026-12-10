@@ -1,0 +1,26 @@
+{
+  "id": "8b4f5471",
+  "name": "Checkout Payment — Mobile (390px)",
+  "tag": "div",
+  "parentId": "888f5d8d",
+  "children": [
+    "23f3a026",
+    "4aee8e1a",
+    "429f75cb"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "3500px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

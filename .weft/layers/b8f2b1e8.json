@@ -1,0 +1,14 @@
+{
+  "id": "b8f2b1e8",
+  "name": "GLOBAL · Windows Store",
+  "tag": "span",
+  "parentId": "54858f3d",
+  "children": [],
+  "text": "GLOBAL · Windows Store",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-teal)"
+  },
+  "attrs": {}
+}

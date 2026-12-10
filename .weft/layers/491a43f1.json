@@ -1,0 +1,13 @@
+{
+  "id": "491a43f1",
+  "name": "Can be activated in Lithuania",
+  "tag": "span",
+  "parentId": "3b2bf67f",
+  "children": [],
+  "text": "Can be activated in Lithuania",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

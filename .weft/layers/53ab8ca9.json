@@ -1,0 +1,22 @@
+{
+  "id": "53ab8ca9",
+  "name": "Mobile Trustpilot Strip",
+  "tag": "div",
+  "parentId": "071011f7",
+  "children": [
+    "ec0d7ac0",
+    "b05f7bf6",
+    "f862350b"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "40px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

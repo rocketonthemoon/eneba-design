@@ -1,0 +1,14 @@
+{
+  "id": "de5f605b",
+  "name": "Featured offer · Verified",
+  "tag": "span",
+  "parentId": "a26c2f93",
+  "children": [],
+  "text": "Featured offer · Verified",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

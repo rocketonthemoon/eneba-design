@@ -1,0 +1,14 @@
+{
+  "id": "d03a2944",
+  "name": "★ 9.90 Superb",
+  "tag": "span",
+  "parentId": "f52908ff",
+  "children": [],
+  "text": "★ 9.90 Superb",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5d318a0d",
+  "name": "Pay €35.10",
+  "tag": "button",
+  "parentId": "c5ac07c0",
+  "children": [],
+  "text": "Pay €35.10",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

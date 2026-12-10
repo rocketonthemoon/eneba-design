@@ -1,0 +1,13 @@
+{
+  "id": "540c1159",
+  "name": "Activate/redeem on Microsoft",
+  "tag": "span",
+  "parentId": "2accf171",
+  "children": [],
+  "text": "Activate/redeem on Microsoft",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

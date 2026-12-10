@@ -1,0 +1,20 @@
+{
+  "id": "17c43654",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "4aee8e1a",
+  "children": [
+    "74384910",
+    "9b772dd8"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-payment-option",
+    "eneba-payment-option--selected"
+  ],
+  "styles": {
+    "flexDirection": "column",
+    "alignItems": "stretch"
+  },
+  "attrs": {}
+}

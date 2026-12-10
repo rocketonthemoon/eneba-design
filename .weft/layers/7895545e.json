@@ -1,0 +1,26 @@
+{
+  "id": "7895545e",
+  "name": "Cart — Mobile (390px)",
+  "tag": "div",
+  "parentId": "888f5d8d",
+  "children": [
+    "3e50d6ad",
+    "2a306292",
+    "66abaae3"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "3040px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

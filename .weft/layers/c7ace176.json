@@ -1,0 +1,15 @@
+{
+  "id": "c7ace176",
+  "name": "€29.99",
+  "tag": "span",
+  "parentId": "7a553e12",
+  "children": [],
+  "text": "€29.99",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text-secondary)",
+    "textDecoration": "line-through"
+  },
+  "attrs": {}
+}

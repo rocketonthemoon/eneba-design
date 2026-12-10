@@ -1,0 +1,14 @@
+{
+  "id": "78292854",
+  "name": "14% Cashback",
+  "tag": "span",
+  "parentId": "a26c2f93",
+  "children": [],
+  "text": "14% Cashback",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

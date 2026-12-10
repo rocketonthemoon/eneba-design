@@ -1,0 +1,14 @@
+{
+  "id": "d4752261",
+  "name": "Your cart (2)",
+  "tag": "h1",
+  "parentId": "2a306292",
+  "children": [],
+  "text": "Your cart (2)",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "46e6ce1d",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "fb7334d4",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "58px",
+    "height": "80px",
+    "objectFit": "cover",
+    "display": "block",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c46b82d8.png",
+    "alt": "MC"
+  }
+}

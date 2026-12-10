@@ -1,0 +1,18 @@
+{
+  "id": "fda4af40",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "a859386e",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "28px",
+    "height": "28px",
+    "objectFit": "contain",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/51622022.png",
+    "alt": "Win"
+  }
+}

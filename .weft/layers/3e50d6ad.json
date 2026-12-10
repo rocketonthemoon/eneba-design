@@ -1,0 +1,22 @@
+{
+  "id": "3e50d6ad",
+  "name": "Mobile Cart Header",
+  "tag": "header",
+  "parentId": "7895545e",
+  "children": [
+    "e705a54e",
+    "3cf8a218"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "56px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "paddingLeft": "var(--space-10)",
+    "paddingRight": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

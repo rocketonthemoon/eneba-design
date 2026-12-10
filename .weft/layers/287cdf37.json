@@ -1,0 +1,14 @@
+{
+  "id": "287cdf37",
+  "name": "Select payment method",
+  "tag": "h1",
+  "parentId": "4aee8e1a",
+  "children": [],
+  "text": "Select payment method",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

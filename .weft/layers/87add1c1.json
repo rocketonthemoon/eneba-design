@@ -1,0 +1,13 @@
+{
+  "id": "87add1c1",
+  "name": "Eneba Wallet",
+  "tag": "span",
+  "parentId": "e573c628",
+  "children": [],
+  "text": "Eneba Wallet",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "f2d85354",
+  "name": "Lotkeys ✓",
+  "tag": "span",
+  "parentId": "f52908ff",
+  "children": [],
+  "text": "Lotkeys ✓",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

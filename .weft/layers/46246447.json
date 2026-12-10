@@ -1,0 +1,18 @@
+{
+  "id": "46246447",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "f991ad04",
+  "children": [
+    "7a553e12",
+    "3699ddee",
+    "31b3e40d"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)"
+  },
+  "attrs": {}
+}

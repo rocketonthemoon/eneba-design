@@ -1,0 +1,18 @@
+{
+  "id": "429f75cb",
+  "name": "Mobile Payment Footer",
+  "tag": "footer",
+  "parentId": "8b4f5471",
+  "children": [
+    "476af179",
+    "0a38a7cb"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

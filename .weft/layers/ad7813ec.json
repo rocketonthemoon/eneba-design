@@ -1,0 +1,13 @@
+{
+  "id": "ad7813ec",
+  "name": "Instant delivery",
+  "tag": "span",
+  "parentId": "b4b0e0c0",
+  "children": [],
+  "text": "Instant delivery",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

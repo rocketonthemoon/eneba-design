@@ -1,0 +1,14 @@
+{
+  "id": "9f2c2562",
+  "name": "€12.40",
+  "tag": "span",
+  "parentId": "7a4c0a0d",
+  "children": [],
+  "text": "€12.40",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

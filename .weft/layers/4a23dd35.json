@@ -1,0 +1,21 @@
+{
+  "id": "4a23dd35",
+  "name": "Mobile PDP Offers",
+  "tag": "section",
+  "parentId": "071011f7",
+  "children": [
+    "49d8dec7",
+    "6e47b717",
+    "84c1a50f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "0 var(--space-10) var(--space-12) var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

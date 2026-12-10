@@ -1,0 +1,20 @@
+{
+  "id": "f991ad04",
+  "name": "Mobile Featured Offer",
+  "tag": "div",
+  "parentId": "8f1fe289",
+  "children": [
+    "aaeb00e4",
+    "46246447",
+    "a16fa66a",
+    "0db7778a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-featured-box"
+  ],
+  "styles": {
+    "width": "350px"
+  },
+  "attrs": {}
+}

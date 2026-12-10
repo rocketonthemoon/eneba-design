@@ -1,0 +1,14 @@
+{
+  "id": "b7ee8bb7",
+  "name": "Step 2 of 3",
+  "tag": "span",
+  "parentId": "23f3a026",
+  "children": [],
+  "text": "Step 2 of 3",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

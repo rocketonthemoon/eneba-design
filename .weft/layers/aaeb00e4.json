@@ -1,0 +1,14 @@
+{
+  "id": "aaeb00e4",
+  "name": "FEATURED OFFER",
+  "tag": "span",
+  "parentId": "f991ad04",
+  "children": [],
+  "text": "FEATURED OFFER ",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

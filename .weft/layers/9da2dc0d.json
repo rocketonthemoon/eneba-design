@@ -1,0 +1,14 @@
+{
+  "id": "9da2dc0d",
+  "name": "+€1.10 Cashback",
+  "tag": "span",
+  "parentId": "2888a990",
+  "children": [],
+  "text": "+€1.10 Cashback",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

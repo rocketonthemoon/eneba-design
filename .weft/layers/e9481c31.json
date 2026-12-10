@@ -1,0 +1,17 @@
+{
+  "id": "e9481c31",
+  "name": "Best cashback",
+  "tag": "span",
+  "parentId": "31b3e40d",
+  "children": [],
+  "text": "Best cashback",
+  "styles": {
+    "border": "1px solid var(--color-lime)",
+    "borderRadius": "var(--radius-pill)",
+    "padding": "var(--space-1) var(--space-4)",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

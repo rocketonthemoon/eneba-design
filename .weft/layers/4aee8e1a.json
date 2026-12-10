@@ -1,0 +1,24 @@
+{
+  "id": "4aee8e1a",
+  "name": "Mobile Payment Body",
+  "tag": "section",
+  "parentId": "8b4f5471",
+  "children": [
+    "287cdf37",
+    "1d7c83ff",
+    "17c43654",
+    "7a4c0a0d",
+    "cb07b2a6",
+    "c5ac07c0"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

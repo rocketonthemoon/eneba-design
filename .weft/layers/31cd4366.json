@@ -1,0 +1,13 @@
+{
+  "id": "31cd4366",
+  "name": "Express",
+  "tag": "span",
+  "parentId": "cb07b2a6",
+  "children": [],
+  "text": "Express",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

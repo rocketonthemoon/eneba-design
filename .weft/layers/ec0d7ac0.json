@@ -1,0 +1,14 @@
+{
+  "id": "ec0d7ac0",
+  "name": "Excellent",
+  "tag": "span",
+  "parentId": "53ab8ca9",
+  "children": [],
+  "text": "Excellent",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

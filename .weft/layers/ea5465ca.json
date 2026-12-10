@@ -1,0 +1,14 @@
+{
+  "id": "ea5465ca",
+  "name": "€16.81",
+  "tag": "span",
+  "parentId": "3699ddee",
+  "children": [],
+  "text": "€16.81",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

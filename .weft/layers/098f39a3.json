@@ -1,0 +1,19 @@
+{
+  "id": "098f39a3",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "f3fb4e4c",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "72px",
+    "height": "102px",
+    "objectFit": "cover",
+    "display": "block",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c46b82d8.png",
+    "alt": "Minecraft"
+  }
+}

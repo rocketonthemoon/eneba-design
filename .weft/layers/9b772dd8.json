@@ -1,0 +1,19 @@
+{
+  "id": "9b772dd8",
+  "name": "4532 •••• •••• 8842",
+  "tag": "div",
+  "parentId": "17c43654",
+  "children": [],
+  "text": "4532 •••• •••• 8842",
+  "styles": {
+    "height": "44px",
+    "border": "1px solid var(--color-border-muted)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "paddingLeft": "var(--space-5)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

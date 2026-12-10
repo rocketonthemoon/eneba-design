@@ -1,0 +1,14 @@
+{
+  "id": "0a38a7cb",
+  "name": "Copyright © 2026 Eneba. All R…",
+  "tag": "span",
+  "parentId": "429f75cb",
+  "children": [],
+  "text": "Copyright © 2026 Eneba. All Rights Reserved.",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)",
+    "textAlign": "center"
+  },
+  "attrs": {}
+}

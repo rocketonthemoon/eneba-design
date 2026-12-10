@@ -1,0 +1,14 @@
+{
+  "id": "28036ca9",
+  "name": "Delivery email",
+  "tag": "span",
+  "parentId": "1d7c83ff",
+  "children": [],
+  "text": "Delivery email",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

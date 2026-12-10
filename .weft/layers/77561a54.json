@@ -1,0 +1,14 @@
+{
+  "id": "77561a54",
+  "name": "Microsoft account is required…",
+  "tag": "span",
+  "parentId": "a022bba6",
+  "children": [],
+  "text": "Microsoft account is required in order to activate the code.",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

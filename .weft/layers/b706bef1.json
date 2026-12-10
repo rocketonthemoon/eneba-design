@@ -1,0 +1,13 @@
+{
+  "id": "b706bef1",
+  "name": "Price is not final",
+  "tag": "span",
+  "parentId": "3699ddee",
+  "children": [],
+  "text": "Price is not final",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

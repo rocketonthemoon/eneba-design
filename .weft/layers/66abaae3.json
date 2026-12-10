@@ -1,0 +1,18 @@
+{
+  "id": "66abaae3",
+  "name": "Mobile Cart Footer",
+  "tag": "footer",
+  "parentId": "7895545e",
+  "children": [
+    "b591a515",
+    "c7c90706"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

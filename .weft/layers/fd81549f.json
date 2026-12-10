@@ -1,0 +1,13 @@
+{
+  "id": "fd81549f",
+  "name": "PayPal / Apple Pay",
+  "tag": "span",
+  "parentId": "db40e51a",
+  "children": [],
+  "text": "PayPal / Apple Pay",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

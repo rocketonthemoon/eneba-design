@@ -1,0 +1,19 @@
+{
+  "id": "52ecc4f7",
+  "name": "search",
+  "tag": "svg",
+  "parentId": "083c7170",
+  "children": [
+    "8ad84738",
+    "d879b498"
+  ],
+  "text": "",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

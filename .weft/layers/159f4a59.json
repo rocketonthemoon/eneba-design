@@ -1,0 +1,14 @@
+{
+  "id": "159f4a59",
+  "name": "Cart",
+  "tag": "span",
+  "parentId": "e705a54e",
+  "children": [],
+  "text": "Cart",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

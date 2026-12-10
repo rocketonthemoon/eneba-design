@@ -1,0 +1,13 @@
+{
+  "id": "0d08f632",
+  "name": "Global",
+  "tag": "span",
+  "parentId": "3b2bf67f",
+  "children": [],
+  "text": "Global",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

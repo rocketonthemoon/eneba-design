@@ -1,0 +1,13 @@
+{
+  "id": "e3e89687",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "2accf171",
+  "children": [],
+  "text": "Windows Store",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

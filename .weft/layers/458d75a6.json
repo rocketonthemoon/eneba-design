@@ -1,0 +1,14 @@
+{
+  "id": "458d75a6",
+  "name": "Bank Card (Visa / MC)",
+  "tag": "span",
+  "parentId": "74384910",
+  "children": [],
+  "text": "Bank Card (Visa / MC)",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

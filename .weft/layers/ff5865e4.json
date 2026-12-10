@@ -1,0 +1,14 @@
+{
+  "id": "ff5865e4",
+  "name": "Payment",
+  "tag": "span",
+  "parentId": "56faef19",
+  "children": [],
+  "text": "Payment",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

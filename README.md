@@ -24,6 +24,7 @@ Open any screen's HTML file in a browser to see it.
 | Screen | Size | File |
 | --- | --- | --- |
 | Product Detail — Desktop (1440px) | 1440px × fit-content | [product-detail/product-detail-desktop-1440px.html](product-detail/product-detail-desktop-1440px.html) |
+| Product Detail — Mobile (390px) | 390px × fit-content | [product-detail/product-detail-mobile-390px.html](product-detail/product-detail-mobile-390px.html) |
 
 ### Cart & Checkout
 
@@ -31,6 +32,8 @@ Open any screen's HTML file in a browser to see it.
 | --- | --- | --- |
 | Cart — Step 1 (1440px) | 1440px × fit-content | [cart-checkout/cart-step-1-1440px.html](cart-checkout/cart-step-1-1440px.html) |
 | Checkout Payment — Step 2 (1440px) | 1440px × fit-content | [cart-checkout/checkout-payment-step-2-1440px.html](cart-checkout/checkout-payment-step-2-1440px.html) |
+| Cart — Mobile (390px) | 390px × fit-content | [cart-checkout/cart-mobile-390px.html](cart-checkout/cart-mobile-390px.html) |
+| Checkout Payment — Mobile (390px) | 390px × fit-content | [cart-checkout/checkout-payment-mobile-390px.html](cart-checkout/checkout-payment-mobile-390px.html) |
 
 ## What's in here
 

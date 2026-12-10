@@ -1,0 +1,22 @@
+{
+  "id": "fa4d86c8",
+  "name": "Mobile PDP Header",
+  "tag": "header",
+  "parentId": "071011f7",
+  "children": [
+    "3d55d4bf",
+    "5a38ec16"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

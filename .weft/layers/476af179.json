@@ -1,0 +1,16 @@
+{
+  "id": "476af179",
+  "name": "256-bit SSL encrypted checkout",
+  "tag": "span",
+  "parentId": "429f75cb",
+  "children": [],
+  "text": "256-bit SSL encrypted checkout ",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "textAlign": "center",
+    "marginBottom": "var(--space-3)"
+  },
+  "attrs": {}
+}

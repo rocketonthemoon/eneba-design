@@ -1,0 +1,13 @@
+{
+  "id": "ce6bf825",
+  "name": "Subtotal",
+  "tag": "span",
+  "parentId": "73820adf",
+  "children": [],
+  "text": "Subtotal",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}
