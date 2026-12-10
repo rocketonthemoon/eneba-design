@@ -1,0 +1,17 @@
+{
+  "id": "71779efc",
+  "name": "0,00 €",
+  "tag": "span",
+  "parentId": "c0a76648",
+  "children": [],
+  "text": "0,00 €",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "menu-balance",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

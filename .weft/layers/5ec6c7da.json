@@ -1,0 +1,17 @@
+{
+  "id": "5ec6c7da",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "40b0e3e4",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k32",
+  "componentRootId": "ccc3a4d4",
+  "styles": {},
+  "attrs": {
+    "cx": "12",
+    "cy": "12",
+    "r": "3"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "a9e716d6",
+  "name": "Wallet Right Shell",
+  "tag": "div",
+  "parentId": "1e197eec",
+  "children": [
+    "28689dfd",
+    "9887f13a"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "minWidth": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

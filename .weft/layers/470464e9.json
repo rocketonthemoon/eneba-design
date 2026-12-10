@@ -1,0 +1,18 @@
+{
+  "id": "470464e9",
+  "name": "Cashback",
+  "tag": "a",
+  "parentId": "edf68197",
+  "children": [],
+  "text": "Cashback",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-cashback",
+  "componentRootId": "23208f61",
+  "styles": {},
+  "attrs": {
+    "href": "#cashback"
+  }
+}

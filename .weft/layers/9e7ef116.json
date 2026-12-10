@@ -1,0 +1,20 @@
+{
+  "id": "9e7ef116",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "7959d3f9",
+  "children": [
+    "eee55dcc"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-nav-item"
+  ],
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "k30",
+  "componentRootId": "7959d3f9",
+  "styles": {},
+  "attrs": {
+    "href": "#tickets"
+  }
+}

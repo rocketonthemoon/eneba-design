@@ -1,0 +1,19 @@
+{
+  "id": "18d40f26",
+  "name": "My details",
+  "tag": "a",
+  "parentId": "b06174c2",
+  "children": [],
+  "text": "My details",
+  "classes": [
+    "eneba-portal-subnav-item",
+    "eneba-portal-subnav-item--active"
+  ],
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "sub-details",
+  "componentRootId": "7959d3f9",
+  "styles": {},
+  "attrs": {
+    "href": "#my-details"
+  }
+}

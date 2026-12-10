@@ -1,0 +1,20 @@
+{
+  "id": "84fabfab",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "ef6c3886",
+  "children": [
+    "4ca7ba92",
+    "7685486f"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k6",
+  "componentRootId": "205a550e",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)"
+  },
+  "attrs": {}
+}

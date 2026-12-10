@@ -1,0 +1,25 @@
+{
+  "id": "27ff40cb",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "d4c8c4df",
+  "children": [
+    "98c9d62b",
+    "08d785c7",
+    "ab581554",
+    "726d7039",
+    "aaa7498c",
+    "2bda2223",
+    "d9d9372e"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)",
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "19px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "8687e16c",
+  "name": "settings-cog",
+  "tag": "svg",
+  "parentId": "8f0c26b3",
+  "children": [
+    "80fc3909",
+    "7c636e1d"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "k36",
+  "componentRootId": "7959d3f9",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

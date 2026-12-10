@@ -1,0 +1,21 @@
+{
+  "id": "964df41d",
+  "name": "Linked",
+  "tag": "button",
+  "parentId": "9174deaf",
+  "children": [],
+  "text": "Linked",
+  "styles": {
+    "flex": "1",
+    "minWidth": "105px",
+    "height": "44px",
+    "backgroundColor": "var(--color-portal-card)",
+    "border": "1px solid var(--color-portal-purple)",
+    "color": "var(--color-portal-purple)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

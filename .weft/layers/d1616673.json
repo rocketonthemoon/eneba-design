@@ -1,0 +1,16 @@
+{
+  "id": "d1616673",
+  "name": "Rect",
+  "tag": "rect",
+  "parentId": "ca163a7d",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "x": "9",
+    "y": "9",
+    "width": "13",
+    "height": "13",
+    "rx": "1"
+  }
+}

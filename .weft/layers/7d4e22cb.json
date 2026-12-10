@@ -1,0 +1,18 @@
+{
+  "id": "7d4e22cb",
+  "name": "Storefront Popover Preview",
+  "tag": "div",
+  "parentId": "171c14d0",
+  "children": [
+    "fa20a26c",
+    "d19c5a02"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "alignItems": "flex-start"
+  },
+  "attrs": {}
+}

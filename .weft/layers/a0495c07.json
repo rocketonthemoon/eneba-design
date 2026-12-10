@@ -1,0 +1,25 @@
+{
+  "id": "a0495c07",
+  "name": "Account Settings — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "975f75a7",
+    "1b05fb91"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "3240px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

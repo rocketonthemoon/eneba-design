@@ -1,0 +1,19 @@
+{
+  "id": "737b5c9b",
+  "name": "Personal Details Card",
+  "tag": "div",
+  "parentId": "da671265",
+  "children": [
+    "bd86bd86",
+    "c2825e60"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-12)",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

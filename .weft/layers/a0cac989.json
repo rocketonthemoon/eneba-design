@@ -1,0 +1,14 @@
+{
+  "id": "a0cac989",
+  "name": "Company code",
+  "tag": "span",
+  "parentId": "9803e4b6",
+  "children": [],
+  "text": "Company code",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

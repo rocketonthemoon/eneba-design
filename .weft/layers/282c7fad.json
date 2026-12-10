@@ -1,0 +1,21 @@
+{
+  "id": "282c7fad",
+  "name": "Cashback",
+  "tag": "button",
+  "parentId": "5f49c4e4",
+  "children": [],
+  "text": "Cashback",
+  "styles": {
+    "flex": "1",
+    "minWidth": "165px",
+    "height": "44px",
+    "backgroundColor": "var(--color-portal-card)",
+    "border": "1px solid var(--color-portal-purple)",
+    "color": "var(--color-portal-purple)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

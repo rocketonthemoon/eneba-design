@@ -1,0 +1,18 @@
+{
+  "id": "94539a6e",
+  "name": "Portal Topbar",
+  "tag": "header",
+  "parentId": "0194fd95",
+  "children": [
+    "5bdb5668",
+    "4d9285a9"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-topbar"
+  ],
+  "componentId": "eneba-portal-topbar",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

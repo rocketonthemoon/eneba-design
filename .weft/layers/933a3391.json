@@ -1,0 +1,19 @@
+{
+  "id": "933a3391",
+  "name": "ST",
+  "tag": "div",
+  "parentId": "8f1fcad3",
+  "children": [],
+  "text": "ST",
+  "styles": {
+    "width": "32px",
+    "height": "32px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

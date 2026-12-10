@@ -1,0 +1,17 @@
+{
+  "id": "65fb7646",
+  "name": "€0.00",
+  "tag": "span",
+  "parentId": "ebe5ebc5",
+  "children": [],
+  "text": "€0.00",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "topup-amount",
+  "componentRootId": "205a550e",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

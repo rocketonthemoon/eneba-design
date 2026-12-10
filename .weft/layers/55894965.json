@@ -1,0 +1,24 @@
+{
+  "id": "55894965",
+  "name": "pencil",
+  "tag": "svg",
+  "parentId": "20cf8cff",
+  "children": [
+    "8df80e9f",
+    "f0db90f8"
+  ],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

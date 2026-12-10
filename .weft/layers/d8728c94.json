@@ -1,0 +1,14 @@
+{
+  "id": "d8728c94",
+  "name": "https://www.eneba.com/en/user…",
+  "tag": "span",
+  "parentId": "533570d8",
+  "children": [],
+  "text": "https://www.eneba.com/en/user/enebian-user",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-purple)"
+  },
+  "attrs": {}
+}

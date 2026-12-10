@@ -1,0 +1,15 @@
+{
+  "id": "fa20a26c",
+  "name": "STOREFRONT ACCOUNT POPOVER (W…",
+  "tag": "span",
+  "parentId": "7d4e22cb",
+  "children": [],
+  "text": "STOREFRONT ACCOUNT POPOVER (WWW.ENEBA.COM)",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-muted)",
+    "letterSpacing": "0.4px"
+  },
+  "attrs": {}
+}

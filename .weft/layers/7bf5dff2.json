@@ -1,0 +1,16 @@
+{
+  "id": "7bf5dff2",
+  "name": "Settings Footer Slot",
+  "tag": "div",
+  "parentId": "ed47609b",
+  "children": [
+    "a859407a"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

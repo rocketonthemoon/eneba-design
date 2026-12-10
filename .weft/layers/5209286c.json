@@ -1,0 +1,14 @@
+{
+  "id": "5209286c",
+  "name": "CASHBACK BALANCE",
+  "tag": "span",
+  "parentId": "e4b10a0d",
+  "children": [],
+  "text": "CASHBACK BALANCE ",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

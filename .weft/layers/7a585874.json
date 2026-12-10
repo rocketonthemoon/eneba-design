@@ -1,0 +1,25 @@
+{
+  "id": "7a585874",
+  "name": "My Account Overview — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "8cea6562",
+    "edd8942f"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "5320px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

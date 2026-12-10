@@ -1,0 +1,16 @@
+{
+  "id": "04360a9f",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "d620f38f",
+  "children": [
+    "d05dc9dc",
+    "cd42b03b"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-banner"
+  ],
+  "styles": {},
+  "attrs": {}
+}

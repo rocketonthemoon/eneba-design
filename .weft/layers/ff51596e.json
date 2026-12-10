@@ -1,0 +1,16 @@
+{
+  "id": "ff51596e",
+  "name": "How to buy",
+  "tag": "span",
+  "parentId": "e96779d1",
+  "children": [],
+  "text": "How to buy",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k15",
+  "componentRootId": "6333ed0e",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

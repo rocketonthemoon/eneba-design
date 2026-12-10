@@ -1,0 +1,30 @@
+{
+  "id": "98f74493",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "4eb58984",
+  "children": [
+    "e6a9c715",
+    "19f97663"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k46",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "height": "40px",
+    "padding": "0 var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "600",
+    "textAlign": "left"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

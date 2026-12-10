@@ -1,0 +1,26 @@
+{
+  "id": "bda456fb",
+  "name": "wallet",
+  "tag": "svg",
+  "parentId": "33ba794b",
+  "children": [
+    "b162b4f3",
+    "2b71b77a"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k9",
+  "componentRootId": "23208f61",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

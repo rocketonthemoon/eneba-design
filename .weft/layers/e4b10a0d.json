@@ -1,0 +1,21 @@
+{
+  "id": "e4b10a0d",
+  "name": "Mobile Cashback Card",
+  "tag": "div",
+  "parentId": "b3c111ed",
+  "children": [
+    "5209286c",
+    "fbc16661",
+    "8007cfaf",
+    "1cfe69da"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10)",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

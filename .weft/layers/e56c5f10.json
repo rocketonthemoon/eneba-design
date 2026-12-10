@@ -1,0 +1,23 @@
+{
+  "id": "e56c5f10",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "ef239285",
+  "children": [
+    "020036aa",
+    "86510ef0"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k1",
+  "componentRootId": "ef239285",
+  "styles": {
+    "padding": "var(--space-12)",
+    "borderBottom": "1px solid var(--color-portal-divider)",
+    "display": "flex",
+    "alignItems": "flex-start",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

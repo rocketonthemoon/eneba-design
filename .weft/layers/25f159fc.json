@@ -1,0 +1,17 @@
+{
+  "id": "25f159fc",
+  "name": "2 of 6 tasks completed",
+  "tag": "span",
+  "parentId": "98c6627b",
+  "children": [],
+  "text": "2 of 6 tasks completed",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "completion-sub",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "400",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

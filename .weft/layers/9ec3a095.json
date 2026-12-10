@@ -1,0 +1,14 @@
+{
+  "id": "9ec3a095",
+  "name": "Date range",
+  "tag": "span",
+  "parentId": "18d16d19",
+  "children": [],
+  "text": "Date range",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-purple)"
+  },
+  "attrs": {}
+}

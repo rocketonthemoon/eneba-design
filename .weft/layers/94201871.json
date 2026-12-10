@@ -1,0 +1,16 @@
+{
+  "id": "94201871",
+  "name": "Recent Purchases Card",
+  "tag": "div",
+  "parentId": "171c14d0",
+  "children": [
+    "59ebd7f8",
+    "5c317673"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "a71b6243",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "54d2cf00",
+  "children": [
+    "cccef12c"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k10",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

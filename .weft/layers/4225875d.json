@@ -1,0 +1,14 @@
+{
+  "id": "4225875d",
+  "name": "My account • Overview",
+  "tag": "span",
+  "parentId": "35f22da3",
+  "children": [],
+  "text": "My account • Overview",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

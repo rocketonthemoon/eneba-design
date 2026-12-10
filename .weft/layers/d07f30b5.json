@@ -1,0 +1,14 @@
+{
+  "id": "d07f30b5",
+  "name": "My profile",
+  "tag": "span",
+  "parentId": "84fd4e49",
+  "children": [],
+  "text": "My profile",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

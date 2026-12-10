@@ -1,0 +1,20 @@
+{
+  "id": "c0634a79",
+  "name": "Mobile 2FA Card",
+  "tag": "div",
+  "parentId": "03d14b6f",
+  "children": [
+    "01ecd615",
+    "8ce35048",
+    "7992f741"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10)",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

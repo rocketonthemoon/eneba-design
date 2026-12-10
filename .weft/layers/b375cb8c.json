@@ -1,0 +1,30 @@
+{
+  "id": "b375cb8c",
+  "name": "Connect",
+  "tag": "button",
+  "parentId": "95c0db92",
+  "children": [],
+  "text": "✓ Connected",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "connect-btn",
+  "componentRootId": "95c0db92",
+  "componentOverrides": {
+    "text": true,
+    "styles": [
+      "backgroundColor",
+      "color"
+    ]
+  },
+  "styles": {
+    "width": "128px",
+    "height": "44px",
+    "backgroundColor": "transparent",
+    "color": "var(--color-portal-balance)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

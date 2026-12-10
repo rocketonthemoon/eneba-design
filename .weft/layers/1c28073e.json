@@ -1,0 +1,19 @@
+{
+  "id": "1c28073e",
+  "name": "Mobile Personal Card",
+  "tag": "div",
+  "parentId": "03d14b6f",
+  "children": [
+    "6586c0ce",
+    "28e676b2"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10)",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

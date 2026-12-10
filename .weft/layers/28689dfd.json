@@ -1,0 +1,20 @@
+{
+  "id": "28689dfd",
+  "name": "Wallet Content Area",
+  "tag": "main",
+  "parentId": "a9e716d6",
+  "children": [
+    "971cfee3",
+    "09e07d19",
+    "d620f38f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) var(--space-16) var(--space-20) var(--space-16)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

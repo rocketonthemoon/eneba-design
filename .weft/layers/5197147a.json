@@ -1,0 +1,15 @@
+{
+  "id": "5197147a",
+  "name": "Polygon",
+  "tag": "polygon",
+  "parentId": "505e1225",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k27",
+  "componentRootId": "d19c5a02",
+  "styles": {},
+  "attrs": {
+    "points": "6 3 18 3 22 9 12 22 2 9"
+  }
+}

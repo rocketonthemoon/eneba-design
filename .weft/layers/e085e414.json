@@ -1,0 +1,14 @@
+{
+  "id": "e085e414",
+  "name": "Clear filters",
+  "tag": "span",
+  "parentId": "c8ca65f7",
+  "children": [],
+  "text": "Clear filters",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-purple)"
+  },
+  "attrs": {}
+}

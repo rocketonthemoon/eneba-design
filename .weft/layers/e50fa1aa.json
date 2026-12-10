@@ -1,0 +1,22 @@
+{
+  "id": "e50fa1aa",
+  "name": "Linked Apps Stack",
+  "tag": "div",
+  "parentId": "79720120",
+  "children": [
+    "ce9acf3d",
+    "886b5703",
+    "37b8638c",
+    "34fc7e66",
+    "7e5fc650",
+    "5fb9af3b",
+    "8c6fcc64"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ed47609b",
+  "name": "Settings Right Shell",
+  "tag": "div",
+  "parentId": "1b05fb91",
+  "children": [
+    "556eab7a",
+    "7bf5dff2"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "minWidth": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

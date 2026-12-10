@@ -1,0 +1,14 @@
+{
+  "id": "fe5bdaa4",
+  "name": "Settings • My details",
+  "tag": "span",
+  "parentId": "192ae5ae",
+  "children": [],
+  "text": "Settings • My details",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

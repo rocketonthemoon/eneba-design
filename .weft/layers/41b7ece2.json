@@ -1,0 +1,20 @@
+{
+  "id": "41b7ece2",
+  "name": "Mobile Username Card",
+  "tag": "div",
+  "parentId": "03d14b6f",
+  "children": [
+    "b2807927",
+    "0cc38655",
+    "9fd7c9e0"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10)",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

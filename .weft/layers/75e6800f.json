@@ -1,0 +1,15 @@
+{
+  "id": "75e6800f",
+  "name": "TRANSACTIONS",
+  "tag": "h2",
+  "parentId": "d620f38f",
+  "children": [],
+  "text": "TRANSACTIONS",
+  "classes": [
+    "eneba-portal-h1"
+  ],
+  "styles": {
+    "marginTop": "var(--space-6)"
+  },
+  "attrs": {}
+}

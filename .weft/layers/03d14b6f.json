@@ -1,0 +1,22 @@
+{
+  "id": "03d14b6f",
+  "name": "Mobile Settings Stack",
+  "tag": "div",
+  "parentId": "192ae5ae",
+  "children": [
+    "33c44b59",
+    "41b7ece2",
+    "1c28073e",
+    "725687e8",
+    "4681bcbf",
+    "c0634a79"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -594,6 +594,154 @@
   color: var(--color-text-black);
 }
 
+.eneba-portal-topbar {
+  width: 100%;
+  height: 70px;
+  background-color: var(--color-portal-header);
+  padding-left: var(--space-12);
+  padding-right: var(--space-12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.eneba-portal-sidebar {
+  width: 240px;
+  background-color: var(--color-portal-sidebar);
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-12);
+  flex-shrink: 0;
+}
+
+.eneba-portal-nav-item {
+  width: 100%;
+  min-height: 48px;
+  padding-left: var(--space-10);
+  padding-right: var(--space-8);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.eneba-portal-nav-item--active {
+  background-color: var(--color-portal-sidebar-active);
+  font-weight: 800;
+}
+
+.eneba-portal-subnav-item {
+  width: 100%;
+  min-height: 34px;
+  padding: 5px var(--space-8) 5px 50px;
+  display: flex;
+  align-items: center;
+  color: var(--color-text-secondary);
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  font-weight: 400;
+  line-height: 18px;
+  text-decoration: none;
+}
+
+.eneba-portal-subnav-item--active {
+  color: var(--color-text);
+  font-weight: 800;
+}
+
+.eneba-portal-card {
+  width: 100%;
+  background-color: var(--color-portal-card);
+  box-shadow: var(--shadow-portal-card);
+  border-radius: var(--radius-0);
+  display: flex;
+  flex-direction: column;
+}
+
+.eneba-portal-h1 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-18);
+  font-weight: 800;
+  line-height: 24px;
+  letter-spacing: 0.4px;
+  color: var(--color-portal-text);
+  margin: 0;
+}
+
+.eneba-portal-banner {
+  width: 100%;
+  min-height: 44px;
+  background-color: var(--color-portal-amber-bg);
+  padding: var(--space-5) var(--space-8);
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  color: var(--color-portal-amber-text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  font-weight: 600;
+}
+
+.eneba-portal-btn-purple {
+  height: 40px;
+  padding-left: var(--space-10);
+  padding-right: var(--space-10);
+  background-color: var(--color-portal-purple);
+  color: var(--color-text);
+  border: none;
+  border-radius: var(--radius-0);
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.eneba-portal-icon-sq {
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--color-portal-purple);
+  background-color: var(--color-portal-card);
+  color: var(--color-portal-purple);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-0);
+  flex-shrink: 0;
+}
+
+.eneba-portal-field {
+  height: 40px;
+  background-color: var(--color-portal-card);
+  border: 1px solid var(--color-portal-border);
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: var(--fs-13);
+  color: var(--color-portal-text);
+}
+
+.eneba-portal-footer {
+  width: 100%;
+  background-color: var(--color-portal-footer);
+  color: var(--color-portal-text);
+  padding: var(--space-12) var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 button { font: inherit; color: inherit; }
 body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -4346,787 +4494,1144 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.wallet-main {
-  width: 100%;
-  padding-top: var(--space-12);
-  padding-bottom: var(--space-20);
+.eneba-wallet-desktop-1440px {
+  position: relative;
+  width: 1440px;
+  height: fit-content;
+  background-color: var(--color-portal-bg);
+  overflow: hidden;
+  color: var(--color-portal-text);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  background-color: var(--color-bg-primary);
+  font-family: var(--font-sans);
 }
 
-.wallet-container {
-  width: 1200px;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-12);
-}
-
-.wallet-tabs-slot {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-}
-
-.account-tabs-bar {
-  width: 100%;
+.link-12 {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-10);
-  flex-wrap: wrap;
+  height: 44px;
+  text-decoration: none;
 }
 
-.tabs-row {
-  display: flex;
-  align-items: center;
-  gap: var(--space-4);
-  flex-wrap: wrap;
+.eneba-logo-7 {
+  width: 100px;
+  height: 31px;
 }
 
-.wallet-summary-pill {
-  display: flex;
-  align-items: center;
-  gap: var(--space-10);
-  padding: var(--space-5) var(--space-10);
+.en {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
   background-color: var(--color-bg-tile);
-  box-shadow: var(--shadow-tile);
-}
-
-.eneba-wallet-balance-2 {
-  font-size: var(--fs-10);
-  font-weight: 800;
-  color: var(--color-cashback);
-  letter-spacing: 0.4px;
-}
-
-.layer-15-85 {
-  font-size: var(--fs-19);
-  font-weight: 800;
-  line-height: 22px;
-  color: var(--color-text);
-}
-
-.top-up-2 {
-  width: 96px;
-  height: 34px;
+  border: 2px solid var(--color-cashback);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-size: var(--fs-12);
+  font-weight: 800;
+  color: var(--color-text);
+  flex-shrink: 0;
 }
 
-.wallet-title-row {
+.portal-body {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  background-color: var(--color-portal-bg);
+}
+
+.wallet-sidebar-slot {
+  width: 240px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-portal-sidebar);
+}
+
+.column-47 {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-portal-sidebar-active);
+  padding-bottom: var(--space-4);
+}
+
+.wallet-right-shell {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wallet-content-area {
+  width: 100%;
+  padding: var(--space-12) var(--space-16) var(--space-20) var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.balance-account-overview {
+  font-size: var(--fs-12);
+  font-weight: 600;
+  color: var(--color-portal-muted);
+}
+
+.wallet-card-slot {
+  width: 100%;
+  max-width: 1060px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.row-97 {
+  padding: var(--space-12);
+  border-bottom: 1px solid var(--color-portal-divider);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.total-balance {
+  font-size: var(--fs-11);
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: var(--color-portal-text);
+}
+
+.layer-0-00 {
+  font-size: var(--fs-30);
+  font-weight: 800;
+  line-height: 36px;
+  color: var(--color-portal-balance);
+}
+
+.approximate-balance-calculate {
+  font-size: var(--fs-12);
+  line-height: 17px;
+  color: var(--color-portal-muted);
+}
+
+.account-overview {
+  display: none;
+  height: 36px;
+  padding: 0 var(--space-8);
+  border: 1px solid var(--color-portal-purple);
+  background-color: transparent;
+  color: var(--color-portal-purple);
+  font-size: var(--fs-12);
+  font-weight: 800;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.row-98 {
+  padding: var(--space-10) var(--space-12);
+  border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-8);
 }
 
-.eneba-wallet-cashback {
-  font-size: var(--fs-26);
+.top-up-balance {
+  font-size: var(--fs-12);
   font-weight: 800;
-  line-height: 32px;
-  color: var(--color-text);
-  margin: 0;
+  letter-spacing: 0.3px;
+  color: var(--color-portal-text);
 }
 
-.manage-your-eneba-balance-re {
-  font-size: var(--fs-13);
-  font-weight: 400;
-  color: var(--color-text-secondary);
-}
-
-.wallet-columns {
-  width: 100%;
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-12);
-}
-
-.wallet-left-column {
-  width: 780px;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-12);
-  flex-shrink: 0;
-}
-
-.wallet-balance-card {
-  background-color: var(--color-bg-tile);
-  border-color: var(--color-border-white);
-  box-shadow: var(--shadow-tile);
-}
-
-.row-97 {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--space-10);
-  flex-wrap: wrap;
-}
-
-.wallet {
-  width: 18px;
-  height: 18px;
-  color: var(--color-cashback);
-}
-
-.total-eneba-wallet-balance {
-  font-size: var(--fs-11);
-  font-weight: 800;
-  color: var(--color-cashback);
-  letter-spacing: 0.6px;
-}
-
-.row-98 {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-6);
-  flex-wrap: wrap;
-}
-
-.layer-15-85-2 {
-  font-size: var(--fs-30);
-  font-weight: 800;
-  line-height: 36px;
-  color: var(--color-text);
-}
-
-.top-up-wallet {
-  width: 148px;
-  height: 44px;
-  font-size: var(--fs-14);
-}
-
-.redeem-gift-card {
-  width: 164px;
-  height: 44px;
-  font-size: var(--fs-13);
+.can-only-be-spent-on-the-eneb {
+  font-size: var(--fs-12);
+  color: var(--color-portal-muted);
 }
 
 .row-99 {
   display: flex;
+  align-items: center;
   gap: var(--space-8);
-  flex-wrap: wrap;
+  flex-shrink: 0;
 }
 
-.column-47 {
-  flex: 1;
-  min-width: 220px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
+.layer-0-00-2 {
+  font-size: var(--fs-22);
+  font-weight: 600;
+  color: var(--color-portal-text);
 }
 
 .row-100 {
+  padding: var(--space-10) var(--space-12);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: var(--space-8);
 }
 
-.layer-3-45 {
-  font-size: var(--fs-16);
-  font-weight: 800;
-  color: var(--color-lime);
+.cashback-2 {
+  margin-top: var(--space-6);
 }
 
-.row-101 {
-  width: 100%;
-  height: 6px;
-  background-color: var(--color-bg-section-alt);
-  display: flex;
-}
-
-.frame-31 {
-  width: 69%;
-  height: 6px;
-  background-color: var(--color-cashback);
-}
-
-.layer-1-55-more-to-reach-the-5-00 {
-  font-size: var(--fs-12);
-  font-weight: 400;
-  line-height: 17px;
-  color: var(--color-text-secondary);
+.portal-cashback-card {
+  padding: var(--space-12);
+  gap: var(--space-6);
 }
 
 .column-48 {
-  flex: 1;
-  min-width: 220px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: var(--space-4);
-}
-
-.pending-cashback {
+  gap: var(--space-2);
   font-size: var(--fs-12);
-  font-weight: 800;
-  color: var(--color-text-secondary);
-}
-
-.claim-2-10-to-wallet {
-  width: 100%;
-  height: 44px;
-  font-size: var(--fs-13);
-}
-
-.row-102 {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-6);
-}
-
-.instant-eur-deposit-zero-wa {
-  font-size: var(--fs-12);
-  font-weight: 600;
-  color: var(--color-text-secondary);
-}
-
-.select-amount {
-  font-size: var(--fs-11);
-  font-weight: 800;
-  color: var(--color-text-muted);
-  letter-spacing: 0.4px;
-}
-
-.row-103 {
-  display: flex;
-  gap: var(--space-4);
-  flex-wrap: wrap;
-}
-
-.layer-5-3 {
-  width: 92px;
-}
-
-.frame-32 {
-  flex: 1;
-  min-width: 160px;
-}
-
-.button-4 {
-  flex: 1;
-  min-width: 210px;
-  padding: var(--space-6) var(--space-8);
-}
-
-.layer-4242 {
-  font-size: var(--fs-11);
-  font-weight: 600;
-  color: var(--color-cashback);
-}
-
-.button-5 {
-  flex: 1;
-  min-width: 140px;
-  padding: var(--space-6) var(--space-8);
-}
-
-.instant {
-  font-size: var(--fs-11);
-  font-weight: 600;
-  color: var(--color-text-secondary);
-}
-
-.row-104 {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-8);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--color-border-subtle);
-}
-
-.top-up-20-00 {
-  width: 240px;
-  height: 44px;
-  font-size: var(--fs-15);
-}
-
-.row-105 {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-6);
-  flex-wrap: wrap;
-}
-
-.row-106 {
-  display: flex;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-}
-
-.all {
-  height: 32px;
-  padding: 0 var(--space-6);
-  font-size: var(--fs-12);
-}
-
-.wallet-transaction-row {
-  width: 100%;
-  background-color: var(--color-bg-section-alt);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8) var(--space-10);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-8);
-}
-
-.row-107 {
-  display: flex;
-  align-items: center;
-  gap: var(--space-6);
-  min-width: 0;
-  flex: 1;
-}
-
-.row-108 {
-  width: 36px;
-  height: 36px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-border-subtle);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+  line-height: 19px;
+  color: var(--color-portal-muted);
 }
 
 .column-49 {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
-  min-width: 0;
+  padding-top: var(--space-2);
 }
 
-.order-en-894210-minecraft {
-  font-size: var(--fs-14);
+.layer-0-00-3 {
+  color: var(--color-portal-text);
+}
+
+.your-cashback-payouts {
+  font-size: var(--fs-13);
   font-weight: 800;
-  line-height: 18px;
-  color: var(--color-text);
+  letter-spacing: 0.3px;
+  color: var(--color-portal-text);
 }
 
-.dec-10-2026-14-22-utc-wa {
-  font-size: var(--fs-12);
-  font-weight: 400;
-  line-height: 16px;
-  color: var(--color-text-muted);
+.alert-circle {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.row-101 {
+  display: flex;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.frame-31 {
+  flex: 1;
+  min-width: 220px;
 }
 
 .column-50 {
+  flex: 1;
+  min-width: 240px;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
   gap: var(--space-2);
-  flex-shrink: 0;
 }
 
-.layer-16-81-4 {
-  font-size: var(--fs-16);
-  font-weight: 800;
-  line-height: 20px;
-  color: var(--color-text);
-}
-
-.completed {
-  height: 20px;
-  font-size: var(--fs-10);
-}
-
-.layer-16-81-5 {
-  font-size: var(--fs-16);
-  font-weight: 800;
-  line-height: 20px;
-  color: var(--color-cashback);
-}
-
-.layer-16-81-6 {
-  font-size: var(--fs-16);
-  font-weight: 800;
-  line-height: 20px;
-  color: var(--color-lime);
-}
-
-.wallet-right-column {
-  width: 396px;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-12);
-  flex-shrink: 0;
-}
-
-.enter-your-15-digit-eneba-gif {
+.date-range {
   font-size: var(--fs-12);
-  font-weight: 400;
-  line-height: 18px;
-  color: var(--color-text-secondary);
-}
-
-.xxxxx-xxxxx-xxxxx {
-  flex: 1;
-  color: var(--color-text-muted);
-}
-
-.apply-2 {
-  width: 96px;
-  height: 44px;
-  font-size: var(--fs-14);
-}
-
-.row-109 {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-4);
-  padding-bottom: var(--space-4);
-  border-bottom: 1px solid var(--color-border-subtle);
-}
-
-.row-110 {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--space-4);
-}
-
-.claim-rewards-in-orders {
-  height: 44px;
-  font-size: var(--fs-13);
-}
-
-.mobile-wallet-main {
-  width: 100%;
-  padding: var(--space-10) var(--space-8) var(--space-16) var(--space-8);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-10);
-  background-color: var(--color-bg-primary);
-}
-
-.mobile-account-switcher {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-4);
-  width: 100%;
-}
-
-.wishlist-4-2 {
-  flex: 1;
-  min-width: 165px;
-  height: 44px;
-  font-size: var(--fs-13);
-}
-
-.eneba-wallet-4 {
-  font-size: var(--fs-22);
   font-weight: 800;
-  line-height: 28px;
-  color: var(--color-text);
-  margin: 0;
+  color: var(--color-portal-purple);
 }
 
-.mobile-wallet-stack {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-10);
-}
-
-.layer-10-2 {
-  flex: 1;
-  min-width: 72px;
-}
-
-.frame-33 {
-  padding: var(--space-6) var(--space-8);
-}
-
-.change {
-  font-size: var(--fs-12);
+.past-day-past-month-this {
+  font-size: var(--fs-11);
+  color: var(--color-portal-purple);
   font-weight: 600;
-  color: var(--color-cashback);
 }
 
-.top-up-20-00-2 {
-  height: 44px;
-  font-size: var(--fs-14);
-}
-
-.settings-nav-slot {
-  width: 260px;
-  flex-shrink: 0;
+.row-102 {
   display: flex;
-  flex-direction: column;
   gap: var(--space-6);
-}
-
-.settings-nav {
-  width: 260px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-6) 0;
-  display: flex;
-  flex-direction: column;
-  flex-shrink: 0;
-}
-
-.settings-panels-column {
-  width: 916px;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-12);
-  flex-shrink: 0;
-}
-
-.row-111 {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-8);
   flex-wrap: wrap;
-  padding-bottom: var(--space-8);
-  border-bottom: 1px solid var(--color-border-subtle);
+  align-items: center;
 }
 
-.mk {
-  width: 64px;
-  height: 64px;
-  background-color: var(--color-bg-tile);
-  border: 2px solid var(--color-yellow);
+.from {
+  width: 110px;
+  color: var(--color-portal-muted);
+}
+
+.layer-12 {
+  color: var(--color-portal-muted);
+}
+
+.product-name {
+  flex: 1;
+  min-width: 200px;
+  color: var(--color-portal-muted);
+}
+
+.order-number {
+  flex: 1;
+  min-width: 180px;
+  color: var(--color-portal-muted);
+}
+
+.clear-filters {
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-portal-purple);
+}
+
+.row-103 {
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: var(--fs-22);
-  font-weight: 800;
-  color: var(--color-text);
+  justify-content: flex-end;
+  gap: var(--space-8);
 }
 
-.edit-avatar {
-  width: 144px;
+.download-csv-format {
+  height: 40px;
+  padding: 0 var(--space-10);
+  background-color: var(--color-portal-card);
+  border: 1px solid var(--color-portal-purple);
+  color: var(--color-portal-purple);
+  font-size: var(--fs-12);
+  font-weight: 800;
+}
+
+.reports-use-coordinated-unive {
+  font-size: var(--fs-11);
+  color: var(--color-portal-muted);
+}
+
+.redeem-gift-card-gate {
+  padding: var(--space-16);
+  align-items: center;
+  text-align: center;
+  gap: var(--space-6);
+  max-width: 680px;
+}
+
+.alert-circle-2 {
+  width: 28px;
+  height: 28px;
+  color: var(--color-portal-purple);
+}
+
+.cannot-add-funds {
+  font-size: var(--fs-16);
+  font-weight: 800;
+  color: var(--color-portal-text);
+  letter-spacing: 0.3px;
+}
+
+.to-freely-use-eneba-account-f {
+  font-size: var(--fs-13);
+  line-height: 19px;
+  color: var(--color-portal-muted);
+  max-width: 460px;
+}
+
+.update-account {
+  width: 180px;
   height: 44px;
   font-size: var(--fs-13);
+}
+
+.wallet-footer-slot {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .column-51 {
-  flex: 1;
-  min-width: 380px;
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-}
-
-.row-112 {
-  display: flex;
-  justify-content: flex-end;
-}
-
-.save-profile {
-  width: 200px;
-  height: 44px;
-  font-size: var(--fs-14);
-}
-
-.row-113 {
-  background-color: var(--color-bg-section-alt);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8) var(--space-10);
-  display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--space-8);
+  gap: var(--space-5);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--color-portal-border);
 }
 
-.row-114 {
-  display: flex;
-  gap: var(--space-4);
-  flex-shrink: 0;
-}
-
-.backup-codes {
-  width: 132px;
-  height: 44px;
+.more-convenient-with-the-app {
   font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-portal-text);
 }
 
-.manage-2fa {
+.row-104 {
+  display: flex;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.get-it-on-google-play {
   height: 44px;
   padding: 0 var(--space-10);
-  font-size: var(--fs-13);
-}
-
-.update-password {
-  width: 156px;
-  height: 44px;
-  font-size: var(--fs-13);
-}
-
-.sign-out-other-devices {
-  width: 184px;
-  height: 36px;
-  font-size: var(--fs-12);
-}
-
-.row-115 {
-  background-color: var(--color-bg-section-alt);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-6) var(--space-8);
+  background-color: var(--color-text-black);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-}
-
-.revoke-access {
+  justify-content: center;
   font-size: var(--fs-12);
   font-weight: 800;
-  color: var(--color-danger-bright);
+  text-decoration: none;
 }
 
-.row-116 {
-  flex: 1;
-  min-width: 390px;
-  background-color: var(--color-bg-section-alt);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8);
+.row-105 {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-6);
-}
-
-.connected-mantas-gmail-com {
-  font-size: var(--fs-12);
-  color: var(--color-cashback);
-}
-
-.disconnect {
-  width: 110px;
-  height: 36px;
-  font-size: var(--fs-12);
-}
-
-.settings-toggle-row {
-  width: 100%;
-  background-color: var(--color-bg-section-alt);
-  border: 1px solid var(--color-border-subtle);
-  padding: var(--space-8) var(--space-10);
-  display: flex;
-  align-items: center;
   justify-content: space-between;
   gap: var(--space-10);
+  flex-wrap: wrap;
 }
 
 .column-52 {
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
-  min-width: 0;
-  flex: 1;
+  min-width: 130px;
 }
 
-.button-6 {
-  width: 52px;
+.about-eneba {
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-portal-text);
+  margin-bottom: var(--space-2);
+}
+
+.column-53 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 110px;
+}
+
+.column-54 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 120px;
+}
+
+.column-55 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 120px;
+}
+
+.row-106 {
+  display: flex;
+  gap: var(--space-4);
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-portal-text);
+}
+
+.column-56 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-top: var(--space-4);
+}
+
+.button-4 {
+  width: fit-content;
   height: 44px;
+  padding: 0 var(--space-8);
   background-color: transparent;
-  border: none;
-  padding: 0;
+  border: 1px solid var(--color-portal-purple);
+  color: var(--color-portal-purple);
   display: flex;
   align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
+  gap: var(--space-4);
+  font-size: var(--fs-12);
+  font-weight: 800;
 }
 
-.row-117 {
-  width: 48px;
-  height: 26px;
-  background-color: var(--color-teal);
-  border: 1px solid var(--color-cashback);
-  padding: 3px;
+.copyright-2026-eneba-all-r-3 {
+  font-size: var(--fs-11);
+  line-height: 17px;
+  color: var(--color-portal-muted);
+}
+
+.eneba-wallet-mobile-390px {
+  position: relative;
+  width: 390px;
+  height: fit-content;
+  background-color: var(--color-portal-bg);
+  overflow: hidden;
+  color: var(--color-portal-text);
   display: flex;
-  align-items: center;
-  justify-content: flex-end;
+  flex-direction: column;
+  font-family: var(--font-sans);
 }
 
-.frame-34 {
-  width: 18px;
-  height: 18px;
-  background-color: var(--color-text-black);
-}
-
-.row-118 {
-  width: 48px;
-  height: 26px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-cashback);
-  padding: 3px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  border-color: var(--color-border-muted);
-}
-
-.frame-35 {
-  width: 18px;
-  height: 18px;
-  background-color: var(--color-text-secondary);
-}
-
-.row-119 {
+.portal-mobile-topbar {
+  width: 100%;
+  height: 60px;
+  background-color: var(--color-portal-header);
+  padding: 0 var(--space-8);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-8);
-  padding-top: var(--space-6);
-  border-top: 1px solid var(--color-border-subtle);
-  flex-wrap: wrap;
+  flex-shrink: 0;
 }
 
-.download-my-data {
-  width: 168px;
+.menu-2 {
+  width: 44px;
   height: 44px;
-  font-size: var(--fs-13);
-}
-
-.delete-account {
-  width: 152px;
-  height: 44px;
-  font-size: var(--fs-13);
-  border-color: var(--color-danger);
-  color: var(--color-danger-bright);
-}
-
-.mobile-settings-pills {
+  background-color: transparent;
+  border: none;
+  color: var(--color-text);
   display: flex;
-  gap: var(--space-3);
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.link-13 {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.eneba-logo-8 {
+  width: 94px;
+  height: 29px;
+}
+
+.en-2 {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-tile);
+  border: 2px solid var(--color-cashback);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-11);
+  font-weight: 800;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.mobile-portal-main {
+  width: 100%;
+  padding: var(--space-10) var(--space-8) var(--space-16) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  background-color: var(--color-portal-bg);
+}
+
+.mobile-balance-tabs {
+  display: flex;
   flex-wrap: wrap;
+  gap: var(--space-3);
   width: 100%;
 }
 
-.profile {
+.account-overview-2 {
   flex: 1;
-  min-width: 80px;
+  min-width: 165px;
   height: 44px;
   font-size: var(--fs-12);
 }
 
-.mk-2 {
-  width: 52px;
-  height: 52px;
-  background-color: var(--color-bg-tile);
-  border: 2px solid var(--color-yellow);
+.transactions {
+  flex: 1;
+  min-width: 165px;
+  height: 44px;
+  background-color: var(--color-portal-card);
+  border: 1px solid var(--color-portal-purple);
+  color: var(--color-portal-purple);
+  font-size: var(--fs-12);
+  font-weight: 800;
+}
+
+.mobile-wallet-slot {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.mobile-cashback-card {
+  padding: var(--space-10);
+  gap: var(--space-5);
+}
+
+.cashback-balance {
+  font-size: var(--fs-12);
+  font-weight: 800;
+  color: var(--color-portal-text);
+}
+
+.layer-0-00-4 {
+  font-size: var(--fs-26);
+  font-weight: 800;
+  color: var(--color-portal-balance);
+}
+
+.mobile-redeem-gate {
+  padding: var(--space-12);
+  align-items: center;
+  text-align: center;
+  gap: var(--space-5);
+}
+
+.alert-circle-3 {
+  width: 24px;
+  height: 24px;
+  color: var(--color-portal-purple);
+}
+
+.cannot-add-funds-2 {
+  font-size: var(--fs-15);
+  font-weight: 800;
+  color: var(--color-portal-text);
+}
+
+.update-account-2 {
+  width: 100%;
+  height: 44px;
+  font-size: var(--fs-13);
+}
+
+.settings-content-area {
+  width: 100%;
+  padding: var(--space-12) var(--space-16) var(--space-20) var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.settings-main-stack {
+  width: 100%;
+  max-width: 1060px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.username-card {
+  padding: var(--space-12);
+  gap: var(--space-8);
+}
+
+.pencil {
+  width: 18px;
+  height: 18px;
+  color: var(--color-portal-muted);
+}
+
+.row-107 {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-20);
+  flex-wrap: wrap;
+}
+
+.enebian-user {
+  font-size: var(--fs-13);
+  font-weight: 600;
+  color: var(--color-portal-muted);
+  min-width: 220px;
+}
+
+.https-www-eneba-com-en-user {
+  font-size: var(--fs-13);
+  font-weight: 600;
+  color: var(--color-portal-purple);
+}
+
+.copy-doc {
+  width: 16px;
+  height: 16px;
+  color: var(--color-portal-muted);
+}
+
+.layer-13 {
+  font-size: var(--fs-13);
+  color: var(--color-portal-muted);
+}
+
+.row-108 {
+  display: flex;
+  gap: var(--space-20);
+  flex-wrap: wrap;
+}
+
+.layer-14 {
+  font-size: var(--fs-13);
+  color: var(--color-portal-muted);
+  min-width: 220px;
+}
+
+.column-57 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 140px;
+}
+
+.linked-accounts {
+  margin-top: var(--space-4);
+}
+
+.portal-linked-app-row {
+  padding: var(--space-8) var(--space-12);
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.row-109 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-width: 0;
+}
+
+.f {
+  width: 32px;
+  height: 32px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: var(--fs-18);
+  font-size: var(--fs-16);
+  font-weight: 800;
+  color: var(--color-portal-text);
+  flex-shrink: 0;
+}
+
+.facebook {
+  font-size: var(--fs-14);
+  font-weight: 800;
+  color: var(--color-portal-text);
+}
+
+.connect {
+  width: 128px;
+  height: 44px;
+}
+
+.row-110 {
+  padding: var(--space-8) var(--space-12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  border-bottom: 1px solid var(--color-portal-divider);
+}
+
+.st {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-16);
+  font-weight: 800;
+  color: var(--color-portal-text);
+}
+
+.add-steam-account {
+  width: 184px;
+  height: 44px;
+}
+
+.no-steam-account-has-been-lin {
+  padding: var(--space-8) var(--space-12);
+  font-size: var(--fs-13);
+  color: var(--color-portal-muted);
+}
+
+.connect-2 {
+  width: 128px;
+  height: 44px;
+  background-color: transparent;
+  color: var(--color-portal-balance);
+}
+
+.layer-2fa-setup-card {
+  padding: var(--space-16);
+  gap: var(--space-8);
+  max-width: 680px;
+}
+
+.two-factor-authentication {
+  font-size: var(--fs-15);
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  color: var(--color-portal-text);
+}
+
+.two-factor-authentication-add {
+  font-size: var(--fs-13);
+  line-height: 20px;
+  color: var(--color-portal-muted);
+}
+
+.enable {
+  width: 180px;
+  height: 44px;
+  font-size: var(--fs-14);
+}
+
+.my-details {
+  flex: 1;
+  min-width: 105px;
+  height: 44px;
+  font-size: var(--fs-12);
+}
+
+.linked {
+  flex: 1;
+  min-width: 105px;
+  height: 44px;
+  background-color: var(--color-portal-card);
+  border: 1px solid var(--color-portal-purple);
+  color: var(--color-portal-purple);
+  font-size: var(--fs-12);
+  font-weight: 800;
+}
+
+.mobile-settings-stack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.enebian-user-2 {
+  font-size: var(--fs-13);
+  font-weight: 600;
+  color: var(--color-portal-muted);
+}
+
+.eneba-com-en-user-enebian-user {
+  font-size: var(--fs-12);
+  font-weight: 600;
+  color: var(--color-portal-purple);
+}
+
+.mobile-personal-card {
+  padding: var(--space-10);
+  gap: var(--space-4);
+}
+
+.mobile-2fa-card {
+  padding: var(--space-10);
+  gap: var(--space-6);
+}
+
+.require-a-code-sent-by-sms-or {
+  font-size: var(--fs-12);
+  line-height: 18px;
+  color: var(--color-portal-muted);
+}
+
+.enable-2 {
+  width: 100%;
+  height: 44px;
+  font-size: var(--fs-14);
+}
+
+.column-58 {
+  display: none;
+  flex-direction: column;
+  background-color: var(--color-portal-sidebar-active);
+  padding-bottom: var(--space-4);
+}
+
+.overview-columns {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+}
+
+.overview-left-column {
+  flex: 1;
+  min-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.frame-32 {
+  padding: var(--space-8) var(--space-12);
+  border-bottom: 1px solid var(--color-portal-divider);
+}
+
+.account {
+  font-size: var(--fs-12);
+  font-weight: 800;
+  color: var(--color-portal-text);
+  letter-spacing: 0.3px;
+}
+
+.row-111 {
+  padding: var(--space-10) var(--space-12);
+  border-bottom: 1px solid var(--color-portal-divider);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.en-3 {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-tile);
+  border: 2px solid var(--color-cashback);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-text);
+}
+
+.row-112 {
+  padding: var(--space-10) var(--space-12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+}
+
+.column-59 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  flex: 1;
+}
+
+.row-113 {
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-portal-divider);
+  display: flex;
+}
+
+.frame-33 {
+  width: 33%;
+  height: 8px;
+  background-color: var(--color-yellow);
+}
+
+.chevron-right-2 {
+  width: 16px;
+  height: 16px;
+  color: var(--color-portal-text);
+}
+
+.account-overview-3 {
+  display: inline-flex;
+  height: 36px;
+  padding: 0 var(--space-8);
+  border: 1px solid var(--color-portal-purple);
+  background-color: transparent;
+  color: var(--color-portal-purple);
+  font-size: var(--fs-12);
+  font-weight: 800;
+  align-items: center;
+  flex-shrink: 0;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.overview-right-column {
+  width: 360px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-10);
+}
+
+.frame-34 {
+  padding: var(--space-10) var(--space-12);
+}
+
+.storefront-popover-preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.storefront-account-popover-w {
+  font-size: var(--fs-11);
+  font-weight: 800;
+  color: var(--color-portal-muted);
+  letter-spacing: 0.4px;
+}
+
+.user-menu-popover {
+  width: 290px;
+  background-color: var(--color-portal-popover);
+  box-shadow: var(--shadow-dropdown);
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+  overflow: hidden;
+}
+
+.user-identity-row {
+  padding: var(--space-8) var(--space-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.en-4 {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-tile);
+  border: 2px solid var(--color-cashback);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-13);
   font-weight: 800;
   color: var(--color-text);
   flex-shrink: 0;
+}
+
+.column-60 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.enebian-user-3 {
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.user-gmail-com {
+  font-size: var(--fs-11);
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.profile-completion-card {
+  padding: var(--space-8) var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.complete-your-profile-33 {
+  font-size: var(--fs-14);
+  font-weight: 800;
+  line-height: 18px;
+  color: var(--color-text);
+}
+
+.row-114 {
+  width: 100%;
+  height: 7px;
+  background-color: rgba(255,255,255,0.2);
+  display: flex;
+}
+
+.frame-35 {
+  width: 33%;
+  height: 7px;
+  background-color: var(--color-yellow);
+}
+
+.layer-2-of-6-tasks-completed {
+  font-size: var(--fs-11);
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+.chevron-right-3 {
+  width: 14px;
+  height: 14px;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.link-14 {
+  height: 42px;
+  padding: 0 var(--space-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  border-bottom: 1px solid var(--color-border-subtle);
+  color: var(--color-text);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.column-61 {
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-2);
+}
+
+.link-15 {
+  height: 40px;
+  padding: 0 var(--space-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  color: var(--color-text);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-16 {
+  height: 40px;
+  padding: 0 var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-text);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.layer-0-00-5 {
+  font-size: var(--fs-13);
+  font-weight: 800;
+  color: var(--color-cashback);
+}
+
+.button-5 {
+  height: 40px;
+  padding: 0 var(--space-10);
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  background-color: transparent;
+  border: none;
+  color: var(--color-text);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-align: left;
 }
 
 .bell {
@@ -5149,7 +5654,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-120 {
+.row-115 {
   height: 38px;
   background-color: var(--color-bg-primary);
   border: 1px solid var(--color-border-subtle);
@@ -5175,7 +5680,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.row-121 {
+.row-116 {
   width: 66px;
   height: 86px;
   background-color: var(--color-bg-tile);
@@ -5185,7 +5690,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   box-shadow: var(--shadow-tile);
 }
 
-.column-53 {
+.column-62 {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -5200,7 +5705,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.button-7 {
+.button-6 {
   height: 44px;
   padding: 0 var(--space-8);
   border: none;
@@ -5214,7 +5719,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-4);
 }
 
-.row-122 {
+.row-117 {
   width: 350px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
@@ -5232,7 +5737,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.column-54 {
+.column-63 {
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -5248,7 +5753,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.link-12 {
+.link-17 {
   flex: 1;
   width: auto;
   height: 110px;
@@ -5330,4 +5835,12 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-chip-btn:hover {
   border-color: var(--color-yellow);
+}
+
+.eneba-portal-nav-item:hover {
+  background-color: var(--color-portal-sidebar-active);
+}
+
+.eneba-portal-subnav-item:hover {
+  color: var(--color-text);
 }

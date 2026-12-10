@@ -1,0 +1,14 @@
+{
+  "id": "bfd02391",
+  "name": "No Steam account has been lin…",
+  "tag": "div",
+  "parentId": "37b8638c",
+  "children": [],
+  "text": "No Steam account has been linked yet.",
+  "styles": {
+    "padding": "var(--space-8) var(--space-12)",
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

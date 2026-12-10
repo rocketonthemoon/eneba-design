@@ -1,0 +1,22 @@
+{
+  "id": "dc5a88fd",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "3e844b72",
+  "children": [
+    "94aab175",
+    "ee8b8d8a"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k15",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

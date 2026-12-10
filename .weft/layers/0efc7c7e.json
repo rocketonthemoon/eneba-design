@@ -1,0 +1,18 @@
+{
+  "id": "0efc7c7e",
+  "name": "Help",
+  "tag": "span",
+  "parentId": "52841ff9",
+  "children": [],
+  "text": "Help",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k19",
+  "componentRootId": "b9c22a63",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "marginBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

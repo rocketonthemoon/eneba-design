@@ -1,0 +1,20 @@
+{
+  "id": "8d76c5a6",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "c0a76648",
+  "children": [
+    "41f28c11",
+    "39dc7dcf"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k20",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

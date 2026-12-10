@@ -1,0 +1,27 @@
+{
+  "id": "e6a9c715",
+  "name": "logout-exit",
+  "tag": "svg",
+  "parentId": "98f74493",
+  "children": [
+    "7dfee51e",
+    "757124e0",
+    "89b8f311"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k47",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

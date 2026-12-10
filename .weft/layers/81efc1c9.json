@@ -1,0 +1,17 @@
+{
+  "id": "81efc1c9",
+  "name": "user***@gmail.com",
+  "tag": "span",
+  "parentId": "05871615",
+  "children": [],
+  "text": "user***@gmail.com",
+  "componentId": "eneba-portal-topbar",
+  "componentKey": "user-email",
+  "componentRootId": "8cea6562",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

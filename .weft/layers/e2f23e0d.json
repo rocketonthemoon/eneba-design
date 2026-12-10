@@ -1,0 +1,14 @@
+{
+  "id": "e2f23e0d",
+  "name": "Complete your profile (33 %)",
+  "tag": "span",
+  "parentId": "d5ce998c",
+  "children": [],
+  "text": "Complete your profile (33 %)",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

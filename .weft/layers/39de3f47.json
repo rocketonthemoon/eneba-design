@@ -1,0 +1,13 @@
+{
+  "id": "39de3f47",
+  "name": "Reports use Coordinated Unive…",
+  "tag": "span",
+  "parentId": "8653249d",
+  "children": [],
+  "text": "Reports use Coordinated Universal Time (UTC) *",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

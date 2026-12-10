@@ -1,0 +1,26 @@
+{
+  "id": "505e1225",
+  "name": "gem-diamond",
+  "tag": "svg",
+  "parentId": "f90ce6ad",
+  "children": [
+    "5197147a",
+    "5f7f2a54"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k26",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

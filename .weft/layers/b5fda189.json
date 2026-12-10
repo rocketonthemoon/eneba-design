@@ -1,0 +1,20 @@
+{
+  "id": "b5fda189",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "22ee6e6a",
+  "children": [
+    "6f6175c2",
+    "28e8cce1"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "k2",
+  "componentRootId": "7959d3f9",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "98c6627b",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "b6ab4625",
+  "children": [
+    "59961e5b",
+    "27845777",
+    "25f159fc"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k5",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "flex": "1"
+  },
+  "attrs": {}
+}

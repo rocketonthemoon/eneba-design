@@ -1,0 +1,15 @@
+{
+  "id": "fcedac23",
+  "name": "YOUR CASHBACK PAYOUTS",
+  "tag": "span",
+  "parentId": "d620f38f",
+  "children": [],
+  "text": "YOUR CASHBACK PAYOUTS",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "letterSpacing": "0.3px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

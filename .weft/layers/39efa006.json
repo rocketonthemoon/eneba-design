@@ -1,0 +1,19 @@
+{
+  "id": "39efa006",
+  "name": "Transactions Filter Grid",
+  "tag": "div",
+  "parentId": "d620f38f",
+  "children": [
+    "c14b60ff",
+    "c8ca65f7",
+    "8653249d",
+    "f5dc4a0f"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

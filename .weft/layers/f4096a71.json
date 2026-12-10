@@ -1,0 +1,15 @@
+{
+  "id": "f4096a71",
+  "name": "CANNOT ADD FUNDS",
+  "tag": "span",
+  "parentId": "e5a653a7",
+  "children": [],
+  "text": "CANNOT ADD FUNDS ",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "letterSpacing": "0.3px"
+  },
+  "attrs": {}
+}

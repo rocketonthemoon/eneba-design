@@ -1,0 +1,21 @@
+{
+  "id": "192ae5ae",
+  "name": "Mobile Settings Portal",
+  "tag": "main",
+  "parentId": "c500afc2",
+  "children": [
+    "fe5bdaa4",
+    "9174deaf",
+    "03d14b6f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-10) var(--space-8) var(--space-16) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-portal-bg)"
+  },
+  "attrs": {}
+}

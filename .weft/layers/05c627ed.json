@@ -1,0 +1,13 @@
+{
+  "id": "05c627ed",
+  "name": "2 of 6 tasks completed",
+  "tag": "span",
+  "parentId": "d5ce998c",
+  "children": [],
+  "text": "2 of 6 tasks completed",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

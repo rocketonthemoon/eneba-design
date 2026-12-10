@@ -1,0 +1,15 @@
+{
+  "id": "382033bc",
+  "name": "To freely use ENEBA account f…",
+  "tag": "span",
+  "parentId": "e5a653a7",
+  "children": [],
+  "text": "To freely use ENEBA account funds, first provide all required personal details in your account and enable 2FA authentication. ",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "19px",
+    "color": "var(--color-portal-muted)",
+    "maxWidth": "460px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "1a094693",
+  "name": "USERNAME",
+  "tag": "span",
+  "parentId": "b2807927",
+  "children": [],
+  "text": "USERNAME",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "171c14d0",
+  "name": "Overview Right Column",
+  "tag": "div",
+  "parentId": "65f9b332",
+  "children": [
+    "94201871",
+    "7d4e22cb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "360px",
+    "flexShrink": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

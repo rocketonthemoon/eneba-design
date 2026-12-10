@@ -1,0 +1,25 @@
+{
+  "id": "57ef6b5a",
+  "name": "chevron-down",
+  "tag": "svg",
+  "parentId": "5aa7b7f3",
+  "children": [
+    "11d843d8"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k13",
+  "componentRootId": "ccc3a4d4",
+  "styles": {
+    "width": "14px",
+    "height": "14px"
+  },
+  "attrs": {
+    "viewBox": "0 0 16 16",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

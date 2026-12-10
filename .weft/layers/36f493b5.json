@@ -1,0 +1,15 @@
+{
+  "id": "36f493b5",
+  "name": "PERSONAL DETAILS",
+  "tag": "span",
+  "parentId": "bd86bd86",
+  "children": [],
+  "text": "PERSONAL DETAILS",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "letterSpacing": "0.3px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

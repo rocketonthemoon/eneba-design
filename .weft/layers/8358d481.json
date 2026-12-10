@@ -1,0 +1,16 @@
+{
+  "id": "8358d481",
+  "name": "Return policy",
+  "tag": "span",
+  "parentId": "7ab14e2c",
+  "children": [],
+  "text": "Return policy",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k23",
+  "componentRootId": "69bbdd45",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

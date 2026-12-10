@@ -1,0 +1,18 @@
+{
+  "id": "b0f6fae3",
+  "name": "Business",
+  "tag": "span",
+  "parentId": "24550099",
+  "children": [],
+  "text": "Business",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k31",
+  "componentRootId": "b9c22a63",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "marginBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

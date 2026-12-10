@@ -1,0 +1,16 @@
+{
+  "id": "58ee4e55",
+  "name": "Can only be spent on the Eneb…",
+  "tag": "span",
+  "parentId": "53a824ed",
+  "children": [],
+  "text": "Can only be spent on the Eneba marketplace.",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k8",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

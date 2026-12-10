@@ -1,0 +1,16 @@
+{
+  "id": "5f19e23e",
+  "name": "Sell on Eneba",
+  "tag": "span",
+  "parentId": "ceecbc14",
+  "children": [],
+  "text": "Sell on Eneba",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k32",
+  "componentRootId": "69bbdd45",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

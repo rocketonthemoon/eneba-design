@@ -1,0 +1,18 @@
+{
+  "id": "8c17ec78",
+  "name": "TOTAL BALANCE",
+  "tag": "span",
+  "parentId": "020036aa",
+  "children": [],
+  "text": "TOTAL BALANCE",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k3",
+  "componentRootId": "ef239285",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "letterSpacing": "0.4px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "1ab5d0c5",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "a1722920",
+  "children": [
+    "ba75fbfb"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "k5",
+  "componentRootId": "93eee89f",
+  "styles": {
+    "height": "44px",
+    "display": "flex",
+    "alignItems": "center",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#store"
+  }
+}

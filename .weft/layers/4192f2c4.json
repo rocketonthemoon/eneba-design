@@ -1,0 +1,14 @@
+{
+  "id": "4192f2c4",
+  "name": "Complete your personal detail…",
+  "tag": "span",
+  "parentId": "ef3039b7",
+  "children": [],
+  "text": "Complete your personal details and enable 2FA to redeem gift cards. ",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

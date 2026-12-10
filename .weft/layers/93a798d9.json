@@ -1,0 +1,18 @@
+{
+  "id": "93a798d9",
+  "name": "user***@gmail.com",
+  "tag": "span",
+  "parentId": "989ab41f",
+  "children": [],
+  "text": "user***@gmail.com",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "email",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "400",
+    "color": "var(--color-text-secondary)",
+    "whiteSpace": "nowrap"
+  },
+  "attrs": {}
+}

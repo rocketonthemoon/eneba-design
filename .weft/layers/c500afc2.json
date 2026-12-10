@@ -1,0 +1,26 @@
+{
+  "id": "c500afc2",
+  "name": "Account Settings — Mobile (390px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "7f7eb1e2",
+    "192ae5ae",
+    "6333ed0e"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "3240px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

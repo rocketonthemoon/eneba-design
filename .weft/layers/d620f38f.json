@@ -1,0 +1,25 @@
+{
+  "id": "d620f38f",
+  "name": "Wallet Card Slot",
+  "tag": "div",
+  "parentId": "28689dfd",
+  "children": [
+    "d3f85588",
+    "e653d3b7",
+    "d4c8c4df",
+    "fcedac23",
+    "04360a9f",
+    "75e6800f",
+    "39efa006",
+    "e5a653a7"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "maxWidth": "1060px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

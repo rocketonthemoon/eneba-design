@@ -1,0 +1,20 @@
+{
+  "id": "d4c8c4df",
+  "name": "Portal Cashback Card",
+  "tag": "div",
+  "parentId": "d620f38f",
+  "children": [
+    "5b259851",
+    "27ff40cb",
+    "b7fd91e3"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-12)",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

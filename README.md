@@ -62,6 +62,7 @@ Open any screen's HTML file in a browser to see it.
 | Eneba Wallet — Mobile (390px) | 390px × fit-content | [account-wishlist-wallet/eneba-wallet-mobile-390px.html](account-wishlist-wallet/eneba-wallet-mobile-390px.html) |
 | Account Settings — Desktop (1440px) | 1440px × fit-content | [account-wishlist-wallet/account-settings-desktop-1440px.html](account-wishlist-wallet/account-settings-desktop-1440px.html) |
 | Account Settings — Mobile (390px) | 390px × fit-content | [account-wishlist-wallet/account-settings-mobile-390px.html](account-wishlist-wallet/account-settings-mobile-390px.html) |
+| My Account Overview — Desktop (1440px) | 1440px × fit-content | [account-wishlist-wallet/my-account-overview-desktop-1440px.html](account-wishlist-wallet/my-account-overview-desktop-1440px.html) |
 
 ### Favourites (Wishlist)
 

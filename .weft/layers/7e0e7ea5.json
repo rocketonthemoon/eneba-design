@@ -1,0 +1,16 @@
+{
+  "id": "7e0e7ea5",
+  "name": "Can be spent on the Eneba mar…",
+  "tag": "span",
+  "parentId": "84cff59d",
+  "children": [],
+  "text": "Can be spent on the Eneba marketplace when transferred to top-up balance.",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k16",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

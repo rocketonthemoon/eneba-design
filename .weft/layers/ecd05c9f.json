@@ -1,0 +1,24 @@
+{
+  "id": "ecd05c9f",
+  "name": "plus-sq",
+  "tag": "svg",
+  "parentId": "547ea5ac",
+  "children": [
+    "dcb05f6d"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k11",
+  "componentRootId": "ef239285",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round"
+  }
+}

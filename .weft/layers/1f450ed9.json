@@ -1,0 +1,17 @@
+{
+  "id": "1f450ed9",
+  "name": "€0.00",
+  "tag": "span",
+  "parentId": "2b3be7c2",
+  "children": [],
+  "text": "€0.00",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "bonus-amount",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

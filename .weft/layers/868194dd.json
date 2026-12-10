@@ -1,0 +1,18 @@
+{
+  "id": "868194dd",
+  "name": "BONUS",
+  "tag": "span",
+  "parentId": "84cff59d",
+  "children": [],
+  "text": "BONUS",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k15",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "letterSpacing": "0.3px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

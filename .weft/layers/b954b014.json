@@ -1,0 +1,20 @@
+{
+  "id": "b954b014",
+  "name": "Facebook",
+  "tag": "span",
+  "parentId": "a472c660",
+  "children": [],
+  "text": "Steam",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-name",
+  "componentRootId": "1176385c",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "36e37652",
+  "name": "Two-factor authentication add…",
+  "tag": "span",
+  "parentId": "23092dbd",
+  "children": [],
+  "text": "Two-factor authentication adds extra protection to your account. After activating, each login requires entering a verification code sent via SMS or directly from a smartphone authenticator app. ",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "20px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

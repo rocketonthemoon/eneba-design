@@ -1,0 +1,16 @@
+{
+  "id": "08e2adcf",
+  "name": "About ENEBA",
+  "tag": "span",
+  "parentId": "cef74a8c",
+  "children": [],
+  "text": "About ENEBA",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k9",
+  "componentRootId": "6333ed0e",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "fb64f937",
+  "name": "CANNOT ADD FUNDS",
+  "tag": "span",
+  "parentId": "ef3039b7",
+  "children": [],
+  "text": "CANNOT ADD FUNDS ",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

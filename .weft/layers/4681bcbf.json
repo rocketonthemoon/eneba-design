@@ -1,0 +1,18 @@
+{
+  "id": "4681bcbf",
+  "name": "Mobile Linked Stack",
+  "tag": "div",
+  "parentId": "03d14b6f",
+  "children": [
+    "95c0db92",
+    "960fa861",
+    "1176385c"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

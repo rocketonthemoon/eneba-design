@@ -1,0 +1,15 @@
+{
+  "id": "2764b443",
+  "name": "TWO-FACTOR AUTHENTICATION",
+  "tag": "h2",
+  "parentId": "79720120",
+  "children": [],
+  "text": "TWO-FACTOR AUTHENTICATION",
+  "classes": [
+    "eneba-portal-h1"
+  ],
+  "styles": {
+    "marginTop": "var(--space-4)"
+  },
+  "attrs": {}
+}

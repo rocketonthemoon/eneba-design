@@ -1,0 +1,15 @@
+{
+  "id": "856e720a",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "404fbbab",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k47",
+  "componentRootId": "0c8573ed",
+  "styles": {},
+  "attrs": {
+    "d": "M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"
+  }
+}

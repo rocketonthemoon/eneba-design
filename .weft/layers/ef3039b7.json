@@ -1,0 +1,23 @@
+{
+  "id": "ef3039b7",
+  "name": "Mobile Redeem Gate",
+  "tag": "div",
+  "parentId": "b3c111ed",
+  "children": [
+    "a51d5a2a",
+    "fb64f937",
+    "4192f2c4",
+    "61d99841"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-12)",
+    "alignItems": "center",
+    "textAlign": "center",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

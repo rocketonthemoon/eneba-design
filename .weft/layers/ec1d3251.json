@@ -1,0 +1,18 @@
+{
+  "id": "ec1d3251",
+  "name": "+ Add Steam account",
+  "tag": "button",
+  "parentId": "d72128e3",
+  "children": [],
+  "text": "+ Add Steam account",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "styles": {
+    "width": "184px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

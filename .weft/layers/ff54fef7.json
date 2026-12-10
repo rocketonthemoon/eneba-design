@@ -1,0 +1,19 @@
+{
+  "id": "ff54fef7",
+  "name": "Account overview",
+  "tag": "a",
+  "parentId": "edf68197",
+  "children": [],
+  "text": "Account overview",
+  "classes": [
+    "eneba-portal-subnav-item",
+    "eneba-portal-subnav-item--active"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-overview",
+  "componentRootId": "23208f61",
+  "styles": {},
+  "attrs": {
+    "href": "#overview"
+  }
+}

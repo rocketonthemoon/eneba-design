@@ -1,0 +1,22 @@
+{
+  "id": "ac172159",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "8cea6562",
+  "children": [
+    "535e8b97"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-topbar",
+  "componentKey": "k1",
+  "componentRootId": "8cea6562",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "44px",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#store"
+  }
+}

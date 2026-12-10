@@ -1,0 +1,14 @@
+{
+  "id": "01ecd615",
+  "name": "TWO-FACTOR AUTHENTICATION",
+  "tag": "span",
+  "parentId": "c0634a79",
+  "children": [],
+  "text": "TWO-FACTOR AUTHENTICATION ",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

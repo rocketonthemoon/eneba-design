@@ -1,0 +1,18 @@
+{
+  "id": "c2afbaed",
+  "name": "Community",
+  "tag": "span",
+  "parentId": "0237df67",
+  "children": [],
+  "text": "Community",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k25",
+  "componentRootId": "a859407a",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "marginBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

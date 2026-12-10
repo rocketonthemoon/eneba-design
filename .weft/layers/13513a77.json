@@ -1,0 +1,15 @@
+{
+  "id": "13513a77",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "2d5427e3",
+  "children": [
+    "6ef0ac52"
+  ],
+  "text": "",
+  "styles": {
+    "padding": "var(--space-8) var(--space-12)",
+    "borderBottom": "1px solid var(--color-portal-divider)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "23e90cb5",
+  "name": "Mobile Portal Main",
+  "tag": "main",
+  "parentId": "cf240c27",
+  "children": [
+    "229216af",
+    "5f49c4e4",
+    "9fae4462",
+    "b3c111ed"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-10) var(--space-8) var(--space-16) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-portal-bg)"
+  },
+  "attrs": {}
+}

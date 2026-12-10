@@ -1,0 +1,17 @@
+{
+  "id": "373a959b",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "d5ce998c",
+  "children": [
+    "5c460881"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "height": "8px",
+    "backgroundColor": "var(--color-portal-divider)",
+    "display": "flex"
+  },
+  "attrs": {}
+}

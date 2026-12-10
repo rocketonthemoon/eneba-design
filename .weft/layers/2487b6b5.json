@@ -1,0 +1,24 @@
+{
+  "id": "2487b6b5",
+  "name": "Transfer bonus",
+  "tag": "button",
+  "parentId": "caa55ffd",
+  "children": [
+    "93de05dc"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-icon-sq"
+  ],
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k18",
+  "componentRootId": "205a550e",
+  "styles": {
+    "width": "44px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button",
+    "aria-label": "Transfer bonus"
+  }
+}

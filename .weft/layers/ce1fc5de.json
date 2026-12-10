@@ -1,0 +1,15 @@
+{
+  "id": "ce1fc5de",
+  "name": "PURCHASE INVOICE DETAILS",
+  "tag": "span",
+  "parentId": "ec18b74e",
+  "children": [],
+  "text": "PURCHASE INVOICE DETAILS",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "letterSpacing": "0.3px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "556eab7a",
+  "name": "Settings Content Area",
+  "tag": "main",
+  "parentId": "ed47609b",
+  "children": [
+    "c408c46c",
+    "79720120"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) var(--space-16) var(--space-20) var(--space-16)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)"
+  },
+  "attrs": {}
+}

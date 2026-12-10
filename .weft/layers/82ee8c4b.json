@@ -1,0 +1,19 @@
+{
+  "id": "82ee8c4b",
+  "name": "Rect",
+  "tag": "rect",
+  "parentId": "f9002c2f",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k23",
+  "componentRootId": "23208f61",
+  "styles": {},
+  "attrs": {
+    "x": "2",
+    "y": "6",
+    "width": "20",
+    "height": "12",
+    "rx": "4"
+  }
+}

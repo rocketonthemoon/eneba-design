@@ -1,0 +1,19 @@
+{
+  "id": "d824664b",
+  "name": "Invoice Details Card",
+  "tag": "div",
+  "parentId": "da671265",
+  "children": [
+    "ec18b74e",
+    "ede61903"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-12)",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

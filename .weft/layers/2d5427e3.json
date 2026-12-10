@@ -1,0 +1,17 @@
+{
+  "id": "2d5427e3",
+  "name": "Account Summary Card",
+  "tag": "div",
+  "parentId": "2fb7ff3d",
+  "children": [
+    "13513a77",
+    "20cf8cff",
+    "01e78920"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {},
+  "attrs": {}
+}

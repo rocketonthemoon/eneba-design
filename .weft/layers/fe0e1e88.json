@@ -1,0 +1,20 @@
+{
+  "id": "fe0e1e88",
+  "name": "Facebook",
+  "tag": "span",
+  "parentId": "5d8b8779",
+  "children": [],
+  "text": "Twitch",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-name",
+  "componentRootId": "7e5fc650",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "fd0afa03",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "8b5bf8ef",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k21",
+  "componentRootId": "d3f85588",
+  "styles": {},
+  "attrs": {
+    "d": "M3 3v5h5"
+  }
+}

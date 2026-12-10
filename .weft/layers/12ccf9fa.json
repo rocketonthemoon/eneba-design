@@ -1,0 +1,15 @@
+{
+  "id": "12ccf9fa",
+  "name": "RECENT PURCHASES",
+  "tag": "span",
+  "parentId": "59ebd7f8",
+  "children": [],
+  "text": "RECENT PURCHASES",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "letterSpacing": "0.3px"
+  },
+  "attrs": {}
+}

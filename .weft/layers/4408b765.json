@@ -1,0 +1,17 @@
+{
+  "id": "4408b765",
+  "name": "Product name",
+  "tag": "div",
+  "parentId": "c8ca65f7",
+  "children": [],
+  "text": "Product name",
+  "classes": [
+    "eneba-portal-field"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "200px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

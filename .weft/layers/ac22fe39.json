@@ -1,0 +1,16 @@
+{
+  "id": "ac22fe39",
+  "name": "Snakzy: Play \u0026 Earn",
+  "tag": "span",
+  "parentId": "98acae65",
+  "children": [],
+  "text": "Snakzy: Play \u0026 Earn",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k29",
+  "componentRootId": "69bbdd45",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

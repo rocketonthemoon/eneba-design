@@ -1,0 +1,15 @@
+{
+  "id": "fe8f8a71",
+  "name": "LINKED ACCOUNTS",
+  "tag": "h2",
+  "parentId": "79720120",
+  "children": [],
+  "text": "LINKED ACCOUNTS",
+  "classes": [
+    "eneba-portal-h1"
+  ],
+  "styles": {
+    "marginTop": "var(--space-4)"
+  },
+  "attrs": {}
+}

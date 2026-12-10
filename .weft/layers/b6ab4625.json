@@ -1,0 +1,27 @@
+{
+  "id": "b6ab4625",
+  "name": "Profile Completion Card",
+  "tag": "a",
+  "parentId": "d19c5a02",
+  "children": [
+    "98c6627b",
+    "b018094c"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k4",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "padding": "var(--space-8) var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-4)",
+    "borderBottom": "1px solid var(--color-border-subtle)",
+    "textDecoration": "none",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "href": "#wizard"
+  }
+}

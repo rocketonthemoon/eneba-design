@@ -1,0 +1,22 @@
+{
+  "id": "e66b34f5",
+  "name": "User Identity Row",
+  "tag": "div",
+  "parentId": "d19c5a02",
+  "children": [
+    "86df4524",
+    "989ab41f"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k1",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "padding": "var(--space-8) var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

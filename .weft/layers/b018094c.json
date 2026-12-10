@@ -1,0 +1,23 @@
+{
+  "id": "b018094c",
+  "name": "chevron-right",
+  "tag": "svg",
+  "parentId": "b6ab4625",
+  "children": [
+    "345002c4"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k7",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "14px",
+    "height": "14px",
+    "color": "var(--color-text)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

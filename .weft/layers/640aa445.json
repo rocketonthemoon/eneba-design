@@ -1,0 +1,16 @@
+{
+  "id": "640aa445",
+  "name": "Create a ticket",
+  "tag": "span",
+  "parentId": "be4a864c",
+  "children": [],
+  "text": "Create a ticket",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k22",
+  "componentRootId": "6333ed0e",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

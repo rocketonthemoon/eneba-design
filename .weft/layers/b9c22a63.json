@@ -1,0 +1,19 @@
+{
+  "id": "b9c22a63",
+  "name": "Portal Footer",
+  "tag": "footer",
+  "parentId": "9887f13a",
+  "children": [
+    "5243b8f3",
+    "2be2fd8e",
+    "dcb9c99e"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-footer"
+  ],
+  "componentId": "eneba-portal-footer",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

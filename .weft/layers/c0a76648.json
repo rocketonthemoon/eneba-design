@@ -1,0 +1,28 @@
+{
+  "id": "c0a76648",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "4eb58984",
+  "children": [
+    "8d76c5a6",
+    "71779efc"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k19",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "height": "40px",
+    "padding": "0 var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "600",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#balance"
+  }
+}

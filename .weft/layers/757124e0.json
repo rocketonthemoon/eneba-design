@@ -1,0 +1,15 @@
+{
+  "id": "757124e0",
+  "name": "Polyline",
+  "tag": "polyline",
+  "parentId": "e6a9c715",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k49",
+  "componentRootId": "d19c5a02",
+  "styles": {},
+  "attrs": {
+    "points": "16 17 21 12 16 7"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "50478381",
+  "name": "Discounts",
+  "tag": "span",
+  "parentId": "3b15a8eb",
+  "children": [],
+  "text": "Discounts",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k17",
+  "componentRootId": "b9c22a63",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

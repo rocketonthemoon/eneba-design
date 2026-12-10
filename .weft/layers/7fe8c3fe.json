@@ -1,0 +1,27 @@
+{
+  "id": "7fe8c3fe",
+  "name": "GET IT ON Google Play",
+  "tag": "a",
+  "parentId": "529a42c5",
+  "children": [],
+  "text": "GET IT ON Google Play",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k4",
+  "componentRootId": "69bbdd45",
+  "styles": {
+    "height": "44px",
+    "padding": "0 var(--space-10)",
+    "backgroundColor": "var(--color-text-black)",
+    "color": "var(--color-text)",
+    "borderRadius": "var(--radius-md)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#google-play"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "c8079600",
+  "name": "Update account",
+  "tag": "button",
+  "parentId": "e5a653a7",
+  "children": [],
+  "text": "Update account",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "180px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

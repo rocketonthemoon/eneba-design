@@ -1,0 +1,19 @@
+{
+  "id": "b3c111ed",
+  "name": "Mobile Wallet Slot",
+  "tag": "div",
+  "parentId": "23e90cb5",
+  "children": [
+    "205a550e",
+    "e4b10a0d",
+    "ef3039b7"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

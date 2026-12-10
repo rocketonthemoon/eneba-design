@@ -1,0 +1,19 @@
+{
+  "id": "d3f85588",
+  "name": "Portal Wallet Balance Card",
+  "tag": "div",
+  "parentId": "d620f38f",
+  "children": [
+    "2a4cb6c4",
+    "aeba50e4",
+    "90fe643c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

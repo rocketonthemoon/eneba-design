@@ -1,0 +1,20 @@
+{
+  "id": "5ee0c0ff",
+  "name": "Facebook",
+  "tag": "span",
+  "parentId": "06674d79",
+  "children": [],
+  "text": "X-twitter",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-name",
+  "componentRootId": "886b5703",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

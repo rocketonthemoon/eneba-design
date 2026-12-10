@@ -1,0 +1,26 @@
+{
+  "id": "95abef8e",
+  "name": "EN",
+  "tag": "div",
+  "parentId": "7f7eb1e2",
+  "children": [],
+  "text": "EN",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "k17",
+  "componentRootId": "7f7eb1e2",
+  "styles": {
+    "width": "36px",
+    "height": "36px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "border": "2px solid var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

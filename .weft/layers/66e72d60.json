@@ -1,0 +1,19 @@
+{
+  "id": "66e72d60",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "c14b60ff",
+  "children": [
+    "be61cd74",
+    "212b2de6"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-field"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "220px"
+  },
+  "attrs": {}
+}

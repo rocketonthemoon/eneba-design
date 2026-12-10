@@ -1,0 +1,17 @@
+{
+  "id": "282e2992",
+  "name": "Order number",
+  "tag": "div",
+  "parentId": "c8ca65f7",
+  "children": [],
+  "text": "Order number",
+  "classes": [
+    "eneba-portal-field"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "180px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

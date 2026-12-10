@@ -1,0 +1,18 @@
+{
+  "id": "3b0085b0",
+  "name": "Linked accounts",
+  "tag": "a",
+  "parentId": "b06174c2",
+  "children": [],
+  "text": "Linked accounts",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "sub-linked",
+  "componentRootId": "7959d3f9",
+  "styles": {},
+  "attrs": {
+    "href": "#linked-accounts"
+  }
+}

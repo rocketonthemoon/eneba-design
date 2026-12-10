@@ -1,0 +1,24 @@
+{
+  "id": "7e5fc650",
+  "name": "Portal Linked App Row",
+  "tag": "div",
+  "parentId": "e50fa1aa",
+  "children": [
+    "0266bcfd",
+    "b6ec37d6"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "root",
+  "styles": {
+    "padding": "var(--space-8) var(--space-12)",
+    "flexDirection": "row",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

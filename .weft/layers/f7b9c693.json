@@ -1,0 +1,18 @@
+{
+  "id": "f7b9c693",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "f2801bea",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k46",
+  "componentRootId": "69bbdd45",
+  "styles": {},
+  "attrs": {
+    "x1": "2",
+    "y1": "12",
+    "x2": "22",
+    "y2": "12"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "e5a653a7",
+  "name": "Redeem Gift Card Gate",
+  "tag": "div",
+  "parentId": "d620f38f",
+  "children": [
+    "aebfa320",
+    "f4096a71",
+    "382033bc",
+    "c8079600"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-16)",
+    "alignItems": "center",
+    "textAlign": "center",
+    "gap": "var(--space-6)",
+    "maxWidth": "680px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "9174deaf",
+  "name": "Mobile Settings Switcher",
+  "tag": "div",
+  "parentId": "192ae5ae",
+  "children": [
+    "8bfefd6b",
+    "964df41d",
+    "63ac8efc"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-3)",
+    "width": "100%"
+  },
+  "attrs": {}
+}

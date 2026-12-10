@@ -1,0 +1,16 @@
+{
+  "id": "223a92fe",
+  "name": "Overview Footer Slot",
+  "tag": "div",
+  "parentId": "b7aa5e8a",
+  "children": [
+    "0c8573ed"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

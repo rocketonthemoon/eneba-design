@@ -1,0 +1,18 @@
+{
+  "id": "89b8f311",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "e6a9c715",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k50",
+  "componentRootId": "d19c5a02",
+  "styles": {},
+  "attrs": {
+    "x1": "21",
+    "y1": "12",
+    "x2": "9",
+    "y2": "12"
+  }
+}

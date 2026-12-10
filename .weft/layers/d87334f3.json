@@ -1,0 +1,24 @@
+{
+  "id": "d87334f3",
+  "name": "Add funds",
+  "tag": "button",
+  "parentId": "37a012a0",
+  "children": [
+    "cba8ef15"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-icon-sq"
+  ],
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k10",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "width": "44px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button",
+    "aria-label": "Add funds"
+  }
+}

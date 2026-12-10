@@ -1,0 +1,18 @@
+{
+  "id": "8456f3e6",
+  "name": "Two-factor authentication",
+  "tag": "a",
+  "parentId": "b06174c2",
+  "children": [],
+  "text": "Two-factor authentication",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "sub-2fa",
+  "componentRootId": "7959d3f9",
+  "styles": {},
+  "attrs": {
+    "href": "#2fa"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ca163a7d",
+  "name": "copy-doc",
+  "tag": "svg",
+  "parentId": "533570d8",
+  "children": [
+    "d1616673",
+    "af482d68"
+  ],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

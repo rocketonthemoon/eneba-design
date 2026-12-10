@@ -1,0 +1,17 @@
+{
+  "id": "f3df73ff",
+  "name": "Follow us",
+  "tag": "span",
+  "parentId": "77d6faf1",
+  "children": [],
+  "text": "Follow us",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k35",
+  "componentRootId": "a859407a",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

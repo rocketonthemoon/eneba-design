@@ -1,0 +1,24 @@
+{
+  "id": "7f7eb1e2",
+  "name": "Portal Mobile Topbar",
+  "tag": "header",
+  "parentId": "c500afc2",
+  "children": [
+    "227ab2fb",
+    "95abef8e"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "root",
+  "styles": {
+    "width": "100%",
+    "height": "60px",
+    "backgroundColor": "var(--color-portal-header)",
+    "padding": "0 var(--space-8)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

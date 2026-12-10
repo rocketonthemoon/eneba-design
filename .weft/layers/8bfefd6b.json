@@ -1,0 +1,20 @@
+{
+  "id": "8bfefd6b",
+  "name": "My details",
+  "tag": "button",
+  "parentId": "9174deaf",
+  "children": [],
+  "text": "My details",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "105px",
+    "height": "44px",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

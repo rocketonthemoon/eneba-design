@@ -1,0 +1,21 @@
+{
+  "id": "2f509ca8",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "6333ed0e",
+  "children": [
+    "ed1cfe03",
+    "be861f9b"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k42",
+  "componentRootId": "6333ed0e",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "paddingTop": "var(--space-4)"
+  },
+  "attrs": {}
+}

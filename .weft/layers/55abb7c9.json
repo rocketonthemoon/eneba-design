@@ -1,0 +1,20 @@
+{
+  "id": "55abb7c9",
+  "name": "Facebook",
+  "tag": "span",
+  "parentId": "69555ccf",
+  "children": [],
+  "text": "Apple",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-name",
+  "componentRootId": "8c6fcc64",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

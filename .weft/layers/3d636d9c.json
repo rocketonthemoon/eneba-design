@@ -1,0 +1,16 @@
+{
+  "id": "3d636d9c",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "b7fd91e3",
+  "children": [
+    "1c4ef815",
+    "d37431f7"
+  ],
+  "text": "",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

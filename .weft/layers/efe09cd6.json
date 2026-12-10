@@ -1,0 +1,22 @@
+{
+  "id": "efe09cd6",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "7959d3f9",
+  "children": [
+    "8f0c26b3",
+    "95efc583"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-nav-item",
+    "eneba-portal-nav-item--active"
+  ],
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "nav-settings",
+  "componentRootId": "7959d3f9",
+  "styles": {},
+  "attrs": {
+    "href": "#settings"
+  }
+}

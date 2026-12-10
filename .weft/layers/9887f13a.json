@@ -1,0 +1,16 @@
+{
+  "id": "9887f13a",
+  "name": "Wallet Footer Slot",
+  "tag": "div",
+  "parentId": "a9e716d6",
+  "children": [
+    "b9c22a63"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "4eb58984",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "d19c5a02",
+  "children": [
+    "3e844b72",
+    "c0a76648",
+    "f90ce6ad",
+    "d3ee02d9",
+    "b1ab9335",
+    "7f3d8c1e",
+    "98f74493"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k13",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "paddingTop": "var(--space-2)",
+    "paddingBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

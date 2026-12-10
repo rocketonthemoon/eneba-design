@@ -1,0 +1,22 @@
+{
+  "id": "9fe82761",
+  "name": "EN",
+  "tag": "div",
+  "parentId": "8cb9fb16",
+  "children": [],
+  "text": "EN",
+  "styles": {
+    "width": "38px",
+    "height": "38px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "border": "2px solid var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

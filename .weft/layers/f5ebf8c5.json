@@ -1,0 +1,21 @@
+{
+  "id": "f5ebf8c5",
+  "name": "Connect",
+  "tag": "button",
+  "parentId": "1176385c",
+  "children": [],
+  "text": "Connect",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "connect-btn",
+  "componentRootId": "1176385c",
+  "styles": {
+    "width": "128px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

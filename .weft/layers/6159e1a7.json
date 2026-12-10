@@ -1,0 +1,18 @@
+{
+  "id": "6159e1a7",
+  "name": "TOP-UP BALANCE",
+  "tag": "span",
+  "parentId": "53a824ed",
+  "children": [],
+  "text": "TOP-UP BALANCE",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k7",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "letterSpacing": "0.3px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

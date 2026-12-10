@@ -1,0 +1,22 @@
+{
+  "id": "b06174c2",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "7959d3f9",
+  "children": [
+    "18d40f26",
+    "3b0085b0",
+    "8456f3e6"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "k42",
+  "componentRootId": "7959d3f9",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "backgroundColor": "var(--color-portal-sidebar-active)",
+    "paddingBottom": "var(--space-4)"
+  },
+  "attrs": {}
+}

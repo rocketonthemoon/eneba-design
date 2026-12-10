@@ -1,0 +1,14 @@
+{
+  "id": "c408c46c",
+  "name": "Settings • My details • Linke…",
+  "tag": "span",
+  "parentId": "556eab7a",
+  "children": [],
+  "text": "Settings • My details • Linked accounts • Two-factor authentication",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

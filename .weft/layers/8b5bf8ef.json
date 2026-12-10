@@ -1,0 +1,26 @@
+{
+  "id": "8b5bf8ef",
+  "name": "refresh-cw",
+  "tag": "svg",
+  "parentId": "70685515",
+  "children": [
+    "280eca7c",
+    "fd0afa03"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k19",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

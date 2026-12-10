@@ -1,0 +1,21 @@
+{
+  "id": "b535b0db",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "960fa861",
+  "children": [
+    "8433d951",
+    "7dfca61c"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "k1",
+  "componentRootId": "960fa861",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-8)",
+    "minWidth": "0"
+  },
+  "attrs": {}
+}

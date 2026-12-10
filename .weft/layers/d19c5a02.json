@@ -1,0 +1,25 @@
+{
+  "id": "d19c5a02",
+  "name": "User Menu Popover",
+  "tag": "div",
+  "parentId": "7d4e22cb",
+  "children": [
+    "e66b34f5",
+    "b6ab4625",
+    "54d2cf00",
+    "4eb58984"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "root",
+  "styles": {
+    "width": "290px",
+    "backgroundColor": "var(--color-portal-popover)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "display": "flex",
+    "flexDirection": "column",
+    "color": "var(--color-text)",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

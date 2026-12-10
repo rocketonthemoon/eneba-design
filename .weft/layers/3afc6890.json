@@ -1,0 +1,18 @@
+{
+  "id": "3afc6890",
+  "name": "€0.00",
+  "tag": "span",
+  "parentId": "43afacc3",
+  "children": [],
+  "text": "€0.00",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "total-amount",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "fontSize": "var(--fs-30)",
+    "fontWeight": "800",
+    "lineHeight": "36px",
+    "color": "var(--color-portal-balance)"
+  },
+  "attrs": {}
+}

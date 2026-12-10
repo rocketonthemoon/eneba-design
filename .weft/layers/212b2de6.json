@@ -1,0 +1,22 @@
+{
+  "id": "212b2de6",
+  "name": "chevron-down",
+  "tag": "svg",
+  "parentId": "66e72d60",
+  "children": [
+    "3f4c65ae"
+  ],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px"
+  },
+  "attrs": {
+    "viewBox": "0 0 16 16",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

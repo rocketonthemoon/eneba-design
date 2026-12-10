@@ -1,0 +1,25 @@
+{
+  "id": "0194fd95",
+  "name": "Eneba Wallet — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "94539a6e",
+    "1e197eec"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "1240px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

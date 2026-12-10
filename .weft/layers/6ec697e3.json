@@ -1,0 +1,18 @@
+{
+  "id": "6ec697e3",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "2bab001c",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k33",
+  "componentRootId": "d19c5a02",
+  "styles": {},
+  "attrs": {
+    "d": "M8 5.2v5.6M5.2 8h5.6",
+    "stroke": "currentColor",
+    "stroke-width": "1.5",
+    "stroke-linecap": "round"
+  }
+}

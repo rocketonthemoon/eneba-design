@@ -1,0 +1,19 @@
+{
+  "id": "53ae525d",
+  "name": "Username Card",
+  "tag": "div",
+  "parentId": "da671265",
+  "children": [
+    "e5b7810d",
+    "decfc7c6"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-12)",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

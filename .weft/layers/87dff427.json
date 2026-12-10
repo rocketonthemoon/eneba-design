@@ -1,0 +1,20 @@
+{
+  "id": "87dff427",
+  "name": "Account overview",
+  "tag": "button",
+  "parentId": "5f49c4e4",
+  "children": [],
+  "text": "Account overview",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "165px",
+    "height": "44px",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

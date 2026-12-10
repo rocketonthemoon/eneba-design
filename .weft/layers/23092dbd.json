@@ -1,0 +1,21 @@
+{
+  "id": "23092dbd",
+  "name": "2FA Setup Card",
+  "tag": "div",
+  "parentId": "79720120",
+  "children": [
+    "1ff0b583",
+    "36e37652",
+    "00a718e3"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-16)",
+    "gap": "var(--space-8)",
+    "maxWidth": "680px"
+  },
+  "attrs": {}
+}

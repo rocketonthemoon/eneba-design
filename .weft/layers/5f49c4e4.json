@@ -1,0 +1,20 @@
+{
+  "id": "5f49c4e4",
+  "name": "Mobile Balance Tabs",
+  "tag": "div",
+  "parentId": "23e90cb5",
+  "children": [
+    "87dff427",
+    "d6774435",
+    "282c7fad",
+    "ecd35418"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-3)",
+    "width": "100%"
+  },
+  "attrs": {}
+}

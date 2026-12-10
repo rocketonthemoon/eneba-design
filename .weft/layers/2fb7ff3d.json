@@ -1,0 +1,19 @@
+{
+  "id": "2fb7ff3d",
+  "name": "Overview Left Column",
+  "tag": "div",
+  "parentId": "65f9b332",
+  "children": [
+    "2d5427e3",
+    "c2b51e6b"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "minWidth": "480px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

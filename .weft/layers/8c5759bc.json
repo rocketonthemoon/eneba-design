@@ -1,0 +1,14 @@
+{
+  "id": "8c5759bc",
+  "name": "Past day · Past month · This …",
+  "tag": "span",
+  "parentId": "f940ea96",
+  "children": [],
+  "text": "Past day · Past month · This year",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-portal-purple)",
+    "fontWeight": "600"
+  },
+  "attrs": {}
+}

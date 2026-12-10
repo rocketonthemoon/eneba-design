@@ -1,0 +1,16 @@
+{
+  "id": "b171ce7c",
+  "name": "From",
+  "tag": "div",
+  "parentId": "c8ca65f7",
+  "children": [],
+  "text": "From",
+  "classes": [
+    "eneba-portal-field"
+  ],
+  "styles": {
+    "width": "110px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

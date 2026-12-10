@@ -1,0 +1,23 @@
+{
+  "id": "71e12927",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "f7b4e6af",
+  "children": [
+    "ba6e8f56",
+    "ceff3f03",
+    "b0aa5385"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k16",
+  "componentRootId": "23208f61",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

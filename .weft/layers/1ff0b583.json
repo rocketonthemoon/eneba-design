@@ -1,0 +1,15 @@
+{
+  "id": "1ff0b583",
+  "name": "TWO-FACTOR AUTHENTICATION",
+  "tag": "span",
+  "parentId": "23092dbd",
+  "children": [],
+  "text": "TWO-FACTOR AUTHENTICATION ",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "letterSpacing": "0.4px",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

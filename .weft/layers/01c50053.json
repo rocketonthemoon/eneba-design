@@ -1,0 +1,18 @@
+{
+  "id": "01c50053",
+  "name": "Transactions",
+  "tag": "a",
+  "parentId": "edf68197",
+  "children": [],
+  "text": "Transactions",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-tx",
+  "componentRootId": "23208f61",
+  "styles": {},
+  "attrs": {
+    "href": "#transactions"
+  }
+}

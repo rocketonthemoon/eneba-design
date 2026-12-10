@@ -1,0 +1,14 @@
+{
+  "id": "4086c6f9",
+  "name": "VAT code",
+  "tag": "span",
+  "parentId": "4f54f8fc",
+  "children": [],
+  "text": "VAT code",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "0cc38655",
+  "name": "enebian_user",
+  "tag": "span",
+  "parentId": "41b7ece2",
+  "children": [],
+  "text": "enebian_user ",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

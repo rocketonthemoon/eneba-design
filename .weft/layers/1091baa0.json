@@ -1,0 +1,28 @@
+{
+  "id": "1091baa0",
+  "name": "Account overview",
+  "tag": "button",
+  "parentId": "2a4cb6c4",
+  "children": [],
+  "text": "Account overview",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "overview-link",
+  "componentRootId": "d3f85588",
+  "styles": {
+    "display": "none",
+    "height": "36px",
+    "padding": "0 var(--space-8)",
+    "border": "1px solid var(--color-portal-purple)",
+    "backgroundColor": "transparent",
+    "color": "var(--color-portal-purple)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "alignItems": "center",
+    "flexShrink": "0",
+    "justifyContent": "center",
+    "whiteSpace": "nowrap"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

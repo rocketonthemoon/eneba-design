@@ -1,0 +1,23 @@
+{
+  "id": "23208f61",
+  "name": "Portal Sidebar",
+  "tag": "aside",
+  "parentId": "c542d1ac",
+  "children": [
+    "b24a4b29",
+    "357abffb",
+    "edf68197",
+    "56fb05be",
+    "a4135dda",
+    "65af3f1e",
+    "8744849f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-sidebar"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

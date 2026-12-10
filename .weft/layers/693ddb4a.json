@@ -1,0 +1,26 @@
+{
+  "id": "693ddb4a",
+  "name": "f",
+  "tag": "div",
+  "parentId": "0266bcfd",
+  "children": [],
+  "text": "TW",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-badge",
+  "componentRootId": "7e5fc650",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "width": "32px",
+    "height": "32px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

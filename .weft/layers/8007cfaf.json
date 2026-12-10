@@ -1,0 +1,14 @@
+{
+  "id": "8007cfaf",
+  "name": "Up to 30% per order (€10.00 m…",
+  "tag": "span",
+  "parentId": "e4b10a0d",
+  "children": [],
+  "text": "Up to 30% per order (€10.00 max, €5.00 min threshold, valid 12 months). ",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

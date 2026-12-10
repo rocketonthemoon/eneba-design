@@ -1,0 +1,14 @@
+{
+  "id": "229216af",
+  "name": "Balance • Account overview",
+  "tag": "span",
+  "parentId": "23e90cb5",
+  "children": [],
+  "text": "Balance • Account overview",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

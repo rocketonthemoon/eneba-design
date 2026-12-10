@@ -1,0 +1,19 @@
+{
+  "id": "554bad3e",
+  "name": "Rect",
+  "tag": "rect",
+  "parentId": "bb4b081c",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k43",
+  "componentRootId": "d19c5a02",
+  "styles": {},
+  "attrs": {
+    "x": "2",
+    "y": "6",
+    "width": "20",
+    "height": "12",
+    "rx": "4"
+  }
+}

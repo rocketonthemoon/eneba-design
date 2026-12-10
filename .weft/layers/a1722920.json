@@ -1,0 +1,20 @@
+{
+  "id": "a1722920",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "93eee89f",
+  "children": [
+    "15e169c6",
+    "1ab5d0c5"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "k1",
+  "componentRootId": "93eee89f",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "c2b51e6b",
+  "name": "Overview Balance Card Slot",
+  "tag": "div",
+  "parentId": "2fb7ff3d",
+  "children": [
+    "ef239285"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

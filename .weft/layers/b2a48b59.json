@@ -1,0 +1,25 @@
+{
+  "id": "b2a48b59",
+  "name": "headset-support",
+  "tag": "svg",
+  "parentId": "eee55dcc",
+  "children": [
+    "42439ce1"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-settings-sidebar",
+  "componentKey": "k32",
+  "componentRootId": "7959d3f9",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

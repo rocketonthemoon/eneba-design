@@ -1,0 +1,15 @@
+{
+  "id": "e653d3b7",
+  "name": "CASHBACK",
+  "tag": "h2",
+  "parentId": "d620f38f",
+  "children": [],
+  "text": "CASHBACK",
+  "classes": [
+    "eneba-portal-h1"
+  ],
+  "styles": {
+    "marginTop": "var(--space-6)"
+  },
+  "attrs": {}
+}

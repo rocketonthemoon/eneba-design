@@ -1,0 +1,14 @@
+{
+  "id": "3203717d",
+  "name": "-",
+  "tag": "span",
+  "parentId": "ede61903",
+  "children": [],
+  "text": "-",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-portal-muted)",
+    "minWidth": "220px"
+  },
+  "attrs": {}
+}

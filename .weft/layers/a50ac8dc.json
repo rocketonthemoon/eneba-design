@@ -1,0 +1,17 @@
+{
+  "id": "a50ac8dc",
+  "name": "Approximate balance calculate…",
+  "tag": "span",
+  "parentId": "020036aa",
+  "children": [],
+  "text": "Approximate balance calculated using the latest exchange rate.",
+  "componentId": "eneba-portal-balance-card",
+  "componentKey": "k4",
+  "componentRootId": "ef239285",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

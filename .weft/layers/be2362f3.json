@@ -1,0 +1,16 @@
+{
+  "id": "be2362f3",
+  "name": "Careers",
+  "tag": "span",
+  "parentId": "1c150fe7",
+  "children": [],
+  "text": "Careers",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k11",
+  "componentRootId": "a859407a",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

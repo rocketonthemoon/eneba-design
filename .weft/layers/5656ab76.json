@@ -1,0 +1,13 @@
+{
+  "id": "5656ab76",
+  "name": "user***@gmail.com",
+  "tag": "span",
+  "parentId": "bae3fc4d",
+  "children": [],
+  "text": "user***@gmail.com",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

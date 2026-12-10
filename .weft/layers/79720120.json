@@ -1,0 +1,23 @@
+{
+  "id": "79720120",
+  "name": "Settings Main Stack",
+  "tag": "div",
+  "parentId": "556eab7a",
+  "children": [
+    "9550a397",
+    "da671265",
+    "fe8f8a71",
+    "e50fa1aa",
+    "2764b443",
+    "23092dbd"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "maxWidth": "1060px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-16)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6ef0ac52",
+  "name": "ACCOUNT",
+  "tag": "span",
+  "parentId": "13513a77",
+  "children": [],
+  "text": "ACCOUNT",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "letterSpacing": "0.3px"
+  },
+  "attrs": {}
+}

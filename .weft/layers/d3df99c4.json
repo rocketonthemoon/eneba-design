@@ -1,0 +1,18 @@
+{
+  "id": "d3df99c4",
+  "name": "Redeem gift card",
+  "tag": "a",
+  "parentId": "edf68197",
+  "children": [],
+  "text": "Redeem gift card",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-redeem",
+  "componentRootId": "23208f61",
+  "styles": {},
+  "attrs": {
+    "href": "#redeem"
+  }
+}

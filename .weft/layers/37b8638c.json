@@ -1,0 +1,19 @@
+{
+  "id": "37b8638c",
+  "name": "Steam Linked Card",
+  "tag": "div",
+  "parentId": "e50fa1aa",
+  "children": [
+    "d72128e3",
+    "bfd02391"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

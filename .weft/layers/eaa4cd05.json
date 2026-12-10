@@ -1,0 +1,15 @@
+{
+  "id": "eaa4cd05",
+  "name": "€0.00",
+  "tag": "span",
+  "parentId": "b7fd91e3",
+  "children": [],
+  "text": "€0.00",
+  "styles": {
+    "fontSize": "var(--fs-30)",
+    "fontWeight": "800",
+    "lineHeight": "36px",
+    "color": "var(--color-portal-balance)"
+  },
+  "attrs": {}
+}

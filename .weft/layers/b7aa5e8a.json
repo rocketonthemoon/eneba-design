@@ -1,0 +1,19 @@
+{
+  "id": "b7aa5e8a",
+  "name": "Overview Right Shell",
+  "tag": "div",
+  "parentId": "edd8942f",
+  "children": [
+    "35f22da3",
+    "223a92fe"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "minWidth": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

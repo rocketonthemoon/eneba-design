@@ -1,0 +1,20 @@
+{
+  "id": "d72128e3",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "37b8638c",
+  "children": [
+    "8f1fcad3",
+    "ec1d3251"
+  ],
+  "text": "",
+  "styles": {
+    "padding": "var(--space-8) var(--space-12)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-portal-divider)"
+  },
+  "attrs": {}
+}

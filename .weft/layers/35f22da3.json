@@ -1,0 +1,20 @@
+{
+  "id": "35f22da3",
+  "name": "Overview Content Area",
+  "tag": "main",
+  "parentId": "b7aa5e8a",
+  "children": [
+    "4225875d",
+    "5e8555cb",
+    "65f9b332"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) var(--space-16) var(--space-20) var(--space-16)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

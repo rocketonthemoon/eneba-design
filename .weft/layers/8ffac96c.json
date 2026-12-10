@@ -1,0 +1,20 @@
+{
+  "id": "8ffac96c",
+  "name": "Facebook",
+  "tag": "span",
+  "parentId": "88aa3f81",
+  "children": [],
+  "text": "Discord",
+  "componentId": "eneba-portal-linked-row",
+  "componentKey": "provider-name",
+  "componentRootId": "5fb9af3b",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

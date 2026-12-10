@@ -1,0 +1,22 @@
+{
+  "id": "2bab001c",
+  "name": "cashback-plus",
+  "tag": "svg",
+  "parentId": "d3ee02d9",
+  "children": [
+    "699af765",
+    "6ec697e3"
+  ],
+  "text": "",
+  "componentId": "eneba-user-menu-popover",
+  "componentKey": "k31",
+  "componentRootId": "d19c5a02",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}
