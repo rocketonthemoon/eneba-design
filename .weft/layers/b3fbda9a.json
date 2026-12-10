@@ -1,0 +1,16 @@
+{
+  "id": "b3fbda9a",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "b2084a50",
+  "children": [],
+  "text": "Steam Gift Card",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "26621c14",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

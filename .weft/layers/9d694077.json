@@ -1,0 +1,23 @@
+{
+  "id": "9d694077",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "072a1b59",
+  "children": [
+    "085efe0c",
+    "4093c691",
+    "06009337",
+    "3d9921fd",
+    "f403ebf1"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

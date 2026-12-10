@@ -1,0 +1,19 @@
+{
+  "id": "74fe6fe0",
+  "name": "Card Body",
+  "tag": "div",
+  "parentId": "9f2c2d31",
+  "children": [
+    "d79eb34b",
+    "af0eed24"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-body"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k7",
+  "componentRootId": "9f2c2d31",
+  "styles": {},
+  "attrs": {}
+}

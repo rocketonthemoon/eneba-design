@@ -1,0 +1,18 @@
+{
+  "id": "63c36566",
+  "name": "cat-steam",
+  "tag": "svg",
+  "parentId": "eb179f22",
+  "children": [
+    "38005dbb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

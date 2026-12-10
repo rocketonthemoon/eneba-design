@@ -1,0 +1,22 @@
+{
+  "id": "e86240ea",
+  "name": "PSN 10 USD Gift Card",
+  "tag": "div",
+  "parentId": "9a267631",
+  "children": [
+    "8ad69628",
+    "caf2cba7"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

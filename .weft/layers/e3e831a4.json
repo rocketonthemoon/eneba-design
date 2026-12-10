@@ -1,0 +1,18 @@
+{
+  "id": "e3e831a4",
+  "name": "cat-emoney",
+  "tag": "svg",
+  "parentId": "f20138ab",
+  "children": [
+    "54babb20"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

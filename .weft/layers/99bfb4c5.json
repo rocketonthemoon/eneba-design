@@ -1,0 +1,16 @@
+{
+  "id": "99bfb4c5",
+  "name": "Roblox",
+  "tag": "span",
+  "parentId": "e1c54000",
+  "children": [],
+  "text": "Steam Gift Card",
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "platform-name",
+  "componentRootId": "53f04f23",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

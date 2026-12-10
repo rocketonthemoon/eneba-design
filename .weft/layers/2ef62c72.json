@@ -1,0 +1,15 @@
+{
+  "id": "2ef62c72",
+  "name": "Popular gift cards",
+  "tag": "h2",
+  "parentId": "36889d4d",
+  "children": [],
+  "text": "Popular gift cards",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "lineHeight": "26px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

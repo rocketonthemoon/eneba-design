@@ -1,0 +1,16 @@
+{
+  "id": "f5b40248",
+  "name": "GLOBAL",
+  "tag": "span",
+  "parentId": "5a07539b",
+  "children": [],
+  "text": "GLOBAL",
+  "classes": [
+    "eneba-card-region"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "region",
+  "componentRootId": "dd8d2c04",
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "4b5e097e",
+  "name": "01 · DEFAULT (CASHBACK)",
+  "tag": "span",
+  "parentId": "83148871",
+  "children": [],
+  "text": "01 · DEFAULT (CASHBACK)",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

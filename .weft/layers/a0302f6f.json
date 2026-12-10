@@ -1,0 +1,19 @@
+{
+  "id": "a0302f6f",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "66ddcdf2",
+  "children": [
+    "71c8ba9e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "24px",
+    "height": "24px",
+    "backgroundColor": "var(--color-trustpilot)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

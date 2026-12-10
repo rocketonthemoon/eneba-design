@@ -1,0 +1,13 @@
+{
+  "id": "6afac4b8",
+  "name": "Section H2",
+  "tag": "span",
+  "parentId": "f3e77318",
+  "children": [],
+  "text": "Section H2",
+  "styles": {
+    "fontSize": "var(--fs-30)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

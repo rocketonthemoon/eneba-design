@@ -1,0 +1,21 @@
+{
+  "id": "ad8a55f9",
+  "name": "GLOBAL",
+  "tag": "span",
+  "parentId": "b0725721",
+  "children": [],
+  "text": "UNITED STATES",
+  "classes": [
+    "eneba-card-region",
+    "eneba-card-region--warn"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "region",
+  "componentRootId": "e86240ea",
+  "componentOverrides": {
+    "text": true,
+    "classes": true
+  },
+  "styles": {},
+  "attrs": {}
+}

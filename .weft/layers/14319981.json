@@ -1,0 +1,17 @@
+{
+  "id": "14319981",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "0bade99b",
+  "children": [
+    "e02da66a",
+    "7e263db2"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--disabled"
+  ],
+  "styles": {},
+  "attrs": {}
+}

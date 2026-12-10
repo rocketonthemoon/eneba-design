@@ -1,0 +1,19 @@
+{
+  "id": "390bf902",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "affb755f",
+  "children": [],
+  "text": "Grand Theft Auto V Rockstar Games...",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "03623651",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,32 @@
+{
+  "id": "9e3d0bbf",
+  "name": "Eneba Homepage — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "14f53dfd",
+  "children": [
+    "01a7d28b",
+    "b70ca6cd",
+    "933770fc",
+    "4d9b7bf5",
+    "5a404786",
+    "329584aa",
+    "59dc7649",
+    "f7263e9b",
+    "12b07af6"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

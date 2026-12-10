@@ -1,0 +1,28 @@
+{
+  "id": "64f1cbe2",
+  "name": "Quick Categories List",
+  "tag": "div",
+  "parentId": "5100b582",
+  "children": [
+    "80537857",
+    "904bc90b",
+    "2085d1d3",
+    "f20138ab",
+    "eb179f22",
+    "5d58ea53",
+    "97b1fc96",
+    "dcae7a3c",
+    "dc7cfac0",
+    "5601d068",
+    "cd9f4e54"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "flex": "1",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

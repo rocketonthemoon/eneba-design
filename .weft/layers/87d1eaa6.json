@@ -1,0 +1,22 @@
+{
+  "id": "87d1eaa6",
+  "name": "eGift Cards Row",
+  "tag": "div",
+  "parentId": "230a0158",
+  "children": [
+    "8b423d9e",
+    "4ae2359e",
+    "3ad1c523",
+    "6af515f0",
+    "599fb29b",
+    "8b41ce70"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "14px",
+    "overflow": "hidden",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

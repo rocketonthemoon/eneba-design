@@ -1,0 +1,18 @@
+{
+  "id": "79113c2f",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "2a78cdaf",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "12px",
+    "borderRadius": "var(--radius-pill)",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/0d979506.svg",
+    "alt": "LT"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "aca16708",
+  "name": "Minecraft Card",
+  "tag": "div",
+  "parentId": "a03ba887",
+  "children": [
+    "012162bf",
+    "1e72bbd3"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

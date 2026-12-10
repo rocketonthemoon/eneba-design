@@ -1,0 +1,21 @@
+{
+  "id": "d8264412",
+  "name": "Subscribe",
+  "tag": "button",
+  "parentId": "a6e13341",
+  "children": [],
+  "text": "Subscribe",
+  "styles": {
+    "height": "44px",
+    "paddingLeft": "var(--space-8)",
+    "paddingRight": "var(--space-8)",
+    "border": "1px solid var(--color-border-white)",
+    "backgroundColor": "transparent",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

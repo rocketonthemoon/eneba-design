@@ -1,0 +1,14 @@
+{
+  "id": "24d007d1",
+  "name": "Color Palette \u0026 Tokens",
+  "tag": "h2",
+  "parentId": "60d322f3",
+  "children": [],
+  "text": "Color Palette \u0026 Tokens",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "b7fa1483",
+  "name": "Sell on Eneba",
+  "tag": "a",
+  "parentId": "37c7d17c",
+  "children": [],
+  "text": "Sell on Eneba",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

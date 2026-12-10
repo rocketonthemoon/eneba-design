@@ -1,0 +1,13 @@
+{
+  "id": "c7916c4b",
+  "name": "#FAD318",
+  "tag": "span",
+  "parentId": "8e4cb0cc",
+  "children": [],
+  "text": "#FAD318",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "6857a65c",
+  "name": "GTA V Premium Card",
+  "tag": "div",
+  "parentId": "a03ba887",
+  "children": [
+    "f44cf703",
+    "1f0ed28c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

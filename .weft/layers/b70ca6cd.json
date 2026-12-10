@@ -1,0 +1,18 @@
+{
+  "id": "b70ca6cd",
+  "name": "Hero Carousel",
+  "tag": "section",
+  "parentId": "9e3d0bbf",
+  "children": [
+    "3110115e",
+    "5100b582"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "display": "flex",
+    "flexDirection": "column",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

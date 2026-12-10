@@ -1,0 +1,13 @@
+{
+  "id": "7572b831",
+  "name": "Default, Hover Drawer, Region…",
+  "tag": "span",
+  "parentId": "7690ad05",
+  "children": [],
+  "text": "Default, Hover Drawer, Region Warning, Wishlisted, and Out of Stock",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "a7225daa",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "e8954d01",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "12px",
+    "height": "12px"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/51622022.png",
+    "alt": "Win"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "13f414a2",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "884e8ec2",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "22px",
+    "height": "22px",
+    "objectFit": "contain"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/838d4262.png",
+    "alt": "Steam"
+  }
+}

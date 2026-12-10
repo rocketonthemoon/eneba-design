@@ -1,0 +1,19 @@
+{
+  "id": "6ad71899",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "4d65e558",
+  "children": [
+    "55638a97"
+  ],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

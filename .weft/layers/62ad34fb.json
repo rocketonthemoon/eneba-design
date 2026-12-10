@@ -1,0 +1,20 @@
+{
+  "id": "62ad34fb",
+  "name": "DS Controls \u0026 Search States",
+  "tag": "section",
+  "parentId": "b7c6655a",
+  "children": [
+    "7e752368",
+    "d94747c3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "gap": "var(--space-20)",
+    "alignItems": "flex-start"
+  },
+  "attrs": {}
+}

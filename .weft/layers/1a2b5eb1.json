@@ -1,0 +1,18 @@
+{
+  "id": "1a2b5eb1",
+  "name": "cat-games",
+  "tag": "svg",
+  "parentId": "a5c38ecf",
+  "children": [
+    "0db1af10"
+  ],
+  "text": "",
+  "styles": {
+    "width": "28px",
+    "height": "28px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 32 32"
+  }
+}

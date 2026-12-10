@@ -1,0 +1,26 @@
+{
+  "id": "26a9a6e6",
+  "name": "Prev Categories",
+  "tag": "button",
+  "parentId": "5100b582",
+  "children": [
+    "3604a18c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "styles": {
+    "width": "28px",
+    "height": "28px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "color": "var(--color-text-muted)",
+    "backgroundColor": "transparent",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

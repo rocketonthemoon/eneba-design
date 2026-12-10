@@ -1,0 +1,29 @@
+{
+  "id": "5df49243",
+  "name": "Eneba Homepage — Mobile (390px)",
+  "tag": "div",
+  "parentId": "14f53dfd",
+  "children": [
+    "cc23e0c7",
+    "8e753c93",
+    "b13ff711",
+    "36889d4d",
+    "5b627645",
+    "ee8ac970"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

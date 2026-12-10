@@ -1,0 +1,22 @@
+{
+  "id": "2230aac6",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "9902b05b",
+  "children": [
+    "80b15a06",
+    "44e25dc8",
+    "564b17cc"
+  ],
+  "text": "",
+  "styles": {
+    "width": "155px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-4)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-3)"
+  },
+  "attrs": {}
+}

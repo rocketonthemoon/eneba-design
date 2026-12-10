@@ -1,0 +1,18 @@
+{
+  "id": "119ef800",
+  "name": "cat-gaming-ecards",
+  "tag": "svg",
+  "parentId": "4258e239",
+  "children": [
+    "2c3417b4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "28px",
+    "height": "28px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

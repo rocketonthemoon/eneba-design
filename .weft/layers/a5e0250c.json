@@ -1,0 +1,19 @@
+{
+  "id": "a5e0250c",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "71b881de",
+  "children": [
+    "547fdda1",
+    "dadc7193"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-cashback-pill"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "cashback-badge",
+  "componentRootId": "9abaef45",
+  "styles": {},
+  "attrs": {}
+}

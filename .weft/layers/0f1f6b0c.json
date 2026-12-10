@@ -1,0 +1,18 @@
+{
+  "id": "0f1f6b0c",
+  "name": "cat-psn",
+  "tag": "svg",
+  "parentId": "97b1fc96",
+  "children": [
+    "1f4324bb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 34 32"
+  }
+}

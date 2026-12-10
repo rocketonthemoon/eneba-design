@@ -1,0 +1,19 @@
+{
+  "id": "79a4674b",
+  "name": "Newsletter \u0026 Locale Row",
+  "tag": "div",
+  "parentId": "797fc0cb",
+  "children": [
+    "8f8f8cb1",
+    "2a78cdaf"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-end",
+    "justifyContent": "space-between",
+    "width": "1200px",
+    "paddingTop": "var(--space-8)"
+  },
+  "attrs": {}
+}

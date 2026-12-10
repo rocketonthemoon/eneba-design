@@ -1,0 +1,26 @@
+{
+  "id": "c3725712",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "659fe65a",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "cover",
+  "componentRootId": "53f04f23",
+  "componentOverrides": {
+    "attrs": [
+      "src"
+    ]
+  },
+  "styles": {
+    "width": "100%",
+    "height": "100%",
+    "objectFit": "cover",
+    "display": "block"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c69eaf16.jpg",
+    "alt": "Roblox Cover"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "6694370b",
+  "name": "Mobile Card 2",
+  "tag": "div",
+  "parentId": "5b627645",
+  "children": [
+    "37fbe2ac",
+    "abf60627",
+    "4d65e558"
+  ],
+  "text": "",
+  "styles": {
+    "width": "350px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-cashback)",
+    "padding": "var(--space-6)",
+    "display": "flex",
+    "gap": "var(--space-6)",
+    "position": "relative"
+  },
+  "attrs": {}
+}

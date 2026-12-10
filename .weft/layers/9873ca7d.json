@@ -1,0 +1,17 @@
+{
+  "id": "9873ca7d",
+  "name": "State Hover",
+  "tag": "div",
+  "parentId": "e96f1b04",
+  "children": [
+    "81ea668c",
+    "37a0dbe8"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

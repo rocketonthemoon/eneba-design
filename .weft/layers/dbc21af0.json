@@ -1,0 +1,14 @@
+{
+  "id": "dbc21af0",
+  "name": "FOCUSED + AUTOCOMPLETE DROPDOWN",
+  "tag": "span",
+  "parentId": "60652844",
+  "children": [],
+  "text": "FOCUSED + AUTOCOMPLETE DROPDOWN",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

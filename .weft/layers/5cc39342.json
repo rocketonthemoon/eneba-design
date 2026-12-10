@@ -1,0 +1,16 @@
+{
+  "id": "5cc39342",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "324fc7f9",
+  "children": [],
+  "text": "",
+  "classes": [
+    "eneba-card-discount"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "discount",
+  "componentRootId": "53f04f23",
+  "styles": {},
+  "attrs": {}
+}

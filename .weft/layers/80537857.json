@@ -1,0 +1,18 @@
+{
+  "id": "80537857",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "64f1cbe2",
+  "children": [
+    "af33eab1",
+    "3b667e34"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-qcat-item"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

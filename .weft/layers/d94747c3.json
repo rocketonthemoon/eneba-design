@@ -1,0 +1,19 @@
+{
+  "id": "d94747c3",
+  "name": "Buttons \u0026 Tiles Column",
+  "tag": "div",
+  "parentId": "62ad34fb",
+  "children": [
+    "1c55c6ef",
+    "612ecd82",
+    "b754c47d"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

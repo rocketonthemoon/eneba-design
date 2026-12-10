@@ -1,0 +1,22 @@
+{
+  "id": "8e6d838c",
+  "name": "SOLD OUT",
+  "tag": "div",
+  "parentId": "e02da66a",
+  "children": [],
+  "text": "SOLD OUT ",
+  "styles": {
+    "position": "absolute",
+    "left": "0",
+    "bottom": "34px",
+    "height": "24px",
+    "padding": "0 var(--space-5)",
+    "backgroundColor": "var(--color-bg-card)",
+    "color": "var(--color-text-muted)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

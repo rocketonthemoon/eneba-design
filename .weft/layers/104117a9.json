@@ -1,0 +1,14 @@
+{
+  "id": "104117a9",
+  "name": "Get personalized game deals",
+  "tag": "span",
+  "parentId": "8f8f8cb1",
+  "children": [],
+  "text": "Get personalized game deals",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

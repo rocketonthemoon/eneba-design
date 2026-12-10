@@ -1,0 +1,18 @@
+{
+  "id": "3ed1afb1",
+  "name": "trustpilot-star",
+  "tag": "svg",
+  "parentId": "4c7215a3",
+  "children": [
+    "439bb1a4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24"
+  }
+}

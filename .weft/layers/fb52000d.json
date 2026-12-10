@@ -1,0 +1,19 @@
+{
+  "id": "fb52000d",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "6d9130b1",
+  "children": [],
+  "text": "Grand Theft Auto V Enhanced (PC) Rockstar...",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "9abaef45",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

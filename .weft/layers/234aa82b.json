@@ -1,0 +1,16 @@
+{
+  "id": "234aa82b",
+  "name": "View offers",
+  "tag": "a",
+  "parentId": "28c68469",
+  "children": [],
+  "text": "View offers",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

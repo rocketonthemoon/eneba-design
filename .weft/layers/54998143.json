@@ -1,0 +1,22 @@
+{
+  "id": "54998143",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "2b869bb1",
+  "children": [
+    "a06f2590",
+    "49a9532f",
+    "3f17c229"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-genre-tile"
+  ],
+  "styles": {
+    "backgroundColor": "var(--color-bg-tile-hover)",
+    "border": "1px solid var(--color-yellow)"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

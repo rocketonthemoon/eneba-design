@@ -1,0 +1,14 @@
+{
+  "id": "9ebf249a",
+  "name": "UNITED KINGDOM",
+  "tag": "span",
+  "parentId": "243f21a9",
+  "children": [],
+  "text": "UNITED KINGDOM",
+  "classes": [
+    "eneba-card-region",
+    "eneba-card-region--warn"
+  ],
+  "styles": {},
+  "attrs": {}
+}

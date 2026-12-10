@@ -1,0 +1,13 @@
+{
+  "id": "ffaa1752",
+  "name": "22px / 800",
+  "tag": "span",
+  "parentId": "6042ae04",
+  "children": [],
+  "text": "22px / 800",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

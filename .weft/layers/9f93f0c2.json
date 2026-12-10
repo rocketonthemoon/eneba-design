@@ -1,0 +1,18 @@
+{
+  "id": "9f93f0c2",
+  "name": "chevron-right",
+  "tag": "svg",
+  "parentId": "8e35b886",
+  "children": [
+    "0e47bd73"
+  ],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "16px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

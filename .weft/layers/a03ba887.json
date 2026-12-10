@@ -1,0 +1,22 @@
+{
+  "id": "a03ba887",
+  "name": "Top Games Row",
+  "tag": "div",
+  "parentId": "719d7249",
+  "children": [
+    "aca16708",
+    "9abaef45",
+    "6857a65c",
+    "2eceb766",
+    "7872a7ca",
+    "03623651"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "14px",
+    "overflow": "hidden",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

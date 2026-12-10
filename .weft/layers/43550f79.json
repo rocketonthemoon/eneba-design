@@ -1,0 +1,14 @@
+{
+  "id": "43550f79",
+  "name": "Typography · Metropolis",
+  "tag": "h2",
+  "parentId": "39ca693d",
+  "children": [],
+  "text": "Typography · Metropolis",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

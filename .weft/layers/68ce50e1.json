@@ -1,0 +1,14 @@
+{
+  "id": "68ce50e1",
+  "name": "RPG",
+  "tag": "span",
+  "parentId": "8aab7cf7",
+  "children": [],
+  "text": "RPG",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "lineHeight": "14px"
+  },
+  "attrs": {}
+}

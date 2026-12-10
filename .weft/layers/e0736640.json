@@ -1,0 +1,14 @@
+{
+  "id": "e0736640",
+  "name": "Windows Store Platform Strip",
+  "tag": "span",
+  "parentId": "c6cd1645",
+  "children": [],
+  "text": "Windows Store Platform Strip",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "color": "var(--color-text-platform)"
+  },
+  "attrs": {}
+}

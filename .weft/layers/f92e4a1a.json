@@ -1,0 +1,21 @@
+{
+  "id": "f92e4a1a",
+  "name": "Hero Main Slide",
+  "tag": "a",
+  "parentId": "3110115e",
+  "children": [
+    "e2c27427"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1008px",
+    "height": "288px",
+    "position": "relative",
+    "flexShrink": "0",
+    "overflow": "hidden",
+    "display": "flex"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

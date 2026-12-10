@@ -1,0 +1,15 @@
+{
+  "id": "18de464f",
+  "name": "Show all",
+  "tag": "a",
+  "parentId": "b449bac8",
+  "children": [],
+  "text": "Show all",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

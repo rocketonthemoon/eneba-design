@@ -1,0 +1,14 @@
+{
+  "id": "35c48f91",
+  "name": "05 · SOLD OUT / DISABLED",
+  "tag": "span",
+  "parentId": "0bade99b",
+  "children": [],
+  "text": "05 · SOLD OUT / DISABLED",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

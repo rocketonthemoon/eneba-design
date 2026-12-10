@@ -1,0 +1,23 @@
+{
+  "id": "5100b582",
+  "name": "Quick Categories Strip",
+  "tag": "div",
+  "parentId": "b70ca6cd",
+  "children": [
+    "26a9a6e6",
+    "64f1cbe2",
+    "8e35b886"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1240px",
+    "marginLeft": "auto",
+    "marginRight": "auto",
+    "padding": "24px 20px 8px 20px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "12px"
+  },
+  "attrs": {}
+}

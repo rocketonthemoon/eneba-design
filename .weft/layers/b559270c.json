@@ -1,0 +1,13 @@
+{
+  "id": "b559270c",
+  "name": "--color-lime (Discount)",
+  "tag": "span",
+  "parentId": "dd1c8d0b",
+  "children": [],
+  "text": "--color-lime (Discount)",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

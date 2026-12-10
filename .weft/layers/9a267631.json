@@ -1,0 +1,22 @@
+{
+  "id": "9a267631",
+  "name": "Gift Cards Row",
+  "tag": "div",
+  "parentId": "6e45989e",
+  "children": [
+    "9f2c2d31",
+    "3f634eda",
+    "dd8d2c04",
+    "08fc54a7",
+    "e86240ea",
+    "26621c14"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "14px",
+    "overflow": "hidden",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

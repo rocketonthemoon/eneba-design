@@ -1,0 +1,17 @@
+{
+  "id": "192067bd",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "d2eb4991",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "22px",
+    "height": "22px",
+    "objectFit": "contain"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/047b9b21.png",
+    "alt": "PSN"
+  }
+}

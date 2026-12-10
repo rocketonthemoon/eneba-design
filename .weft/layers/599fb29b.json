@@ -1,0 +1,22 @@
+{
+  "id": "599fb29b",
+  "name": "Tinder eGift",
+  "tag": "a",
+  "parentId": "87d1eaa6",
+  "children": [
+    "8972788e"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-egift-card"
+  ],
+  "componentId": "eneba-egift-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

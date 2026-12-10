@@ -1,0 +1,18 @@
+{
+  "id": "49c462d1",
+  "name": "Out of stock",
+  "tag": "button",
+  "parentId": "1fe0e49a",
+  "children": [],
+  "text": "Out of stock",
+  "classes": [
+    "eneba-btn-primary",
+    "eneba-btn-primary--muted"
+  ],
+  "styles": {
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "b17243d3",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "60652844",
+  "children": [
+    "0c896ab0",
+    "82bb6c9d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-search-box",
+    "eneba-search-box--focused"
+  ],
+  "styles": {},
+  "attrs": {}
+}

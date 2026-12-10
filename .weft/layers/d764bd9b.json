@@ -1,0 +1,19 @@
+{
+  "id": "d764bd9b",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "48cb8293",
+  "children": [
+    "6f3a01e6",
+    "870719a3",
+    "9011d581"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-genre-tile"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

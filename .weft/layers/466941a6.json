@@ -1,0 +1,14 @@
+{
+  "id": "466941a6",
+  "name": "TILE HOVER",
+  "tag": "span",
+  "parentId": "2b869bb1",
+  "children": [],
+  "text": "TILE HOVER",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

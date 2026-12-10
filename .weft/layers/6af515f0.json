@@ -1,0 +1,22 @@
+{
+  "id": "6af515f0",
+  "name": "iTunes eGift",
+  "tag": "a",
+  "parentId": "87d1eaa6",
+  "children": [
+    "3fae9a6b"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-egift-card"
+  ],
+  "componentId": "eneba-egift-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bc0500ca",
+  "name": "DEFAULT (1PX SOLID #FFF)",
+  "tag": "span",
+  "parentId": "652e7a30",
+  "children": [],
+  "text": "DEFAULT (1PX SOLID #FFF)",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

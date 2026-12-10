@@ -1,0 +1,16 @@
+{
+  "id": "63c50899",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "3da1a80f",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/047b9b21.png",
+    "alt": "PSN"
+  }
+}

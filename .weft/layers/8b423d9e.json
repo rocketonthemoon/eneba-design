@@ -1,0 +1,22 @@
+{
+  "id": "8b423d9e",
+  "name": "Razer Gold eGift",
+  "tag": "a",
+  "parentId": "87d1eaa6",
+  "children": [
+    "6c6b1920"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-egift-card"
+  ],
+  "componentId": "eneba-egift-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

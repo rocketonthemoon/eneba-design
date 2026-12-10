@@ -1,0 +1,18 @@
+{
+  "id": "beff3797",
+  "name": "cat-amazon",
+  "tag": "svg",
+  "parentId": "cd9f4e54",
+  "children": [
+    "00087c04"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 31 32"
+  }
+}

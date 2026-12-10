@@ -1,0 +1,16 @@
+{
+  "id": "640bc459",
+  "name": "DESIGN SYSTEM · PIXEL SPEC",
+  "tag": "span",
+  "parentId": "ed83326f",
+  "children": [],
+  "text": "DESIGN SYSTEM · PIXEL SPEC",
+  "styles": {
+    "padding": "var(--space-2) var(--space-5)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

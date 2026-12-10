@@ -1,0 +1,19 @@
+{
+  "id": "4cc55c8f",
+  "name": "Platform Strip",
+  "tag": "div",
+  "parentId": "eef4a61c",
+  "children": [
+    "1c46626b",
+    "8371071a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-platform"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k6",
+  "componentRootId": "08fc54a7",
+  "styles": {},
+  "attrs": {}
+}

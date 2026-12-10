@@ -1,0 +1,14 @@
+{
+  "id": "40a9eafa",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "2c3417b4",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round",
+    "d": "M31.273 18.5V5.706A1.706 1.706 0 0 0 29.567 4H10.802a1.706 1.706 0 0 0-1.706 1.706V9.97m0-.853h22.177M7.368 18.494v3.397M5.67 20.193h3.396"
+  }
+}

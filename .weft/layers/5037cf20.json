@@ -1,0 +1,14 @@
+{
+  "id": "5037cf20",
+  "name": "OUTLINE DEFAULT",
+  "tag": "span",
+  "parentId": "21f54959",
+  "children": [],
+  "text": "OUTLINE DEFAULT",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

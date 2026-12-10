@@ -1,0 +1,21 @@
+{
+  "id": "edc7591b",
+  "name": "Hero Side Advent",
+  "tag": "a",
+  "parentId": "3110115e",
+  "children": [
+    "5d7e2337"
+  ],
+  "text": "",
+  "styles": {
+    "width": "144px",
+    "height": "288px",
+    "flexShrink": "0",
+    "overflow": "hidden",
+    "display": "flex",
+    "borderLeft": "1px solid rgba(255,255,255,0.08)"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

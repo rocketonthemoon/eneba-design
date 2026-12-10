@@ -1,0 +1,13 @@
+{
+  "id": "8ac5472c",
+  "name": "You can unsubscribe at any ti…",
+  "tag": "span",
+  "parentId": "8f8f8cb1",
+  "children": [],
+  "text": "You can unsubscribe at any time. Visit Privacy notice for more information",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

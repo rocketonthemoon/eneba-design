@@ -1,0 +1,22 @@
+{
+  "id": "cc23e0c7",
+  "name": "Mobile Header",
+  "tag": "header",
+  "parentId": "5df49243",
+  "children": [
+    "821e914f",
+    "7c19abe1"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "7e752368",
+  "name": "Search States Column",
+  "tag": "div",
+  "parentId": "62ad34fb",
+  "children": [
+    "f4258753",
+    "652e7a30",
+    "60652844"
+  ],
+  "text": "",
+  "styles": {
+    "width": "580px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

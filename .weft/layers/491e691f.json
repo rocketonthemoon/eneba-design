@@ -1,0 +1,15 @@
+{
+  "id": "491e691f",
+  "name": "EUROPE",
+  "tag": "span",
+  "parentId": "67f24cad",
+  "children": [],
+  "text": "EUROPE",
+  "classes": [
+    "eneba-card-region"
+  ],
+  "styles": {
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

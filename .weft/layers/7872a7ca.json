@@ -1,0 +1,22 @@
+{
+  "id": "7872a7ca",
+  "name": "Fortnite Bunny Mummy Card",
+  "tag": "div",
+  "parentId": "a03ba887",
+  "children": [
+    "b3899f9a",
+    "08a254c8"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

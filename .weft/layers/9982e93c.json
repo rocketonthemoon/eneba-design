@@ -1,0 +1,13 @@
+{
+  "id": "9982e93c",
+  "name": "Eneba Marketplace UI Kit — Me…",
+  "tag": "span",
+  "parentId": "b953d0f8",
+  "children": [],
+  "text": "Eneba Marketplace UI Kit — Metropolis Typography, Brand Tokens, Reusable Components \u0026 Interactive States",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

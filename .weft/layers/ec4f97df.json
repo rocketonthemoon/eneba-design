@@ -1,0 +1,23 @@
+{
+  "id": "ec4f97df",
+  "name": "Footer Columns",
+  "tag": "div",
+  "parentId": "797fc0cb",
+  "children": [
+    "b4b36834",
+    "d16737d1",
+    "3faca616",
+    "2aab65fb",
+    "37c7d17c",
+    "072a1b59",
+    "58d3f70f"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "gap": "var(--space-10)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

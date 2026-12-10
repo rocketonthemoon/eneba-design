@@ -1,0 +1,16 @@
+{
+  "id": "3c7bc4b8",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "91d45b8d",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "stroke": "currentColor",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round",
+    "stroke-width": "2",
+    "d": "M8.369 11V5.706A1.706 1.706 0 0 1 10.075 4H28.84a1.706 1.706 0 0 1 1.706 1.706V16.5a2 2 0 0 1-2 2H21.09M8.369 9.117h22.177"
+  }
+}

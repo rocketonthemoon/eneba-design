@@ -1,0 +1,18 @@
+{
+  "id": "7cc0a175",
+  "name": "cat-xbox",
+  "tag": "svg",
+  "parentId": "dcae7a3c",
+  "children": [
+    "33a180c1"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

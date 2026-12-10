@@ -1,0 +1,13 @@
+{
+  "id": "dd4c8b97",
+  "name": "€15.27 Card Price",
+  "tag": "span",
+  "parentId": "6042ae04",
+  "children": [],
+  "text": "€15.27 Card Price",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

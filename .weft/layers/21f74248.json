@@ -1,0 +1,19 @@
+{
+  "id": "21f74248",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "f88fc25d",
+  "children": [],
+  "text": "PlayStation Network Card 10 USD (USA)",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "26621c14",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

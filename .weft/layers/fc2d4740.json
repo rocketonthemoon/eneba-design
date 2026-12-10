@@ -1,0 +1,17 @@
+{
+  "id": "fc2d4740",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "37fbe2ac",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "82px",
+    "height": "112px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c46b82d8.png",
+    "alt": "Minecraft"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5d7e2337",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "edc7591b",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "144px",
+    "height": "288px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/9553ff99.png",
+    "alt": "New Offer Every 24H"
+  }
+}

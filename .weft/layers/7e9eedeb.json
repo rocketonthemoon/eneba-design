@@ -1,0 +1,17 @@
+{
+  "id": "7e9eedeb",
+  "name": "State Wishlisted",
+  "tag": "div",
+  "parentId": "e96f1b04",
+  "children": [
+    "46f2a251",
+    "9e5e4aff"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

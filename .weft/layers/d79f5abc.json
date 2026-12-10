@@ -1,0 +1,17 @@
+{
+  "id": "d79f5abc",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "74a5c6c5",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "144px",
+    "height": "288px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/8cbab248.png",
+    "alt": "Surfshark VPN"
+  }
+}

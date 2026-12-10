@@ -1,0 +1,17 @@
+{
+  "id": "83148871",
+  "name": "State Default",
+  "tag": "div",
+  "parentId": "e96f1b04",
+  "children": [
+    "4b5e097e",
+    "1b93db65"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

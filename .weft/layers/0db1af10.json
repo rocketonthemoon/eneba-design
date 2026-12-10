@@ -1,0 +1,18 @@
+{
+  "id": "0db1af10",
+  "name": "G",
+  "tag": "g",
+  "parentId": "1a2b5eb1",
+  "children": [
+    "e5b10c47",
+    "f9228a11",
+    "4d2def52",
+    "03de8521"
+  ],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "stroke": "currentColor",
+    "stroke-width": "2"
+  }
+}

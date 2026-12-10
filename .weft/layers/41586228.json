@@ -1,0 +1,22 @@
+{
+  "id": "41586228",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "0e651a91",
+  "children": [
+    "9a2e50b0"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "top": "0",
+    "right": "12px",
+    "width": "32px",
+    "height": "40px",
+    "backgroundColor": "var(--color-bg-overlay)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

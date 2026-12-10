@@ -1,0 +1,23 @@
+{
+  "id": "53f04f23",
+  "name": "Steam 10 EUR Card",
+  "tag": "div",
+  "parentId": "0e7cb7d6",
+  "children": [
+    "659fe65a",
+    "1253e696"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback",
+    "eneba-card--lg"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

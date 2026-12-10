@@ -1,0 +1,21 @@
+{
+  "id": "ecef1d94",
+  "name": "Card Media Large",
+  "tag": "div",
+  "parentId": "6a4a1b23",
+  "children": [
+    "0cadfe01",
+    "5d7baec7",
+    "19ae8467"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-media",
+    "eneba-card-media--lg"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "k1",
+  "componentRootId": "6a4a1b23",
+  "styles": {},
+  "attrs": {}
+}

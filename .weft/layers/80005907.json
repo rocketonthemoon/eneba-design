@@ -1,0 +1,13 @@
+{
+  "id": "80005907",
+  "name": "XBOX LIVE",
+  "tag": "span",
+  "parentId": "29fef52c",
+  "children": [],
+  "text": "XBOX LIVE",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "8b41ce70",
+  "name": "Google Play eGift",
+  "tag": "a",
+  "parentId": "87d1eaa6",
+  "children": [
+    "061a3077"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-egift-card"
+  ],
+  "componentId": "eneba-egift-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

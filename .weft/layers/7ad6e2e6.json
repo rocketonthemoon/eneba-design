@@ -1,0 +1,13 @@
+{
+  "id": "7ad6e2e6",
+  "name": "STEAM",
+  "tag": "span",
+  "parentId": "884e8ec2",
+  "children": [],
+  "text": "STEAM",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

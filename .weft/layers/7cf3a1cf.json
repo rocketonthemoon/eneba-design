@@ -1,0 +1,17 @@
+{
+  "id": "7cf3a1cf",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "47f9777d",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "height": "100%",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/2c04dbfd.jpg",
+    "alt": "GTA VI"
+  }
+}

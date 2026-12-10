@@ -1,0 +1,13 @@
+{
+  "id": "59ebcfad",
+  "name": "--color-yellow (CTA)",
+  "tag": "span",
+  "parentId": "8e4cb0cc",
+  "children": [],
+  "text": "--color-yellow (CTA)",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

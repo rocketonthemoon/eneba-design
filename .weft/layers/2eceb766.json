@@ -1,0 +1,22 @@
+{
+  "id": "2eceb766",
+  "name": "GTA VI PS5 Card",
+  "tag": "div",
+  "parentId": "a03ba887",
+  "children": [
+    "12d62c3c",
+    "a59fdc08"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

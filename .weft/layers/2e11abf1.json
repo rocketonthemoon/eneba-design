@@ -1,0 +1,19 @@
+{
+  "id": "2e11abf1",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "123c5755",
+  "children": [],
+  "text": "Grand Theft Auto VI (PS5) PSN Key UK",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "2eceb766",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

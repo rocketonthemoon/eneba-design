@@ -1,0 +1,14 @@
+{
+  "id": "1cfccbe4",
+  "name": "mastercard",
+  "tag": "span",
+  "parentId": "437da606",
+  "children": [],
+  "text": "mastercard",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "#111827"
+  },
+  "attrs": {}
+}

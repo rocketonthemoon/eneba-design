@@ -1,0 +1,17 @@
+{
+  "id": "720595e9",
+  "name": "G",
+  "tag": "g",
+  "parentId": "27b508e6",
+  "children": [
+    "fe9e5735",
+    "4668f2f5"
+  ],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "stroke": "currentColor",
+    "stroke-linejoin": "round",
+    "stroke-width": "2"
+  }
+}

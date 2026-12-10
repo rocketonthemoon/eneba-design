@@ -1,0 +1,17 @@
+{
+  "id": "a2f3f664",
+  "name": "Show all",
+  "tag": "a",
+  "parentId": "55abe007",
+  "children": [],
+  "text": "Show all",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "backgroundColor": "var(--color-border-card)"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

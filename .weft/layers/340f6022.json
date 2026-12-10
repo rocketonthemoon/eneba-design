@@ -1,0 +1,14 @@
+{
+  "id": "340f6022",
+  "name": "GLOBAL · Roblox",
+  "tag": "span",
+  "parentId": "e2c90588",
+  "children": [],
+  "text": "GLOBAL · Roblox",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-teal)"
+  },
+  "attrs": {}
+}

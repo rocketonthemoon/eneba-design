@@ -1,0 +1,18 @@
+{
+  "id": "27b508e6",
+  "name": "cat-fortnite",
+  "tag": "svg",
+  "parentId": "5601d068",
+  "children": [
+    "720595e9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "32px",
+    "height": "32px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

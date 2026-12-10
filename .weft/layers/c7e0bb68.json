@@ -1,0 +1,13 @@
+{
+  "id": "c7e0bb68",
+  "name": "Card Title / GLOBAL / -49%",
+  "tag": "span",
+  "parentId": "2ba2cff8",
+  "children": [],
+  "text": "Card Title / GLOBAL / -49%",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

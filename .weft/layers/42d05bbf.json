@@ -1,0 +1,13 @@
+{
+  "id": "42d05bbf",
+  "name": "Buy",
+  "tag": "span",
+  "parentId": "d16737d1",
+  "children": [],
+  "text": "Buy",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "styles": {},
+  "attrs": {}
+}

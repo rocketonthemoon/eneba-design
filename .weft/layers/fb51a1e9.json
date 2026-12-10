@@ -1,0 +1,14 @@
+{
+  "id": "fb51a1e9",
+  "name": "Action",
+  "tag": "span",
+  "parentId": "914ff1b5",
+  "children": [],
+  "text": "Action",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "lineHeight": "14px"
+  },
+  "attrs": {}
+}

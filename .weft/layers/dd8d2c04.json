@@ -1,0 +1,22 @@
+{
+  "id": "dd8d2c04",
+  "name": "Roblox 2000 Gift Card",
+  "tag": "div",
+  "parentId": "9a267631",
+  "children": [
+    "20f44b50",
+    "da706484"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

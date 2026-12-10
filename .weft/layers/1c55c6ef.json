@@ -1,0 +1,14 @@
+{
+  "id": "1c55c6ef",
+  "name": "Buttons \u0026 Genre Tile States",
+  "tag": "h2",
+  "parentId": "d94747c3",
+  "children": [],
+  "text": "Buttons \u0026 Genre Tile States",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

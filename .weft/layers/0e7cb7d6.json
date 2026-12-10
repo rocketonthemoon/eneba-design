@@ -1,0 +1,21 @@
+{
+  "id": "0e7cb7d6",
+  "name": "Recommended Row",
+  "tag": "div",
+  "parentId": "aaef9c9f",
+  "children": [
+    "5494f32b",
+    "5aa478a3",
+    "168a119e",
+    "6a4a1b23",
+    "53f04f23"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-10)",
+    "overflow": "hidden",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

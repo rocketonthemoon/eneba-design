@@ -1,0 +1,14 @@
+{
+  "id": "0a69d3fb",
+  "name": "TILE DEFAULT",
+  "tag": "span",
+  "parentId": "aa9bbeec",
+  "children": [],
+  "text": "TILE DEFAULT",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

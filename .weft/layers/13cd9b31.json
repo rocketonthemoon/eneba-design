@@ -1,0 +1,13 @@
+{
+  "id": "13cd9b31",
+  "name": "--color-danger (Region Warn)",
+  "tag": "span",
+  "parentId": "2266979f",
+  "children": [],
+  "text": "--color-danger (Region Warn)",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

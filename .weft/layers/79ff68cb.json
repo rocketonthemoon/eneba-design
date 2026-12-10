@@ -1,0 +1,14 @@
+{
+  "id": "79ff68cb",
+  "name": "PRIMARY HOVER",
+  "tag": "span",
+  "parentId": "8fb5afee",
+  "children": [],
+  "text": "PRIMARY HOVER",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

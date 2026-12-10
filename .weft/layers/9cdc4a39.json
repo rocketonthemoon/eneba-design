@@ -1,0 +1,18 @@
+{
+  "id": "9cdc4a39",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "9570ebc2",
+  "children": [],
+  "text": "",
+  "classes": [
+    "eneba-card-from"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "old-price",
+  "componentRootId": "5494f32b",
+  "styles": {
+    "textDecoration": "line-through"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "81ea668c",
+  "name": "02 · HOVER + ACTION DRAWER",
+  "tag": "span",
+  "parentId": "9873ca7d",
+  "children": [],
+  "text": "02 · HOVER + ACTION DRAWER",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

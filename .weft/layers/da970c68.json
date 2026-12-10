@@ -1,0 +1,18 @@
+{
+  "id": "da970c68",
+  "name": "Notify me",
+  "tag": "button",
+  "parentId": "344f6480",
+  "children": [],
+  "text": "Notify me",
+  "classes": [
+    "eneba-btn-primary",
+    "eneba-btn-primary--muted"
+  ],
+  "styles": {
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "36b652f3",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "49a9532f",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "fill": "currentColor",
+    "d": "M12 10h3v3h-3zM25 10h3v3h-3zM15 13h3v3h-3zM22 13h3v3h-3zM12 16h16v3H12zM9 19h22v3H9zM6 22h28v3H6zM6 25h3v4H6zM31 25h3v4h-3zM12 25h16v3H12zM13 28h4v3h-4zM23 28h4v3h-4z"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3604a18c",
+  "name": "chevron-left",
+  "tag": "svg",
+  "parentId": "26a9a6e6",
+  "children": [
+    "1bdcc2e7"
+  ],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "16px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

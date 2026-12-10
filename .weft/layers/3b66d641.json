@@ -1,0 +1,14 @@
+{
+  "id": "3b66d641",
+  "name": "Product Card States (198×424px)",
+  "tag": "h2",
+  "parentId": "7690ad05",
+  "children": [],
+  "text": "Product Card States (198×424px)",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

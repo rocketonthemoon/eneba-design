@@ -1,0 +1,14 @@
+{
+  "id": "b7c41191",
+  "name": "Crypto",
+  "tag": "span",
+  "parentId": "5cbee0a4",
+  "children": [],
+  "text": "Crypto",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "#1f2937"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "df258d38",
+  "name": "DS Colors \u0026 Typography",
+  "tag": "section",
+  "parentId": "b7c6655a",
+  "children": [
+    "60d322f3",
+    "39ca693d"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-20)",
+    "display": "flex",
+    "gap": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "012d5693",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "a59fdc08",
+  "children": [
+    "de6279fe",
+    "ec3b2f0f",
+    "28da7d3b"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "k9",
+  "componentRootId": "2eceb766",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "4px"
+  },
+  "attrs": {}
+}

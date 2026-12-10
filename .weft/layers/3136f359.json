@@ -1,0 +1,15 @@
+{
+  "id": "3136f359",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "51831887",
+  "children": [],
+  "text": "Minecraft: Java \u0026 Bedrock Edition (PC)",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "lineHeight": "16px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

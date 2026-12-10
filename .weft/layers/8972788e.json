@@ -1,0 +1,25 @@
+{
+  "id": "8972788e",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "599fb29b",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-egift-card",
+  "componentKey": "cover",
+  "componentRootId": "599fb29b",
+  "componentOverrides": {
+    "attrs": [
+      "src"
+    ]
+  },
+  "styles": {
+    "width": "100%",
+    "height": "100%",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/eeafc6ea.jpg",
+    "alt": "eGift Card"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "3f634eda",
+  "name": "Roblox 200 Gift Card",
+  "tag": "div",
+  "parentId": "9a267631",
+  "children": [
+    "345580d8",
+    "9cb3f6de"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

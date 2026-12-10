@@ -1,0 +1,14 @@
+{
+  "id": "ccc42ed1",
+  "name": "PRIMARY DISABLED",
+  "tag": "span",
+  "parentId": "1fe0e49a",
+  "children": [],
+  "text": "PRIMARY DISABLED",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

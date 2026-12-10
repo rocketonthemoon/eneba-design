@@ -1,0 +1,23 @@
+{
+  "id": "48cb8293",
+  "name": "Categories Row",
+  "tag": "div",
+  "parentId": "e91771a9",
+  "children": [
+    "7d237052",
+    "5c7a3d0f",
+    "89c1f78b",
+    "d764bd9b",
+    "914ff1b5",
+    "8aab7cf7",
+    "37fb6676"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-10)",
+    "justifyContent": "space-between",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

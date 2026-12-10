@@ -1,0 +1,22 @@
+{
+  "id": "39ca693d",
+  "name": "Typography Column",
+  "tag": "div",
+  "parentId": "df258d38",
+  "children": [
+    "43550f79",
+    "d0304bdc"
+  ],
+  "text": "",
+  "styles": {
+    "width": "520px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-12)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

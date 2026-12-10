@@ -1,0 +1,20 @@
+{
+  "id": "a7f2cf09",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "7c19abe1",
+  "children": [
+    "d9d33ab0"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "styles": {
+    "width": "44px",
+    "height": "44px"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

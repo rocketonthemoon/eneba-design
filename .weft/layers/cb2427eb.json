@@ -1,0 +1,13 @@
+{
+  "id": "cb2427eb",
+  "name": "Adventure",
+  "tag": "span",
+  "parentId": "f0f8a2e8",
+  "children": [],
+  "text": "Adventure",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

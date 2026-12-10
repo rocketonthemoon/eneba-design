@@ -1,0 +1,22 @@
+{
+  "id": "26621c14",
+  "name": "Steam 10 EUR Gift Card",
+  "tag": "div",
+  "parentId": "9a267631",
+  "children": [
+    "9697907c",
+    "7f8b4912"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

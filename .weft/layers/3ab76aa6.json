@@ -1,0 +1,17 @@
+{
+  "id": "3ab76aa6",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "bd6b02ab",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "98px",
+    "height": "168px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/001e7c58.jpg",
+    "alt": "TGA 26"
+  }
+}

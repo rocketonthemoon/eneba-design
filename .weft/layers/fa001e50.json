@@ -1,0 +1,19 @@
+{
+  "id": "fa001e50",
+  "name": "genre-rpg",
+  "tag": "svg",
+  "parentId": "8aab7cf7",
+  "children": [
+    "39ca2824",
+    "18cfd377"
+  ],
+  "text": "",
+  "styles": {
+    "width": "42px",
+    "height": "42px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 40 40"
+  }
+}

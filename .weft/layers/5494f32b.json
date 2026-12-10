@@ -1,0 +1,23 @@
+{
+  "id": "5494f32b",
+  "name": "Roblox 2000 Card",
+  "tag": "div",
+  "parentId": "0e7cb7d6",
+  "children": [
+    "d466417a",
+    "e2943d27"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback",
+    "eneba-card--lg"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

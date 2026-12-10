@@ -1,0 +1,15 @@
+{
+  "id": "baa9be79",
+  "name": "Create a ticket",
+  "tag": "a",
+  "parentId": "3faca616",
+  "children": [],
+  "text": "Create a ticket",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

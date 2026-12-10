@@ -1,0 +1,14 @@
+{
+  "id": "3a329f73",
+  "name": "9624",
+  "tag": "span",
+  "parentId": "37fb6676",
+  "children": [],
+  "text": "9624",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "lineHeight": "13px"
+  },
+  "attrs": {}
+}

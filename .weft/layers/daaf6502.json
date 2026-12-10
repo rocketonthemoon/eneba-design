@@ -1,0 +1,17 @@
+{
+  "id": "daaf6502",
+  "name": "State Region Warning",
+  "tag": "div",
+  "parentId": "e96f1b04",
+  "children": [
+    "c7b6ba7e",
+    "5a28ab01"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

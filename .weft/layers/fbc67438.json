@@ -1,0 +1,13 @@
+{
+  "id": "fbc67438",
+  "name": "16px / 600",
+  "tag": "span",
+  "parentId": "b4093209",
+  "children": [],
+  "text": "16px / 600",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

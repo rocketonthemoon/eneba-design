@@ -1,0 +1,23 @@
+{
+  "id": "21f0da07",
+  "name": "Header Actions",
+  "tag": "div",
+  "parentId": "48bba321",
+  "children": [
+    "555abdd5",
+    "12a695dd",
+    "70feb1f9",
+    "7406ca66"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k19",
+  "componentRootId": "01a7d28b",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-10)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

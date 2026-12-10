@@ -1,0 +1,21 @@
+{
+  "id": "7d679d9a",
+  "name": "Hero Side Giveaway",
+  "tag": "a",
+  "parentId": "3110115e",
+  "children": [
+    "35987283"
+  ],
+  "text": "",
+  "styles": {
+    "width": "144px",
+    "height": "288px",
+    "flexShrink": "0",
+    "overflow": "hidden",
+    "display": "flex",
+    "borderLeft": "1px solid rgba(255,255,255,0.08)"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

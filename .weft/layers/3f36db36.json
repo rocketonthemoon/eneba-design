@@ -1,0 +1,14 @@
+{
+  "id": "3f36db36",
+  "name": "Trustpilot",
+  "tag": "span",
+  "parentId": "b4af5de6",
+  "children": [],
+  "text": "Trustpilot",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

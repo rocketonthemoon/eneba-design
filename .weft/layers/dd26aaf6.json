@@ -1,0 +1,13 @@
+{
+  "id": "dd26aaf6",
+  "name": "--color-bg-tile",
+  "tag": "span",
+  "parentId": "c1524a2e",
+  "children": [],
+  "text": "--color-bg-tile",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

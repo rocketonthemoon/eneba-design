@@ -1,0 +1,14 @@
+{
+  "id": "eb00171d",
+  "name": "34276",
+  "tag": "span",
+  "parentId": "5c7a3d0f",
+  "children": [],
+  "text": "34276",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "lineHeight": "13px"
+  },
+  "attrs": {}
+}

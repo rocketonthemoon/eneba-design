@@ -1,0 +1,24 @@
+{
+  "id": "2a78cdaf",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "79a4674b",
+  "children": [
+    "79113c2f",
+    "9046a1ef"
+  ],
+  "text": "",
+  "styles": {
+    "height": "38px",
+    "paddingLeft": "var(--space-8)",
+    "paddingRight": "var(--space-8)",
+    "border": "1px solid var(--color-border-muted)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

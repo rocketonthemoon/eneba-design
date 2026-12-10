@@ -1,0 +1,15 @@
+{
+  "id": "2c8ccd7f",
+  "name": "FAQ",
+  "tag": "a",
+  "parentId": "3faca616",
+  "children": [],
+  "text": "FAQ",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

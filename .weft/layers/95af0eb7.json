@@ -1,0 +1,15 @@
+{
+  "id": "95af0eb7",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "1fdb16ec",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "d": "M8 5.2v5.6M5.2 8h5.6",
+    "stroke": "currentColor",
+    "stroke-width": "1.5",
+    "stroke-linecap": "round"
+  }
+}

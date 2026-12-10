@@ -1,0 +1,15 @@
+{
+  "id": "6c54486e",
+  "name": "Advertise with Us",
+  "tag": "a",
+  "parentId": "37c7d17c",
+  "children": [],
+  "text": "Advertise with Us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "3da1a80f",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "47f9777d",
+  "children": [
+    "63c50899",
+    "2a927f48"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-platform"
+  ],
+  "styles": {},
+  "attrs": {}
+}

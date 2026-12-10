@@ -1,0 +1,13 @@
+{
+  "id": "aba926e9",
+  "name": "--color-bg-section-alt",
+  "tag": "span",
+  "parentId": "720aec95",
+  "children": [],
+  "text": "--color-bg-section-alt",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

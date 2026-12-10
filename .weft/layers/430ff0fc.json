@@ -1,0 +1,15 @@
+{
+  "id": "430ff0fc",
+  "name": "Follow us",
+  "tag": "span",
+  "parentId": "072a1b59",
+  "children": [],
+  "text": "Follow us",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "styles": {
+    "marginBottom": "0"
+  },
+  "attrs": {}
+}

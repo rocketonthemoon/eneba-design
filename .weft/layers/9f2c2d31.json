@@ -1,0 +1,22 @@
+{
+  "id": "9f2c2d31",
+  "name": "Roblox 1000 Gift Card",
+  "tag": "div",
+  "parentId": "9a267631",
+  "children": [
+    "73baedab",
+    "74fe6fe0"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

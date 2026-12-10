@@ -1,0 +1,13 @@
+{
+  "id": "4c9a61a4",
+  "name": "--color-teal (Region OK)",
+  "tag": "span",
+  "parentId": "84ca3de2",
+  "children": [],
+  "text": "--color-teal (Region OK)",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

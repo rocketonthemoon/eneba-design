@@ -1,0 +1,15 @@
+{
+  "id": "32480cad",
+  "name": "Show all",
+  "tag": "a",
+  "parentId": "e2e8104d",
+  "children": [],
+  "text": "Show all",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

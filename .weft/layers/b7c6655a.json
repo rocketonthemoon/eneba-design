@@ -1,0 +1,27 @@
+{
+  "id": "b7c6655a",
+  "name": "Eneba Design System \u0026 Component States",
+  "tag": "div",
+  "parentId": "c18452fe",
+  "children": [
+    "196e569a",
+    "df258d38",
+    "7231ab3e",
+    "62ad34fb"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

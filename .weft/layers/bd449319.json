@@ -1,0 +1,13 @@
+{
+  "id": "bd449319",
+  "name": "12px / 800",
+  "tag": "span",
+  "parentId": "2ba2cff8",
+  "children": [],
+  "text": "12px / 800",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

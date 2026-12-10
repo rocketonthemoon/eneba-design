@@ -1,0 +1,22 @@
+{
+  "id": "b13ff711",
+  "name": "Mobile Quick Categories",
+  "tag": "div",
+  "parentId": "5df49243",
+  "children": [
+    "207fbe13",
+    "a5c38ecf",
+    "4258e239",
+    "93456377",
+    "07be0282"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10) var(--space-5)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "788c4fbf",
+  "name": "Sub-Navigation Link",
+  "tag": "span",
+  "parentId": "b4093209",
+  "children": [],
+  "text": "Sub-Navigation Link",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

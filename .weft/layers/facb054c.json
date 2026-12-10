@@ -1,0 +1,20 @@
+{
+  "id": "facb054c",
+  "name": "genre-sim",
+  "tag": "svg",
+  "parentId": "89c1f78b",
+  "children": [
+    "736eb991",
+    "cd5f810e",
+    "c0abd239"
+  ],
+  "text": "",
+  "styles": {
+    "width": "42px",
+    "height": "42px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 40 40"
+  }
+}

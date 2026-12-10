@@ -1,0 +1,17 @@
+{
+  "id": "dbac8a20",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "025536a3",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "82px",
+    "height": "112px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/61b5e001.jpg",
+    "alt": "Roblox 2000"
+  }
+}

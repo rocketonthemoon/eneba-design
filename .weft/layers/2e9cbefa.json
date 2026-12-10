@@ -1,0 +1,19 @@
+{
+  "id": "2e9cbefa",
+  "name": "GLOBAL",
+  "tag": "span",
+  "parentId": "78e2d6fb",
+  "children": [],
+  "text": "LITHUANIA",
+  "classes": [
+    "eneba-card-region"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "region",
+  "componentRootId": "53f04f23",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

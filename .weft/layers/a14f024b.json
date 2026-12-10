@@ -1,0 +1,13 @@
+{
+  "id": "a14f024b",
+  "name": "10px / 800",
+  "tag": "span",
+  "parentId": "c6cd1645",
+  "children": [],
+  "text": "10px / 800",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

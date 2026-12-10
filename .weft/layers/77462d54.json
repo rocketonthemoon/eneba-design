@@ -1,0 +1,18 @@
+{
+  "id": "77462d54",
+  "name": "cat-egift",
+  "tag": "svg",
+  "parentId": "93456377",
+  "children": [
+    "cf18f76c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "28px",
+    "height": "28px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 33 32"
+  }
+}

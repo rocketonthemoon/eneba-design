@@ -1,0 +1,14 @@
+{
+  "id": "50390aa7",
+  "name": "Simulation",
+  "tag": "span",
+  "parentId": "89c1f78b",
+  "children": [],
+  "text": "Simulation",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "lineHeight": "14px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "3f17c229",
+  "name": "Indie",
+  "tag": "span",
+  "parentId": "54998143",
+  "children": [],
+  "text": "Indie",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

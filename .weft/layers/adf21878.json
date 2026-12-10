@@ -1,0 +1,14 @@
+{
+  "id": "adf21878",
+  "name": "HERO TEAL CTA",
+  "tag": "span",
+  "parentId": "13404107",
+  "children": [],
+  "text": "HERO TEAL CTA",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

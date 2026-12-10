@@ -1,0 +1,14 @@
+{
+  "id": "c7b6ba7e",
+  "name": "03 · REGION MISMATCH",
+  "tag": "span",
+  "parentId": "daaf6502",
+  "children": [],
+  "text": "03 · REGION MISMATCH",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

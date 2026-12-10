@@ -1,0 +1,14 @@
+{
+  "id": "46f2a251",
+  "name": "04 · WISHLIST ACTIVE",
+  "tag": "span",
+  "parentId": "7e9eedeb",
+  "children": [],
+  "text": "04 · WISHLIST ACTIVE",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

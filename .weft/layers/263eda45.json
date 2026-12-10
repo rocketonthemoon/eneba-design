@@ -1,0 +1,17 @@
+{
+  "id": "263eda45",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "8108c086",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "97px",
+    "height": "168px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/8cbab248.png",
+    "alt": "Surfshark"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "5a28ab01",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "daaf6502",
+  "children": [
+    "47f9777d",
+    "a51f07a3"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "styles": {},
+  "attrs": {}
+}

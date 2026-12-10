@@ -1,0 +1,13 @@
+{
+  "id": "dace27cc",
+  "name": "Search Placeholder",
+  "tag": "span",
+  "parentId": "57dcc698",
+  "children": [],
+  "text": "Search Placeholder",
+  "styles": {
+    "fontSize": "var(--fs-19)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

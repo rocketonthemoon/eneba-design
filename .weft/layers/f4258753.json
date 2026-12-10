@@ -1,0 +1,14 @@
+{
+  "id": "f4258753",
+  "name": "Search Input States",
+  "tag": "h2",
+  "parentId": "7e752368",
+  "children": [],
+  "text": "Search Input States",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

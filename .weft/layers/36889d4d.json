@@ -1,0 +1,20 @@
+{
+  "id": "36889d4d",
+  "name": "Mobile Popular Gift Cards",
+  "tag": "section",
+  "parentId": "5df49243",
+  "children": [
+    "2ef62c72",
+    "d1caedda"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-8) var(--space-10) var(--space-12) var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

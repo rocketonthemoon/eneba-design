@@ -1,0 +1,28 @@
+{
+  "id": "884e8ec2",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "d1caedda",
+  "children": [
+    "13f414a2",
+    "7ad6e2e6"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "height": "66px",
+    "backgroundColor": "#1b2838",
+    "borderRadius": "var(--radius-md)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-2)",
+    "textDecoration": "none",
+    "color": "var(--color-text)",
+    "padding": "var(--space-3)"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

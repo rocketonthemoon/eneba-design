@@ -1,0 +1,13 @@
+{
+  "id": "a626b327",
+  "name": "#23C299",
+  "tag": "span",
+  "parentId": "84ca3de2",
+  "children": [],
+  "text": "#23C299",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

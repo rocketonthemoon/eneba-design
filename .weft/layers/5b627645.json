@@ -1,0 +1,22 @@
+{
+  "id": "5b627645",
+  "name": "Mobile Recommended",
+  "tag": "section",
+  "parentId": "5df49243",
+  "children": [
+    "72f5ecac",
+    "15304f34",
+    "6694370b",
+    "9dde670c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

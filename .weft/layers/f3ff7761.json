@@ -1,0 +1,18 @@
+{
+  "id": "f3ff7761",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "82ddbce2",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "k4",
+  "componentRootId": "53f04f23",
+  "styles": {},
+  "attrs": {
+    "d": "M8 5.2v5.6M5.2 8h5.6",
+    "stroke": "currentColor",
+    "stroke-width": "1.5",
+    "stroke-linecap": "round"
+  }
+}

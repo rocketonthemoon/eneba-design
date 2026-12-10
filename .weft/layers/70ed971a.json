@@ -1,0 +1,17 @@
+{
+  "id": "70ed971a",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "29fef52c",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "22px",
+    "height": "22px",
+    "objectFit": "contain"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/04600acc.png",
+    "alt": "Xbox"
+  }
+}

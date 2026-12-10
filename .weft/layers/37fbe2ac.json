@@ -1,0 +1,20 @@
+{
+  "id": "37fbe2ac",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "6694370b",
+  "children": [
+    "fc2d4740",
+    "e8954d01"
+  ],
+  "text": "",
+  "styles": {
+    "width": "82px",
+    "height": "112px",
+    "position": "relative",
+    "flexShrink": "0",
+    "overflow": "hidden",
+    "display": "flex"
+  },
+  "attrs": {}
+}

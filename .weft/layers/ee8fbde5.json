@@ -1,0 +1,14 @@
+{
+  "id": "ee8fbde5",
+  "name": "PRIMARY DEFAULT",
+  "tag": "span",
+  "parentId": "6d261050",
+  "children": [],
+  "text": "PRIMARY DEFAULT",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

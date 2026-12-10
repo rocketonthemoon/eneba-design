@@ -1,0 +1,13 @@
+{
+  "id": "9266d4a5",
+  "name": "--color-cashback",
+  "tag": "span",
+  "parentId": "9e2e7c01",
+  "children": [],
+  "text": "--color-cashback",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

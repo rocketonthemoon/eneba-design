@@ -1,0 +1,13 @@
+{
+  "id": "586f37ee",
+  "name": "PLAYSTATION",
+  "tag": "span",
+  "parentId": "d2eb4991",
+  "children": [],
+  "text": "PLAYSTATION",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

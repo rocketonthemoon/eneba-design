@@ -1,0 +1,15 @@
+{
+  "id": "0ac0c0cf",
+  "name": "Recommended for you",
+  "tag": "h2",
+  "parentId": "72f5ecac",
+  "children": [],
+  "text": "Recommended for you",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "lineHeight": "26px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

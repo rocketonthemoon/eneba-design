@@ -1,0 +1,20 @@
+{
+  "id": "7231ab3e",
+  "name": "DS Card States",
+  "tag": "section",
+  "parentId": "b7c6655a",
+  "children": [
+    "7690ad05",
+    "e96f1b04"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

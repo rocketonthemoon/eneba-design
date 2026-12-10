@@ -1,0 +1,17 @@
+{
+  "id": "e2c27427",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "f92e4a1a",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "1008px",
+    "height": "288px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/001e7c58.jpg",
+    "alt": "The Game Awards Best of the Best"
+  }
+}

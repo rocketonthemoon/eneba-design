@@ -1,0 +1,22 @@
+{
+  "id": "3ad1c523",
+  "name": "Amazon eGift",
+  "tag": "a",
+  "parentId": "87d1eaa6",
+  "children": [
+    "0095f95b"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-egift-card"
+  ],
+  "componentId": "eneba-egift-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

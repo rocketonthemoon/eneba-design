@@ -1,0 +1,17 @@
+{
+  "id": "35987283",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "7d679d9a",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "144px",
+    "height": "288px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/d8a39778.png",
+    "alt": "Mega Giveaway"
+  }
+}

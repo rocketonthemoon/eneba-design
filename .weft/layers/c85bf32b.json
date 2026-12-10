@@ -1,0 +1,26 @@
+{
+  "id": "c85bf32b",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "9697907c",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "cover",
+  "componentRootId": "26621c14",
+  "componentOverrides": {
+    "attrs": [
+      "src"
+    ]
+  },
+  "styles": {
+    "width": "100%",
+    "height": "100%",
+    "objectFit": "cover",
+    "display": "block"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c69eaf16.jpg",
+    "alt": "Game Cover"
+  }
+}

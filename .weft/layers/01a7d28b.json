@@ -1,0 +1,21 @@
+{
+  "id": "01a7d28b",
+  "name": "Desktop Header",
+  "tag": "header",
+  "parentId": "9e3d0bbf",
+  "children": [
+    "48bba321",
+    "fe680c81"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

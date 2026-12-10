@@ -1,0 +1,23 @@
+{
+  "id": "5aa478a3",
+  "name": "Roblox 5250 Card",
+  "tag": "div",
+  "parentId": "0e7cb7d6",
+  "children": [
+    "8fafec0c",
+    "cb4f34a8"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback",
+    "eneba-card--lg"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

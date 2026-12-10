@@ -1,0 +1,15 @@
+{
+  "id": "0f854d30",
+  "name": "Add to cart",
+  "tag": "button",
+  "parentId": "6d261050",
+  "children": [],
+  "text": "Add to cart",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

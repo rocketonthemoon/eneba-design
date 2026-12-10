@@ -1,0 +1,14 @@
+{
+  "id": "99e03b0d",
+  "name": "OUTLINE HOVER",
+  "tag": "span",
+  "parentId": "55abe007",
+  "children": [],
+  "text": "OUTLINE HOVER",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

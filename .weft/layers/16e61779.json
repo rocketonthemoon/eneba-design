@@ -1,0 +1,17 @@
+{
+  "id": "16e61779",
+  "name": "Add to cart",
+  "tag": "button",
+  "parentId": "8fb5afee",
+  "children": [],
+  "text": "Add to cart",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "backgroundColor": "var(--color-yellow-hover)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

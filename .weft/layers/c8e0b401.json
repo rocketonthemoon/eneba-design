@@ -1,0 +1,16 @@
+{
+  "id": "c8e0b401",
+  "name": "From",
+  "tag": "span",
+  "parentId": "160175f7",
+  "children": [],
+  "text": "From",
+  "classes": [
+    "eneba-card-from"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "from-label",
+  "componentRootId": "6a4a1b23",
+  "styles": {},
+  "attrs": {}
+}

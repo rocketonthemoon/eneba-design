@@ -1,0 +1,18 @@
+{
+  "id": "382da914",
+  "name": "G",
+  "tag": "g",
+  "parentId": "af33eab1",
+  "children": [
+    "97abbcf6",
+    "5731a681",
+    "986cae62",
+    "23da64da"
+  ],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "stroke": "currentColor",
+    "stroke-width": "2"
+  }
+}

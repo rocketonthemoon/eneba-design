@@ -1,0 +1,17 @@
+{
+  "id": "7027d384",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "2c40c454",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "height": "100%",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c46b82d8.png",
+    "alt": "Minecraft"
+  }
+}

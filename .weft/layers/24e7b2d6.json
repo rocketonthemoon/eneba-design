@@ -1,0 +1,20 @@
+{
+  "id": "24e7b2d6",
+  "name": "info-circle",
+  "tag": "svg",
+  "parentId": "eaa8848c",
+  "children": [
+    "041e54ab",
+    "e3c341d6"
+  ],
+  "text": "",
+  "styles": {
+    "width": "13px",
+    "height": "13px",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

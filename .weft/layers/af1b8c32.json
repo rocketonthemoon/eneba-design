@@ -1,0 +1,13 @@
+{
+  "id": "af1b8c32",
+  "name": "--color-bg-card",
+  "tag": "span",
+  "parentId": "305ecab9",
+  "children": [],
+  "text": "--color-bg-card",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "2d301fa0",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "e87caf6b",
+  "children": [
+    "fb3e7463",
+    "20d2db2c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

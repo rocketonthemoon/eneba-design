@@ -1,0 +1,22 @@
+{
+  "id": "15304f34",
+  "name": "Mobile Card 1",
+  "tag": "div",
+  "parentId": "5b627645",
+  "children": [
+    "025536a3",
+    "7c1eed10",
+    "a626b728"
+  ],
+  "text": "",
+  "styles": {
+    "width": "350px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-cashback)",
+    "padding": "var(--space-6)",
+    "display": "flex",
+    "gap": "var(--space-6)",
+    "position": "relative"
+  },
+  "attrs": {}
+}

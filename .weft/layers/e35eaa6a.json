@@ -1,0 +1,17 @@
+{
+  "id": "e35eaa6a",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "ec2b9b51",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "98px",
+    "height": "168px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/9553ff99.png",
+    "alt": "Advent"
+  }
+}

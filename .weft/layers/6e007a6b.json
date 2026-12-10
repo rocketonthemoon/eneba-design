@@ -1,0 +1,15 @@
+{
+  "id": "6e007a6b",
+  "name": "Gaming news",
+  "tag": "a",
+  "parentId": "2aab65fb",
+  "children": [],
+  "text": "Gaming news",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

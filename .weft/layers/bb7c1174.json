@@ -1,0 +1,13 @@
+{
+  "id": "bb7c1174",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "34d69e1f",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "d": "M8 15h20v5H16l-3 8H9l2-8H8v-5z",
+    "fill": "currentColor"
+  }
+}

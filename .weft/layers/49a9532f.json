@@ -1,0 +1,18 @@
+{
+  "id": "49a9532f",
+  "name": "genre-indie",
+  "tag": "svg",
+  "parentId": "54998143",
+  "children": [
+    "36b652f3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "42px",
+    "height": "42px",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {
+    "viewBox": "0 0 40 40"
+  }
+}
