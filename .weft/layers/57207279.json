@@ -1,0 +1,27 @@
+{
+  "id": "57207279",
+  "name": "wallet",
+  "tag": "svg",
+  "parentId": "5079e672",
+  "children": [
+    "2f5100c0",
+    "fcd24276"
+  ],
+  "text": "",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "k2",
+  "componentRootId": "24666f3b",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

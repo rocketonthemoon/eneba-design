@@ -1,0 +1,24 @@
+{
+  "id": "555fdf4b",
+  "name": "Settings Toggle Row",
+  "tag": "div",
+  "parentId": "b99fe002",
+  "children": [
+    "05ea5052",
+    "499b2852"
+  ],
+  "text": "",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "root",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-8) var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

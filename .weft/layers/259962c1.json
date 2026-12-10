@@ -1,0 +1,18 @@
+{
+  "id": "259962c1",
+  "name": "Order #EN-894210 · Minecraft …",
+  "tag": "span",
+  "parentId": "0d2c64a1",
+  "children": [],
+  "text": "Order #EN-894210 · Minecraft (PC) Key",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-title",
+  "componentRootId": "f0b5992b",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

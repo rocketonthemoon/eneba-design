@@ -1,0 +1,13 @@
+{
+  "id": "960f34e6",
+  "name": "▼",
+  "tag": "span",
+  "parentId": "3b8d3d2d",
+  "children": [],
+  "text": "▼",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

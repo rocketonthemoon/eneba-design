@@ -1,0 +1,17 @@
+{
+  "id": "d5b60543",
+  "name": "Notifications \u0026 Privacy Panel",
+  "tag": "div",
+  "parentId": "fc7147f7",
+  "children": [
+    "c8f643b8",
+    "b99fe002",
+    "f687331d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {},
+  "attrs": {}
+}

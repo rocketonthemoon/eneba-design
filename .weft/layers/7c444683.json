@@ -1,0 +1,14 @@
+{
+  "id": "7c444683",
+  "name": "Password \u0026 Magic Link",
+  "tag": "span",
+  "parentId": "c3fef51f",
+  "children": [],
+  "text": "Password \u0026 Magic Link",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

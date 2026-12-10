@@ -1,0 +1,16 @@
+{
+  "id": "da642f7e",
+  "name": "Transaction History Panel",
+  "tag": "div",
+  "parentId": "5eb80ee8",
+  "children": [
+    "929a09f9",
+    "1c8bcf99"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {},
+  "attrs": {}
+}

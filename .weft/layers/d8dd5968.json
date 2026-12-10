@@ -1,0 +1,13 @@
+{
+  "id": "d8dd5968",
+  "name": "Password last updated 42 days…",
+  "tag": "span",
+  "parentId": "c3fef51f",
+  "children": [],
+  "text": "Password last updated 42 days ago · Passwordless magic link enabled",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

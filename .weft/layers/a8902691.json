@@ -1,0 +1,14 @@
+{
+  "id": "a8902691",
+  "name": "Need help with 2FA or account…",
+  "tag": "span",
+  "parentId": "42c97c58",
+  "children": [],
+  "text": "Need help with 2FA or account access? ",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d46cf064",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "6089dad6",
+  "children": [
+    "1ee62ecf",
+    "01ef4aaa"
+  ],
+  "text": "",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "k1",
+  "componentRootId": "6089dad6",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)",
+    "minWidth": "0",
+    "flex": "1"
+  },
+  "attrs": {}
+}

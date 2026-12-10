@@ -1,0 +1,15 @@
+{
+  "id": "c8c22ab1",
+  "name": "STORE REGION",
+  "tag": "span",
+  "parentId": "d1f31ebf",
+  "children": [],
+  "text": "STORE REGION",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)",
+    "letterSpacing": "0.4px"
+  },
+  "attrs": {}
+}

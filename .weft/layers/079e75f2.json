@@ -1,0 +1,16 @@
+{
+  "id": "079e75f2",
+  "name": "Linked Accounts Panel",
+  "tag": "div",
+  "parentId": "fc7147f7",
+  "children": [
+    "37509a8a",
+    "b0235cc2"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {},
+  "attrs": {}
+}

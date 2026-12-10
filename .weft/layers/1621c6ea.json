@@ -1,0 +1,17 @@
+{
+  "id": "1621c6ea",
+  "name": "€3.45",
+  "tag": "span",
+  "parentId": "63b72bf0",
+  "children": [],
+  "text": "€3.45",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "cashback-balance",
+  "componentRootId": "c659d30d",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

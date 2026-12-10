@@ -1,0 +1,19 @@
+{
+  "id": "1f5abcaa",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "531e6e07",
+  "children": [
+    "366569c2",
+    "3c1a469f"
+  ],
+  "text": "",
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k11",
+  "componentRootId": "92d4d23e",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

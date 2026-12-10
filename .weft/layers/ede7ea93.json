@@ -1,0 +1,19 @@
+{
+  "id": "ede7ea93",
+  "name": "Connect",
+  "tag": "button",
+  "parentId": "438f8a78",
+  "children": [],
+  "text": "Connect",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "110px",
+    "height": "36px",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "945d542e",
+  "name": "Wishlist price drop alerts",
+  "tag": "span",
+  "parentId": "3644b19e",
+  "children": [],
+  "text": "Cashback \u0026 Snakzy reminders",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-title",
+  "componentRootId": "acf39f1b",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

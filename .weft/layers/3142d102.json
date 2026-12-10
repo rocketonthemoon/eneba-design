@@ -1,0 +1,14 @@
+{
+  "id": "3142d102",
+  "name": "Change",
+  "tag": "span",
+  "parentId": "edea45ab",
+  "children": [],
+  "text": "Change",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

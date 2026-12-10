@@ -1,0 +1,14 @@
+{
+  "id": "363bc43f",
+  "name": "Current session",
+  "tag": "span",
+  "parentId": "db752401",
+  "children": [],
+  "text": "Current session",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "85d1bec0",
+  "name": "Security \u0026 2FA",
+  "tag": "span",
+  "parentId": "5a73e4c5",
+  "children": [],
+  "text": "Security \u0026 2FA",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

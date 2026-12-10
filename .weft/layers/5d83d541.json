@@ -1,0 +1,14 @@
+{
+  "id": "5d83d541",
+  "name": "Instant",
+  "tag": "span",
+  "parentId": "d60e5519",
+  "children": [],
+  "text": "Instant",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

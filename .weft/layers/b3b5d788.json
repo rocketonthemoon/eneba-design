@@ -1,0 +1,14 @@
+{
+  "id": "b3b5d788",
+  "name": "REGION \u0026 CURRENCY",
+  "tag": "span",
+  "parentId": "fe8f372c",
+  "children": [],
+  "text": "REGION \u0026 CURRENCY",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

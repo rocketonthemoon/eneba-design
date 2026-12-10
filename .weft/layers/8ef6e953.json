@@ -1,0 +1,22 @@
+{
+  "id": "8ef6e953",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "a881d26b",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-knob",
+  "componentRootId": "899f40b8",
+  "componentOverrides": {
+    "styles": [
+      "backgroundColor"
+    ]
+  },
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "backgroundColor": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

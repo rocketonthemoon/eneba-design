@@ -1,0 +1,26 @@
+{
+  "id": "153e99ba",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "472beb19",
+  "children": [
+    "63b72bf0",
+    "6cf53e68",
+    "0723db1e"
+  ],
+  "text": "",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k12",
+  "componentRootId": "c659d30d",
+  "styles": {
+    "flex": "1",
+    "minWidth": "220px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "3c7fef08",
+  "name": "€1.55 more to reach the €5.00…",
+  "tag": "span",
+  "parentId": "1005554f",
+  "children": [],
+  "text": "€1.55 more to reach the €5.00 minimum to spend at checkout (up to 30% / €10 max per order).",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k17",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "400",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

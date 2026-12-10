@@ -1,0 +1,24 @@
+{
+  "id": "4b548559",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "130a8e26",
+  "children": [
+    "694b1a22"
+  ],
+  "text": "",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-track",
+  "componentRootId": "4a82e4f9",
+  "styles": {
+    "width": "48px",
+    "height": "26px",
+    "backgroundColor": "var(--color-teal)",
+    "border": "1px solid var(--color-cashback)",
+    "padding": "3px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "flex-end"
+  },
+  "attrs": {}
+}

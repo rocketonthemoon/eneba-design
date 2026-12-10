@@ -1,0 +1,22 @@
+{
+  "id": "6e16bfbe",
+  "name": "Account Tabs Bar",
+  "tag": "div",
+  "parentId": "b316c332",
+  "children": [
+    "3f4da155",
+    "e3fbdc35"
+  ],
+  "text": "",
+  "componentId": "eneba-account-tabs",
+  "componentKey": "root",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-10)",
+    "flexWrap": "wrap"
+  },
+  "attrs": {}
+}

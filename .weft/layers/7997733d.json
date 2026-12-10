@@ -1,0 +1,20 @@
+{
+  "id": "7997733d",
+  "name": "Mobile Wallet Stack",
+  "tag": "div",
+  "parentId": "b2e51500",
+  "children": [
+    "c659d30d",
+    "f0a5aa8b",
+    "92d4d23e",
+    "4203e1fa"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

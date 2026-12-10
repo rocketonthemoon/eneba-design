@@ -1,0 +1,18 @@
+{
+  "id": "1bd1d3e1",
+  "name": "Notify me by email when wishl…",
+  "tag": "span",
+  "parentId": "a8c2ec00",
+  "children": [],
+  "text": "Notify me by email when wishlisted games or gift cards hit a lower price.",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-desc",
+  "componentRootId": "4a82e4f9",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "400",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

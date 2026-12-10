@@ -1,0 +1,14 @@
+{
+  "id": "481827b4",
+  "name": "Revoke access",
+  "tag": "span",
+  "parentId": "874eb9a2",
+  "children": [],
+  "text": "Revoke access",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

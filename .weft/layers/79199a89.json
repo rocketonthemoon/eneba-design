@@ -1,0 +1,24 @@
+{
+  "id": "79199a89",
+  "name": "-€16.81",
+  "tag": "span",
+  "parentId": "c7395ff6",
+  "children": [],
+  "text": "+€2.35",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-amount",
+  "componentRootId": "a2c76e88",
+  "componentOverrides": {
+    "text": true,
+    "styles": [
+      "color"
+    ]
+  },
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "lineHeight": "20px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

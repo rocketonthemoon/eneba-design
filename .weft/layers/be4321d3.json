@@ -1,0 +1,21 @@
+{
+  "id": "be4321d3",
+  "name": "Notify me by email when wishl…",
+  "tag": "span",
+  "parentId": "f6a3a088",
+  "children": [],
+  "text": "Weekly discounted game offers and giveaway alerts.",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-desc",
+  "componentRootId": "899f40b8",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "400",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

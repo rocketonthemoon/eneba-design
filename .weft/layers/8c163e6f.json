@@ -1,0 +1,19 @@
+{
+  "id": "8c163e6f",
+  "name": "Save profile",
+  "tag": "button",
+  "parentId": "466037f8",
+  "children": [],
+  "text": "Save profile",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "200px",
+    "height": "44px",
+    "fontSize": "var(--fs-14)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

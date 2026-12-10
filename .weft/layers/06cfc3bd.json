@@ -1,0 +1,21 @@
+{
+  "id": "06cfc3bd",
+  "name": "Dec 10, 2026 · 14:22 UTC · Wa…",
+  "tag": "span",
+  "parentId": "fed738be",
+  "children": [],
+  "text": "Dec 10, 2026 · Claimed Reward",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-meta",
+  "componentRootId": "52f94f37",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "400",
+    "lineHeight": "16px",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

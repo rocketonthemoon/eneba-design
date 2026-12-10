@@ -1,0 +1,14 @@
+{
+  "id": "18aa280a",
+  "name": "Google",
+  "tag": "span",
+  "parentId": "5bda91b4",
+  "children": [],
+  "text": "Google",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

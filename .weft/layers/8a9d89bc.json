@@ -1,0 +1,22 @@
+{
+  "id": "8a9d89bc",
+  "name": "Mobile Settings Main",
+  "tag": "section",
+  "parentId": "f8313a94",
+  "children": [
+    "6d55c7dc",
+    "0c9855da",
+    "ed986042",
+    "be989148"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-10) var(--space-8) var(--space-16) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

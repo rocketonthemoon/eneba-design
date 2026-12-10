@@ -1,0 +1,14 @@
+{
+  "id": "31b8b6da",
+  "name": "12 months from claim",
+  "tag": "span",
+  "parentId": "9f8ec5fe",
+  "children": [],
+  "text": "12 months from claim",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

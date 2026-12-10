@@ -1,0 +1,18 @@
+{
+  "id": "c0481ebe",
+  "name": "ENEBA WALLET BALANCE",
+  "tag": "span",
+  "parentId": "90131851",
+  "children": [],
+  "text": "ENEBA WALLET BALANCE",
+  "componentId": "eneba-account-tabs",
+  "componentKey": "k4",
+  "componentRootId": "6e16bfbe",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)",
+    "letterSpacing": "0.4px"
+  },
+  "attrs": {}
+}

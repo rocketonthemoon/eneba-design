@@ -1,0 +1,21 @@
+{
+  "id": "a66c5829",
+  "name": "Order #EN-894210 · Minecraft …",
+  "tag": "span",
+  "parentId": "fed738be",
+  "children": [],
+  "text": "Cashback · Order #EN-894210",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-title",
+  "componentRootId": "52f94f37",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

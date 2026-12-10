@@ -1,0 +1,17 @@
+{
+  "id": "f2a7f9bf",
+  "name": "CLAIMED CASHBACK",
+  "tag": "span",
+  "parentId": "63d14ef7",
+  "children": [],
+  "text": "CLAIMED CASHBACK",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k14",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

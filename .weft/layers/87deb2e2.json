@@ -1,0 +1,21 @@
+{
+  "id": "87deb2e2",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "9030370e",
+  "children": [
+    "75b20c77",
+    "65dc0968"
+  ],
+  "text": "",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k10",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "flexWrap": "wrap"
+  },
+  "attrs": {}
+}

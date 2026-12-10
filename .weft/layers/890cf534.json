@@ -1,0 +1,22 @@
+{
+  "id": "890cf534",
+  "name": "Settings",
+  "tag": "button",
+  "parentId": "b68b2f85",
+  "children": [],
+  "text": "Settings",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "componentId": "eneba-account-tabs",
+  "componentKey": "tab-settings",
+  "componentRootId": "129ff23b",
+  "styles": {
+    "width": "140px",
+    "height": "40px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

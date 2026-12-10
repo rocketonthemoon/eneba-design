@@ -1,0 +1,18 @@
+{
+  "id": "c959bdaf",
+  "name": "€15.85",
+  "tag": "span",
+  "parentId": "09573038",
+  "children": [],
+  "text": "€15.85",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "total-balance",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "fontSize": "var(--fs-30)",
+    "fontWeight": "800",
+    "lineHeight": "36px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

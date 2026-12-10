@@ -1,0 +1,16 @@
+{
+  "id": "e3abdc86",
+  "name": "Eneba Wallet \u0026 Cashback",
+  "tag": "h1",
+  "parentId": "0502d417",
+  "children": [],
+  "text": "Eneba Wallet \u0026 Cashback",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "lineHeight": "32px",
+    "color": "var(--color-text)",
+    "margin": "0"
+  },
+  "attrs": {}
+}

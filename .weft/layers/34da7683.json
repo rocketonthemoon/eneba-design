@@ -1,0 +1,15 @@
+{
+  "id": "34da7683",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "cfe5a6b2",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-settings-nav",
+  "componentKey": "k11",
+  "componentRootId": "42dd3c9c",
+  "styles": {},
+  "attrs": {
+    "d": "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+  }
+}

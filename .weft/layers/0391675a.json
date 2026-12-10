@@ -1,0 +1,14 @@
+{
+  "id": "0391675a",
+  "name": "Top up balance",
+  "tag": "span",
+  "parentId": "f0a5aa8b",
+  "children": [],
+  "text": "Top up balance ",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

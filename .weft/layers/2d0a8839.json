@@ -1,0 +1,24 @@
+{
+  "id": "2d0a8839",
+  "name": "Wallet Summary Pill",
+  "tag": "div",
+  "parentId": "129ff23b",
+  "children": [
+    "13dc3f61",
+    "ce3dc71f",
+    "a2d9045d"
+  ],
+  "text": "",
+  "componentId": "eneba-account-tabs",
+  "componentKey": "k2",
+  "componentRootId": "129ff23b",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-10)",
+    "padding": "var(--space-5) var(--space-10)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "boxShadow": "var(--shadow-tile)"
+  },
+  "attrs": {}
+}

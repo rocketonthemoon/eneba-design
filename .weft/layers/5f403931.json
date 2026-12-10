@@ -1,0 +1,23 @@
+{
+  "id": "5f403931",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "1d04f116",
+  "children": [
+    "ef3ed225",
+    "09510c3d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-payment-option",
+    "eneba-payment-option--selected"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "210px",
+    "padding": "var(--space-6) var(--space-8)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

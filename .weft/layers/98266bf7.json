@@ -1,0 +1,14 @@
+{
+  "id": "98266bf7",
+  "name": "Balance after top-up",
+  "tag": "span",
+  "parentId": "cd2952be",
+  "children": [],
+  "text": "Balance after top-up",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ef3ed225",
+  "name": "VISA / Mastercard",
+  "tag": "span",
+  "parentId": "5f403931",
+  "children": [],
+  "text": "VISA / Mastercard ",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

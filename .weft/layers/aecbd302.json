@@ -1,0 +1,22 @@
+{
+  "id": "aecbd302",
+  "name": "Top up",
+  "tag": "button",
+  "parentId": "e3fbdc35",
+  "children": [],
+  "text": "Top up",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-account-tabs",
+  "componentKey": "topup-mini",
+  "componentRootId": "6e16bfbe",
+  "styles": {
+    "width": "96px",
+    "height": "34px",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

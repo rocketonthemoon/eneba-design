@@ -1,0 +1,17 @@
+{
+  "id": "d8f3ae07",
+  "name": "+€2.10",
+  "tag": "span",
+  "parentId": "73c4abc6",
+  "children": [],
+  "text": "+€2.10",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "pending-cashback",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "b99fe002",
+  "name": "Settings Toggle List",
+  "tag": "div",
+  "parentId": "d5b60543",
+  "children": [
+    "6089dad6",
+    "555fdf4b",
+    "39470a0e"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

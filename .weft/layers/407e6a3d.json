@@ -1,0 +1,13 @@
+{
+  "id": "407e6a3d",
+  "name": "Combined payment",
+  "tag": "span",
+  "parentId": "1e1ca4b2",
+  "children": [],
+  "text": "Combined payment",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

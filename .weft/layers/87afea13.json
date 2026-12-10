@@ -1,0 +1,24 @@
+{
+  "id": "87afea13",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "bb3f072b",
+  "children": [
+    "2e542262"
+  ],
+  "text": "",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-icon-box",
+  "componentRootId": "ed3e382f",
+  "styles": {
+    "width": "36px",
+    "height": "36px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

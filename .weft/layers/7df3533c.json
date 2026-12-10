@@ -1,0 +1,26 @@
+{
+  "id": "7df3533c",
+  "name": "Eneba Wallet — Mobile (390px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "09f00c6c",
+    "b2e51500",
+    "1a0a4e98"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "1240px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

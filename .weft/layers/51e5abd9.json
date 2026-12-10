@@ -1,0 +1,20 @@
+{
+  "id": "51e5abd9",
+  "name": "Wallet Main",
+  "tag": "section",
+  "parentId": "401c8097",
+  "children": [
+    "2f95db6a"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "paddingTop": "var(--space-12)",
+    "paddingBottom": "var(--space-20)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

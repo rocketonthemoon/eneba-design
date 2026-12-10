@@ -1,0 +1,32 @@
+{
+  "id": "8f4c31c6",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "b456c270",
+  "children": [
+    "c9fe7d21"
+  ],
+  "text": "",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-track",
+  "componentRootId": "39470a0e",
+  "componentOverrides": {
+    "styles": [
+      "backgroundColor",
+      "borderColor",
+      "justifyContent"
+    ]
+  },
+  "styles": {
+    "width": "48px",
+    "height": "26px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-cashback)",
+    "padding": "3px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "flex-start",
+    "borderColor": "var(--color-border-muted)"
+  },
+  "attrs": {}
+}

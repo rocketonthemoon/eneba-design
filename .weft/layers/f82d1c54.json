@@ -1,0 +1,21 @@
+{
+  "id": "f82d1c54",
+  "name": "Order #EN-894210 · Minecraft …",
+  "tag": "span",
+  "parentId": "ab8314d0",
+  "children": [],
+  "text": "Wallet Top-Up · Card Deposit",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-title",
+  "componentRootId": "ed3e382f",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

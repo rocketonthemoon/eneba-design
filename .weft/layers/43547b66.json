@@ -1,0 +1,14 @@
+{
+  "id": "43547b66",
+  "name": "PayPal",
+  "tag": "span",
+  "parentId": "d60e5519",
+  "children": [],
+  "text": "PayPal ",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

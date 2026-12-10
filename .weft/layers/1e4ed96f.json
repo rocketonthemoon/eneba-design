@@ -1,0 +1,14 @@
+{
+  "id": "1e4ed96f",
+  "name": "1-tap",
+  "tag": "span",
+  "parentId": "e2013973",
+  "children": [],
+  "text": "1-tap",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

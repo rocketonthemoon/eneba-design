@@ -1,0 +1,22 @@
+{
+  "id": "2c565e9c",
+  "name": "My Library \u0026 Keys (2)",
+  "tag": "button",
+  "parentId": "b68b2f85",
+  "children": [],
+  "text": "My Library \u0026 Keys (2)",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "componentId": "eneba-account-tabs",
+  "componentKey": "tab-keys",
+  "componentRootId": "129ff23b",
+  "styles": {
+    "width": "170px",
+    "height": "40px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

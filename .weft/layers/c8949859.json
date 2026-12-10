@@ -1,0 +1,18 @@
+{
+  "id": "c8949859",
+  "name": "Mobile Notifications Card",
+  "tag": "div",
+  "parentId": "be989148",
+  "children": [
+    "11ff7c9a",
+    "996cb047"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "715d7214",
+  "name": "€12.40 funds + €3.45 cashback",
+  "tag": "span",
+  "parentId": "8abbd379",
+  "children": [],
+  "text": "€12.40 funds + €3.45 cashback",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k9",
+  "componentRootId": "c659d30d",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

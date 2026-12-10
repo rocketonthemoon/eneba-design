@@ -1,0 +1,20 @@
+{
+  "id": "4a4d3baf",
+  "name": "Mobile Security Card",
+  "tag": "div",
+  "parentId": "be989148",
+  "children": [
+    "5a73e4c5",
+    "0176f813",
+    "bcb70a50",
+    "7a1ae37d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

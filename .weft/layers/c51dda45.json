@@ -1,0 +1,20 @@
+{
+  "id": "c51dda45",
+  "name": "Mobile Account Switcher",
+  "tag": "div",
+  "parentId": "b2e51500",
+  "children": [
+    "538e08da",
+    "8cb0daeb",
+    "d6fc1f7d",
+    "9caed9d6"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-4)",
+    "width": "100%"
+  },
+  "attrs": {}
+}

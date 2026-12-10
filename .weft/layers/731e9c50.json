@@ -1,0 +1,14 @@
+{
+  "id": "731e9c50",
+  "name": "How Eneba Cashback Works",
+  "tag": "span",
+  "parentId": "45d646f7",
+  "children": [],
+  "text": "How Eneba Cashback Works",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

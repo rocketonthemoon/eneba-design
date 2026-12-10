@@ -1,0 +1,19 @@
+{
+  "id": "2f95db6a",
+  "name": "Wallet Container",
+  "tag": "div",
+  "parentId": "51e5abd9",
+  "children": [
+    "ba1fd169",
+    "578d1df1",
+    "d055ead7"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1200px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)"
+  },
+  "attrs": {}
+}

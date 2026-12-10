@@ -1,0 +1,18 @@
+{
+  "id": "1ee62ecf",
+  "name": "Wishlist price drop alerts",
+  "tag": "span",
+  "parentId": "d46cf064",
+  "children": [],
+  "text": "Wishlist price drop alerts",
+  "componentId": "eneba-toggle-row",
+  "componentKey": "toggle-title",
+  "componentRootId": "6089dad6",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "90131851",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "e3fbdc35",
+  "children": [
+    "c0481ebe",
+    "9ec4fb21"
+  ],
+  "text": "",
+  "componentId": "eneba-account-tabs",
+  "componentKey": "k3",
+  "componentRootId": "6e16bfbe",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-1)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "054998fc",
+  "name": "Sub Navigation",
+  "tag": "nav",
+  "parentId": "3f23e8f3",
+  "children": [
+    "7ded7e41"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-nav-bar"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k37",
+  "componentRootId": "3f23e8f3",
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "63868c8c",
+  "name": "GDPR Data \u0026 Account Deletion",
+  "tag": "span",
+  "parentId": "6bb361e1",
+  "children": [],
+  "text": "GDPR Data \u0026 Account Deletion",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

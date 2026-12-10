@@ -1,0 +1,17 @@
+{
+  "id": "3298234f",
+  "name": "Redeem Eneba Gift Card",
+  "tag": "span",
+  "parentId": "c11990d6",
+  "children": [],
+  "text": "Redeem Eneba Gift Card",
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k7",
+  "componentRootId": "92d4d23e",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

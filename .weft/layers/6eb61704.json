@@ -1,0 +1,15 @@
+{
+  "id": "6eb61704",
+  "name": "EMAIL ADDRESS",
+  "tag": "span",
+  "parentId": "b0f204eb",
+  "children": [],
+  "text": "EMAIL ADDRESS",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)",
+    "letterSpacing": "0.4px"
+  },
+  "attrs": {}
+}

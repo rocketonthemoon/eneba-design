@@ -1,0 +1,15 @@
+{
+  "id": "1b6fe1a7",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "a76166ad",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "k4",
+  "componentRootId": "f7348d51",
+  "styles": {},
+  "attrs": {
+    "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "c9ba6ef8",
+  "name": "Enter your 15-digit Eneba Gif…",
+  "tag": "span",
+  "parentId": "a2c3ec54",
+  "children": [],
+  "text": "Enter your 15-digit Eneba Gift Card code to add funds instantly to your Eneba Wallet. ",
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k8",
+  "componentRootId": "a2c3ec54",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "400",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

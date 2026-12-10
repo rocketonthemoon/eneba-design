@@ -1,0 +1,25 @@
+{
+  "id": "42dd3c9c",
+  "name": "Settings Nav",
+  "tag": "aside",
+  "parentId": "79fee84c",
+  "children": [
+    "a31c44e1",
+    "d8a035db",
+    "19554122",
+    "ef9d384c"
+  ],
+  "text": "",
+  "componentId": "eneba-settings-nav",
+  "componentKey": "root",
+  "styles": {
+    "width": "260px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-6) 0",
+    "display": "flex",
+    "flexDirection": "column",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "79fee84c",
+  "name": "Settings Nav Slot",
+  "tag": "div",
+  "parentId": "82fdfac8",
+  "children": [
+    "42dd3c9c",
+    "42c97c58"
+  ],
+  "text": "",
+  "styles": {
+    "width": "260px",
+    "flexShrink": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

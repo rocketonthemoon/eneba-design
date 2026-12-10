@@ -1,0 +1,19 @@
+{
+  "id": "6ea297a1",
+  "name": "XXXXX-XXXXX-XXXXX",
+  "tag": "div",
+  "parentId": "6b0e7ca6",
+  "children": [],
+  "text": "XXXXX-XXXXX-XXXXX",
+  "classes": [
+    "eneba-input"
+  ],
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k12",
+  "componentRootId": "a2c3ec54",
+  "styles": {
+    "flex": "1",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

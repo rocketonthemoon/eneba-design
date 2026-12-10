@@ -1,0 +1,26 @@
+{
+  "id": "3bc97a1e",
+  "name": "shield-check",
+  "tag": "svg",
+  "parentId": "d8a035db",
+  "children": [
+    "7707a6b1",
+    "44d8bf5c"
+  ],
+  "text": "",
+  "componentId": "eneba-settings-nav",
+  "componentKey": "k5",
+  "componentRootId": "42dd3c9c",
+  "styles": {
+    "width": "16px",
+    "height": "16px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

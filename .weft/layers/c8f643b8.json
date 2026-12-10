@@ -1,0 +1,14 @@
+{
+  "id": "c8f643b8",
+  "name": "Notifications \u0026 Privacy",
+  "tag": "span",
+  "parentId": "d5b60543",
+  "children": [],
+  "text": "Notifications \u0026 Privacy ",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

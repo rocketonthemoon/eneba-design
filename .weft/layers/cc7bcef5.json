@@ -1,0 +1,14 @@
+{
+  "id": "cc7bcef5",
+  "name": "Recent Transactions",
+  "tag": "span",
+  "parentId": "4203e1fa",
+  "children": [],
+  "text": "Recent Transactions ",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

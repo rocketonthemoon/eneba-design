@@ -1,0 +1,22 @@
+{
+  "id": "3c1a469f",
+  "name": "Apply",
+  "tag": "button",
+  "parentId": "1f5abcaa",
+  "children": [],
+  "text": "Apply",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k13",
+  "componentRootId": "92d4d23e",
+  "styles": {
+    "width": "96px",
+    "height": "44px",
+    "fontSize": "var(--fs-14)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

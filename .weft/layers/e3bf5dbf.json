@@ -1,0 +1,21 @@
+{
+  "id": "e3bf5dbf",
+  "name": "Order #EN-894210 · Minecraft …",
+  "tag": "span",
+  "parentId": "74f34a0c",
+  "children": [],
+  "text": "Gift Card Redeemed",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-title",
+  "componentRootId": "1998f9dd",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "lineHeight": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

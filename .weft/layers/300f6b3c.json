@@ -1,0 +1,15 @@
+{
+  "id": "300f6b3c",
+  "name": "DISPLAY NAME",
+  "tag": "span",
+  "parentId": "6dcb1eed",
+  "children": [],
+  "text": "DISPLAY NAME",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)",
+    "letterSpacing": "0.4px"
+  },
+  "attrs": {}
+}

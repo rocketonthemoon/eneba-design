@@ -1,0 +1,19 @@
+{
+  "id": "7a1ae37d",
+  "name": "Sign out all other devices",
+  "tag": "button",
+  "parentId": "4a4d3baf",
+  "children": [],
+  "text": "Sign out all other devices",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

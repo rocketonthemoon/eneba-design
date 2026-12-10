@@ -1,0 +1,14 @@
+{
+  "id": "7a84af4d",
+  "name": "Authenticator App (TOTP)",
+  "tag": "span",
+  "parentId": "171b1bae",
+  "children": [],
+  "text": "Authenticator App (TOTP)",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

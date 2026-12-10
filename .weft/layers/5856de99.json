@@ -1,0 +1,19 @@
+{
+  "id": "5856de99",
+  "name": "Backup codes",
+  "tag": "button",
+  "parentId": "cd16c479",
+  "children": [],
+  "text": "Backup codes",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "132px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

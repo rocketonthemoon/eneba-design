@@ -1,0 +1,13 @@
+{
+  "id": "1d7c818d",
+  "name": "Not connected",
+  "tag": "span",
+  "parentId": "a9f02e43",
+  "children": [],
+  "text": "Not connected",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

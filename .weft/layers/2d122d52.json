@@ -1,0 +1,19 @@
+{
+  "id": "2d122d52",
+  "name": "Claim rewards in Orders",
+  "tag": "button",
+  "parentId": "efc9a9c7",
+  "children": [],
+  "text": "Claim rewards in Orders",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

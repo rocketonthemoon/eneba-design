@@ -1,0 +1,15 @@
+{
+  "id": "1c3295de",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "b6b9e0d9",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k6",
+  "componentRootId": "c659d30d",
+  "styles": {},
+  "attrs": {
+    "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+  }
+}

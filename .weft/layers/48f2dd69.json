@@ -1,0 +1,20 @@
+{
+  "id": "48f2dd69",
+  "name": "Eneba Wallet",
+  "tag": "button",
+  "parentId": "6d55c7dc",
+  "children": [],
+  "text": "Eneba Wallet",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "165px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "acb409de",
+  "name": "Security \u0026 Two-Factor Authent…",
+  "tag": "span",
+  "parentId": "422574ba",
+  "children": [],
+  "text": "Security \u0026 Two-Factor Authentication",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

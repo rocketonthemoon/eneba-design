@@ -1,0 +1,22 @@
+{
+  "id": "dc990679",
+  "name": "Completed",
+  "tag": "span",
+  "parentId": "8ddc51b3",
+  "children": [],
+  "text": "Credited",
+  "classes": [
+    "eneba-status-pill"
+  ],
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-status",
+  "componentRootId": "1998f9dd",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "height": "20px",
+    "fontSize": "var(--fs-10)"
+  },
+  "attrs": {}
+}

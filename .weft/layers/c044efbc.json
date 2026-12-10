@@ -1,0 +1,19 @@
+{
+  "id": "c044efbc",
+  "name": "Completed",
+  "tag": "span",
+  "parentId": "f1e751bf",
+  "children": [],
+  "text": "Completed",
+  "classes": [
+    "eneba-status-pill"
+  ],
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "tx-status",
+  "componentRootId": "e58ab9bc",
+  "styles": {
+    "height": "20px",
+    "fontSize": "var(--fs-10)"
+  },
+  "attrs": {}
+}

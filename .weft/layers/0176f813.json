@@ -1,0 +1,14 @@
+{
+  "id": "0176f813",
+  "name": "Authenticator App protects yo…",
+  "tag": "span",
+  "parentId": "4a4d3baf",
+  "children": [],
+  "text": "Authenticator App protects your account logins and Eneba Wallet checkout. ",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "17px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

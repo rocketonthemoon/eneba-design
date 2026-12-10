@@ -701,6 +701,133 @@
           "backgroundColor": "var(--color-teal)",
           "color": "var(--color-text-black)"
         }
+      },
+      {
+        "selector": ".eneba-panel",
+        "styles": {
+          "backgroundColor": "var(--color-bg-card)",
+          "border": "1px solid var(--color-border-subtle)",
+          "borderRadius": "var(--radius-0)",
+          "padding": "var(--space-12)",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "var(--space-8)"
+        }
+      },
+      {
+        "selector": ".eneba-panel--alt",
+        "styles": {
+          "backgroundColor": "var(--color-bg-section-alt)"
+        }
+      },
+      {
+        "selector": ".eneba-input",
+        "styles": {
+          "height": "44px",
+          "backgroundColor": "var(--color-bg-input)",
+          "border": "1px solid var(--color-border-subtle)",
+          "borderRadius": "var(--radius-0)",
+          "paddingLeft": "var(--space-8)",
+          "paddingRight": "var(--space-8)",
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "fontFamily": "var(--font-sans)",
+          "fontSize": "var(--fs-14)",
+          "fontWeight": "600",
+          "color": "var(--color-text)"
+        }
+      },
+      {
+        "selector": ".eneba-input:hover",
+        "styles": {
+          "borderColor": "var(--color-yellow)"
+        }
+      },
+      {
+        "selector": ".eneba-settings-tab",
+        "styles": {
+          "height": "44px",
+          "paddingLeft": "var(--space-8)",
+          "paddingRight": "var(--space-8)",
+          "display": "flex",
+          "alignItems": "center",
+          "gap": "var(--space-6)",
+          "backgroundColor": "transparent",
+          "border": "none",
+          "borderLeft": "3px solid transparent",
+          "fontFamily": "var(--font-sans)",
+          "fontSize": "var(--fs-14)",
+          "fontWeight": "600",
+          "color": "var(--color-text-secondary)",
+          "textDecoration": "none"
+        }
+      },
+      {
+        "selector": ".eneba-settings-tab:hover",
+        "styles": {
+          "backgroundColor": "var(--color-bg-selected)",
+          "color": "var(--color-text)"
+        }
+      },
+      {
+        "selector": ".eneba-settings-tab--active",
+        "styles": {
+          "backgroundColor": "var(--color-bg-selected)",
+          "borderLeft": "3px solid var(--color-yellow)",
+          "color": "var(--color-yellow)",
+          "fontWeight": "800"
+        }
+      },
+      {
+        "selector": ".eneba-status-pill",
+        "styles": {
+          "height": "24px",
+          "paddingLeft": "var(--space-5)",
+          "paddingRight": "var(--space-5)",
+          "border": "1px solid var(--color-teal)",
+          "borderRadius": "var(--radius-0)",
+          "color": "var(--color-cashback)",
+          "fontFamily": "var(--font-sans)",
+          "fontSize": "var(--fs-11)",
+          "fontWeight": "800",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "width": "fit-content",
+          "flexShrink": "0"
+        }
+      },
+      {
+        "selector": ".eneba-chip-btn",
+        "styles": {
+          "height": "44px",
+          "paddingLeft": "var(--space-8)",
+          "paddingRight": "var(--space-8)",
+          "backgroundColor": "var(--color-bg-section-alt)",
+          "border": "1px solid var(--color-border-subtle)",
+          "borderRadius": "var(--radius-0)",
+          "color": "var(--color-text)",
+          "fontFamily": "var(--font-sans)",
+          "fontSize": "var(--fs-14)",
+          "fontWeight": "800",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "justifyContent": "center"
+        }
+      },
+      {
+        "selector": ".eneba-chip-btn:hover",
+        "styles": {
+          "borderColor": "var(--color-yellow)"
+        }
+      },
+      {
+        "selector": ".eneba-chip-btn--active",
+        "styles": {
+          "backgroundColor": "var(--color-yellow)",
+          "borderColor": "var(--color-yellow)",
+          "color": "var(--color-text-black)"
+        }
       }
     ],
     "vars": {
@@ -793,6 +920,34 @@
       "attrs": {
         "fill": "none",
         "viewBox": "0 0 24 24"
+      }
+    },
+    "bell-alert": {
+      "name": "bell-alert",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M13.73 21a2 2 0 0 1-3.46 0"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
       }
     },
     "cart": {
@@ -1588,6 +1743,52 @@
         "viewBox": "0 0 40 40"
       }
     },
+    "gift-card": {
+      "name": "gift-card",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "rect",
+          "children": [],
+          "attrs": {
+            "x": "3",
+            "y": "8",
+            "width": "18",
+            "height": "13",
+            "rx": "0"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M12 8v13"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M3 12h18"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M19 8H5a2 2 0 0 1 0-4c2.5 0 4.5 2 7 4 2.5-2 4.5-4 7-4a2 2 0 0 1 0 4Z"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
+    },
     "heart": {
       "name": "heart",
       "viewBox": "0 0 24 24",
@@ -1656,6 +1857,34 @@
         "viewBox": "0 0 16 16"
       }
     },
+    "link-chain": {
+      "name": "link-chain",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
+    },
     "menu": {
       "name": "menu",
       "viewBox": "0 0 24 24",
@@ -1705,6 +1934,64 @@
       "attrs": {
         "fill": "none",
         "viewBox": "0 0 24 24"
+      }
+    },
+    "settings-cog": {
+      "name": "settings-cog",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "circle",
+          "children": [],
+          "attrs": {
+            "cx": "12",
+            "cy": "12",
+            "r": "3"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
+    },
+    "shield-check": {
+      "name": "shield-check",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "m9 12 2 2 4-4"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
       }
     },
     "sliders": {
@@ -1804,9 +2091,242 @@
         "fill": "none",
         "viewBox": "0 0 24 24"
       }
+    },
+    "wallet": {
+      "name": "wallet",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
     }
   },
   "components": {
+    "eneba-account-tabs": {
+      "id": "eneba-account-tabs",
+      "name": "eneba-account-tabs",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Account Tabs Bar",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Tabs Row",
+            "text": "",
+            "children": [
+              {
+                "key": "tab-wishlist",
+                "slot": "tab-wishlist",
+                "tag": "button",
+                "name": "Wishlist (4)",
+                "text": "Wishlist (4)",
+                "classes": [
+                  "eneba-btn-outline"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "150px",
+                  "height": "40px",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              },
+              {
+                "key": "tab-keys",
+                "slot": "tab-keys",
+                "tag": "button",
+                "name": "My Library \u0026 Keys (2)",
+                "text": "My Library \u0026 Keys (2)",
+                "classes": [
+                  "eneba-btn-outline"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "170px",
+                  "height": "40px",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              },
+              {
+                "key": "tab-wallet",
+                "slot": "tab-wallet",
+                "tag": "button",
+                "name": "Eneba Wallet",
+                "text": "Eneba Wallet",
+                "classes": [
+                  "eneba-btn-primary"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "160px",
+                  "height": "40px",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              },
+              {
+                "key": "tab-settings",
+                "slot": "tab-settings",
+                "tag": "button",
+                "name": "Settings",
+                "text": "Settings",
+                "classes": [
+                  "eneba-btn-outline"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "140px",
+                  "height": "40px",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-4)",
+              "flexWrap": "wrap"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k2",
+            "tag": "div",
+            "name": "Wallet Summary Pill",
+            "text": "",
+            "children": [
+              {
+                "key": "k3",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k4",
+                    "tag": "span",
+                    "name": "ENEBA WALLET BALANCE",
+                    "text": "ENEBA WALLET BALANCE",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-10)",
+                      "fontWeight": "800",
+                      "color": "var(--color-cashback)",
+                      "letterSpacing": "0.4px"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "wallet-total",
+                    "slot": "wallet-total",
+                    "tag": "span",
+                    "name": "€15.85",
+                    "text": "€15.85",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-19)",
+                      "fontWeight": "800",
+                      "lineHeight": "22px",
+                      "color": "var(--color-text)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-1)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "wallet-cashback",
+                "slot": "wallet-cashback",
+                "tag": "span",
+                "name": "+€3.45 cashback",
+                "text": "+€3.45 cashback",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-12)",
+                  "fontWeight": "800",
+                  "color": "var(--color-lime)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "topup-mini",
+                "slot": "topup-mini",
+                "tag": "button",
+                "name": "Top up",
+                "text": "Top up",
+                "classes": [
+                  "eneba-btn-primary"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "96px",
+                  "height": "34px",
+                  "fontSize": "var(--fs-12)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-10)",
+              "padding": "var(--space-5) var(--space-10)",
+              "backgroundColor": "var(--color-bg-tile)",
+              "boxShadow": "var(--shadow-tile)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "gap": "var(--space-10)",
+          "flexWrap": "wrap"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-auth-card": {
       "id": "eneba-auth-card",
       "name": "eneba-auth-card",
@@ -10593,6 +11113,220 @@
         }
       }
     },
+    "eneba-redeem-giftcard-box": {
+      "id": "eneba-redeem-giftcard-box",
+      "name": "eneba-redeem-giftcard-box",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Redeem Gift Card Box",
+        "text": "",
+        "classes": [
+          "eneba-panel"
+        ],
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "svg",
+                "name": "gift-card",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "rect",
+                    "name": "Rect",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x": "3",
+                      "y": "8",
+                      "width": "18",
+                      "height": "13",
+                      "rx": "0"
+                    }
+                  },
+                  {
+                    "key": "k4",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M12 8v13"
+                    }
+                  },
+                  {
+                    "key": "k5",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M3 12h18"
+                    }
+                  },
+                  {
+                    "key": "k6",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M19 8H5a2 2 0 0 1 0-4c2.5 0 4.5 2 7 4 2.5-2 4.5-4 7-4a2 2 0 0 1 0 4Z"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px",
+                  "color": "var(--color-yellow)"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k7",
+                "tag": "span",
+                "name": "Redeem Eneba Gift Card",
+                "text": "Redeem Eneba Gift Card",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-16)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-5)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k8",
+            "tag": "span",
+            "name": "Enter your 15-digit Eneba Gif…",
+            "text": "Enter your 15-digit Eneba Gift Card code to add funds instantly to your Eneba Wallet. ",
+            "children": [],
+            "styles": {
+              "fontSize": "var(--fs-12)",
+              "fontWeight": "400",
+              "lineHeight": "18px",
+              "color": "var(--color-text-secondary)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k9",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k10",
+                "tag": "span",
+                "name": "GIFT CARD CODE",
+                "text": "GIFT CARD CODE",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-11)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text-muted)",
+                  "letterSpacing": "0.4px"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k11",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k12",
+                    "tag": "div",
+                    "name": "XXXXX-XXXXX-XXXXX",
+                    "text": "XXXXX-XXXXX-XXXXX",
+                    "classes": [
+                      "eneba-input"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "flex": "1",
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k13",
+                    "tag": "button",
+                    "name": "Apply",
+                    "text": "Apply",
+                    "classes": [
+                      "eneba-btn-primary"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "width": "96px",
+                      "height": "44px",
+                      "fontSize": "var(--fs-14)"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-4)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k14",
+            "tag": "span",
+            "name": "Instant top-up · EUR balance …",
+            "text": "Instant top-up · EUR balance · No fees",
+            "children": [],
+            "styles": {
+              "fontSize": "var(--fs-11)",
+              "fontWeight": "600",
+              "color": "var(--color-cashback)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {},
+        "attrs": {}
+      }
+    },
     "eneba-safe-checkout": {
       "id": "eneba-safe-checkout",
       "name": "eneba-safe-checkout",
@@ -10794,6 +11528,300 @@
           "display": "flex",
           "flexDirection": "column",
           "gap": "var(--space-8)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-settings-nav": {
+      "id": "eneba-settings-nav",
+      "name": "eneba-settings-nav",
+      "tree": {
+        "key": "root",
+        "tag": "aside",
+        "name": "Settings Nav",
+        "text": "",
+        "children": [
+          {
+            "key": "nav-profile",
+            "slot": "nav-profile",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "classes": [
+              "eneba-settings-tab",
+              "eneba-settings-tab--active"
+            ],
+            "children": [
+              {
+                "key": "k1",
+                "tag": "svg",
+                "name": "user",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k2",
+                    "tag": "circle",
+                    "name": "Circle",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "cx": "12",
+                      "cy": "8",
+                      "r": "4",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8"
+                    }
+                  },
+                  {
+                    "key": "k3",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M4.5 20.5c1.5-3.5 4.3-5 7.5-5s6 1.5 7.5 5",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8",
+                      "stroke-linecap": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "16px",
+                  "height": "16px"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 24 24"
+                }
+              },
+              {
+                "key": "k4",
+                "tag": "span",
+                "name": "Profile \u0026 Preferences",
+                "text": "Profile \u0026 Preferences",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {},
+            "attrs": {
+              "href": "#profile"
+            }
+          },
+          {
+            "key": "nav-security",
+            "slot": "nav-security",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "classes": [
+              "eneba-settings-tab"
+            ],
+            "children": [
+              {
+                "key": "k5",
+                "tag": "svg",
+                "name": "shield-check",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k6",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                    }
+                  },
+                  {
+                    "key": "k7",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "m9 12 2 2 4-4"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "16px",
+                  "height": "16px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k8",
+                "tag": "span",
+                "name": "Security \u0026 2FA",
+                "text": "Security \u0026 2FA",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {},
+            "attrs": {
+              "href": "#security"
+            }
+          },
+          {
+            "key": "nav-linked",
+            "slot": "nav-linked",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "classes": [
+              "eneba-settings-tab"
+            ],
+            "children": [
+              {
+                "key": "k9",
+                "tag": "svg",
+                "name": "link-chain",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k10",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                    }
+                  },
+                  {
+                    "key": "k11",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "16px",
+                  "height": "16px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k12",
+                "tag": "span",
+                "name": "Linked Accounts",
+                "text": "Linked Accounts",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {},
+            "attrs": {
+              "href": "#linked"
+            }
+          },
+          {
+            "key": "nav-notifications",
+            "slot": "nav-notifications",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "classes": [
+              "eneba-settings-tab"
+            ],
+            "children": [
+              {
+                "key": "k13",
+                "tag": "svg",
+                "name": "bell-alert",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k14",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"
+                    }
+                  },
+                  {
+                    "key": "k15",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M13.73 21a2 2 0 0 1-3.46 0"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "16px",
+                  "height": "16px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k16",
+                "tag": "span",
+                "name": "Notifications \u0026 Privacy",
+                "text": "Notifications \u0026 Privacy",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {},
+            "attrs": {
+              "href": "#notifications"
+            }
+          }
+        ],
+        "styles": {
+          "width": "260px",
+          "backgroundColor": "var(--color-bg-card)",
+          "border": "1px solid var(--color-border-subtle)",
+          "padding": "var(--space-6) 0",
+          "display": "flex",
+          "flexDirection": "column",
+          "flexShrink": "0"
         },
         "attrs": {}
       }
@@ -11152,6 +12180,756 @@
           "display": "flex",
           "flexDirection": "column",
           "gap": "var(--space-2)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-toggle-row": {
+      "id": "eneba-toggle-row",
+      "name": "eneba-toggle-row",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Settings Toggle Row",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "toggle-title",
+                "slot": "toggle-title",
+                "tag": "span",
+                "name": "Wishlist price drop alerts",
+                "text": "Wishlist price drop alerts",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800",
+                  "lineHeight": "18px",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "toggle-desc",
+                "slot": "toggle-desc",
+                "tag": "span",
+                "name": "Notify me by email when wishl…",
+                "text": "Notify me by email when wishlisted games or gift cards hit a lower price.",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-12)",
+                  "fontWeight": "400",
+                  "lineHeight": "17px",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-2)",
+              "minWidth": "0",
+              "flex": "1"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "toggle-switch",
+            "slot": "toggle-switch",
+            "tag": "button",
+            "name": "Button",
+            "text": "",
+            "children": [
+              {
+                "key": "toggle-track",
+                "slot": "toggle-track",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "toggle-knob",
+                    "slot": "toggle-knob",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "18px",
+                      "height": "18px",
+                      "backgroundColor": "var(--color-text-black)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "width": "48px",
+                  "height": "26px",
+                  "backgroundColor": "var(--color-teal)",
+                  "border": "1px solid var(--color-cashback)",
+                  "padding": "3px",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "flex-end"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "52px",
+              "height": "44px",
+              "backgroundColor": "transparent",
+              "border": "none",
+              "padding": "0",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "flexShrink": "0"
+            },
+            "attrs": {
+              "type": "button"
+            }
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "backgroundColor": "var(--color-bg-section-alt)",
+          "border": "1px solid var(--color-border-subtle)",
+          "padding": "var(--space-8) var(--space-10)",
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "gap": "var(--space-10)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-wallet-balance-card": {
+      "id": "eneba-wallet-balance-card",
+      "name": "eneba-wallet-balance-card",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Wallet Balance Card",
+        "text": "",
+        "classes": [
+          "eneba-panel"
+        ],
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k4",
+                        "tag": "svg",
+                        "name": "wallet",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k5",
+                            "tag": "path",
+                            "name": "Path",
+                            "text": "",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {
+                              "d": "M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+                            }
+                          },
+                          {
+                            "key": "k6",
+                            "tag": "path",
+                            "name": "Path",
+                            "text": "",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {
+                              "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+                            }
+                          }
+                        ],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "color": "var(--color-cashback)"
+                        },
+                        "attrs": {
+                          "viewBox": "0 0 24 24",
+                          "fill": "none",
+                          "stroke": "currentColor",
+                          "stroke-width": "2",
+                          "stroke-linecap": "round",
+                          "stroke-linejoin": "round"
+                        }
+                      },
+                      {
+                        "key": "k7",
+                        "tag": "span",
+                        "name": "TOTAL ENEBA WALLET BALANCE",
+                        "text": "TOTAL ENEBA WALLET BALANCE",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-11)",
+                          "fontWeight": "800",
+                          "color": "var(--color-cashback)",
+                          "letterSpacing": "0.6px"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k8",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "total-balance",
+                        "slot": "total-balance",
+                        "tag": "span",
+                        "name": "€15.85",
+                        "text": "€15.85",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-30)",
+                          "fontWeight": "800",
+                          "lineHeight": "36px",
+                          "color": "var(--color-text)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k9",
+                        "tag": "span",
+                        "name": "€12.40 funds + €3.45 cashback",
+                        "text": "€12.40 funds + €3.45 cashback",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-13)",
+                          "fontWeight": "600",
+                          "color": "var(--color-text-secondary)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "baseline",
+                      "gap": "var(--space-6)",
+                      "flexWrap": "wrap"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-3)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k10",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "cta-topup",
+                    "slot": "cta-topup",
+                    "tag": "button",
+                    "name": "Top up Wallet",
+                    "text": "Top up Wallet",
+                    "classes": [
+                      "eneba-btn-primary"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "width": "148px",
+                      "height": "44px",
+                      "fontSize": "var(--fs-14)"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  },
+                  {
+                    "key": "cta-redeem",
+                    "slot": "cta-redeem",
+                    "tag": "button",
+                    "name": "Redeem gift card",
+                    "text": "Redeem gift card",
+                    "classes": [
+                      "eneba-btn-outline"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "width": "164px",
+                      "height": "44px",
+                      "fontSize": "var(--fs-13)"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-4)",
+                  "flexWrap": "wrap"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "flex-start",
+              "justifyContent": "space-between",
+              "gap": "var(--space-10)",
+              "flexWrap": "wrap"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k11",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k12",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k13",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k14",
+                        "tag": "span",
+                        "name": "CLAIMED CASHBACK",
+                        "text": "CLAIMED CASHBACK",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-12)",
+                          "fontWeight": "800",
+                          "color": "var(--color-cashback)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "cashback-balance",
+                        "slot": "cashback-balance",
+                        "tag": "span",
+                        "name": "€3.45",
+                        "text": "€3.45",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-16)",
+                          "fontWeight": "800",
+                          "color": "var(--color-lime)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "justifyContent": "space-between",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k15",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k16",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "69%",
+                          "height": "6px",
+                          "backgroundColor": "var(--color-cashback)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "width": "100%",
+                      "height": "6px",
+                      "backgroundColor": "var(--color-bg-section-alt)",
+                      "display": "flex"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k17",
+                    "tag": "span",
+                    "name": "€1.55 more to reach the €5.00…",
+                    "text": "€1.55 more to reach the €5.00 minimum to spend at checkout (up to 30% / €10 max per order).",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "fontWeight": "400",
+                      "lineHeight": "17px",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "flex": "1",
+                  "minWidth": "220px",
+                  "backgroundColor": "var(--color-bg-card)",
+                  "border": "1px solid var(--color-border-subtle)",
+                  "padding": "var(--space-8)",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k18",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k19",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k20",
+                        "tag": "span",
+                        "name": "PENDING CASHBACK",
+                        "text": "PENDING CASHBACK",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-12)",
+                          "fontWeight": "800",
+                          "color": "var(--color-text-secondary)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "pending-cashback",
+                        "slot": "pending-cashback",
+                        "tag": "span",
+                        "name": "+€2.10",
+                        "text": "+€2.10",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-16)",
+                          "fontWeight": "800",
+                          "color": "var(--color-yellow)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "justifyContent": "space-between",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k21",
+                    "tag": "span",
+                    "name": "Ready to claim from recent el…",
+                    "text": "Ready to claim from recent eligible orders.",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "fontWeight": "400",
+                      "lineHeight": "17px",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "cta-claim",
+                    "slot": "cta-claim",
+                    "tag": "button",
+                    "name": "Claim €2.10 to Wallet",
+                    "text": "Claim €2.10 to Wallet",
+                    "classes": [
+                      "eneba-btn-teal"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "width": "100%",
+                      "height": "44px",
+                      "fontSize": "var(--fs-13)"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  }
+                ],
+                "styles": {
+                  "flex": "1",
+                  "minWidth": "220px",
+                  "backgroundColor": "var(--color-bg-card)",
+                  "border": "1px solid var(--color-border-subtle)",
+                  "padding": "var(--space-8)",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "space-between",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "gap": "var(--space-8)",
+              "flexWrap": "wrap"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "backgroundColor": "var(--color-bg-tile)",
+          "borderColor": "var(--color-border-white)",
+          "boxShadow": "var(--shadow-tile)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-wallet-tx-row": {
+      "id": "eneba-wallet-tx-row",
+      "name": "eneba-wallet-tx-row",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Wallet Transaction Row",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "tx-icon-box",
+                "slot": "tx-icon-box",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k2",
+                    "tag": "svg",
+                    "name": "wallet",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k3",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+                        }
+                      },
+                      {
+                        "key": "k4",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "width": "18px",
+                      "height": "18px",
+                      "color": "var(--color-cashback)"
+                    },
+                    "attrs": {
+                      "viewBox": "0 0 24 24",
+                      "fill": "none",
+                      "stroke": "currentColor",
+                      "stroke-width": "2",
+                      "stroke-linecap": "round",
+                      "stroke-linejoin": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "36px",
+                  "height": "36px",
+                  "backgroundColor": "var(--color-bg-card)",
+                  "border": "1px solid var(--color-border-subtle)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "center",
+                  "flexShrink": "0"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k5",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "tx-title",
+                    "slot": "tx-title",
+                    "tag": "span",
+                    "name": "Order #EN-894210 · Minecraft …",
+                    "text": "Order #EN-894210 · Minecraft (PC) Key",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-14)",
+                      "fontWeight": "800",
+                      "lineHeight": "18px",
+                      "color": "var(--color-text)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "tx-meta",
+                    "slot": "tx-meta",
+                    "tag": "span",
+                    "name": "Dec 10, 2026 · 14:22 UTC · Wa…",
+                    "text": "Dec 10, 2026 · 14:22 UTC · Wallet Purchase",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "fontWeight": "400",
+                      "lineHeight": "16px",
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-2)",
+                  "minWidth": "0"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-6)",
+              "minWidth": "0",
+              "flex": "1"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k6",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "tx-amount",
+                "slot": "tx-amount",
+                "tag": "span",
+                "name": "-€16.81",
+                "text": "-€16.81",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-16)",
+                  "fontWeight": "800",
+                  "lineHeight": "20px",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "tx-status",
+                "slot": "tx-status",
+                "tag": "span",
+                "name": "Completed",
+                "text": "Completed",
+                "classes": [
+                  "eneba-status-pill"
+                ],
+                "children": [],
+                "styles": {
+                  "height": "20px",
+                  "fontSize": "var(--fs-10)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "flexDirection": "column",
+              "alignItems": "flex-end",
+              "gap": "var(--space-2)",
+              "flexShrink": "0"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "backgroundColor": "var(--color-bg-section-alt)",
+          "border": "1px solid var(--color-border-subtle)",
+          "padding": "var(--space-8) var(--space-10)",
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "gap": "var(--space-8)"
         },
         "attrs": {}
       }

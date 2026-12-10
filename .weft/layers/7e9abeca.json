@@ -1,0 +1,17 @@
+{
+  "id": "7e9abeca",
+  "name": "€5",
+  "tag": "button",
+  "parentId": "46abc89f",
+  "children": [],
+  "text": "€5",
+  "classes": [
+    "eneba-chip-btn"
+  ],
+  "styles": {
+    "width": "92px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

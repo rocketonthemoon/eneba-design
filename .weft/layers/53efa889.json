@@ -1,0 +1,14 @@
+{
+  "id": "53efa889",
+  "name": "Mantas Kazlauskas",
+  "tag": "span",
+  "parentId": "04024651",
+  "children": [],
+  "text": "Mantas Kazlauskas",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

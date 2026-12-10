@@ -1,0 +1,22 @@
+{
+  "id": "def8dff8",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "f7348d51",
+  "children": [
+    "ace7833d",
+    "eac63f90"
+  ],
+  "text": "",
+  "componentId": "eneba-wallet-tx-row",
+  "componentKey": "k1",
+  "componentRootId": "f7348d51",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "minWidth": "0",
+    "flex": "1"
+  },
+  "attrs": {}
+}

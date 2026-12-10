@@ -1,0 +1,22 @@
+{
+  "id": "75b20c77",
+  "name": "Top up Wallet",
+  "tag": "button",
+  "parentId": "87deb2e2",
+  "children": [],
+  "text": "Top up Wallet",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "cta-topup",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "width": "148px",
+    "height": "44px",
+    "fontSize": "var(--fs-14)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fc8ad3af",
+  "name": "Instant top-up · EUR balance …",
+  "tag": "span",
+  "parentId": "92d4d23e",
+  "children": [],
+  "text": "Instant top-up · EUR balance · No fees",
+  "componentId": "eneba-redeem-giftcard-box",
+  "componentKey": "k14",
+  "componentRootId": "92d4d23e",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "600",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

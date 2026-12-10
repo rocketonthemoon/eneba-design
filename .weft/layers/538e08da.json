@@ -1,0 +1,20 @@
+{
+  "id": "538e08da",
+  "name": "Wishlist (4)",
+  "tag": "button",
+  "parentId": "c51dda45",
+  "children": [],
+  "text": "Wishlist (4)",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "flex": "1",
+    "minWidth": "165px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "be989148",
+  "name": "Mobile Settings Stack",
+  "tag": "div",
+  "parentId": "8a9d89bc",
+  "children": [
+    "aa652cfd",
+    "4a4d3baf",
+    "c8949859"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "150c40a5",
+  "name": "Cashback",
+  "tag": "button",
+  "parentId": "a084b89a",
+  "children": [],
+  "text": "Cashback",
+  "classes": [
+    "eneba-chip-btn"
+  ],
+  "styles": {
+    "height": "32px",
+    "padding": "0 var(--space-6)",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

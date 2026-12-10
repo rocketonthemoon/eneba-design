@@ -1,0 +1,20 @@
+{
+  "id": "5eb80ee8",
+  "name": "Wallet Left Column",
+  "tag": "div",
+  "parentId": "d055ead7",
+  "children": [
+    "c79b6fea",
+    "4f92f7ea",
+    "da642f7e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "780px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

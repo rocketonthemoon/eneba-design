@@ -1,0 +1,18 @@
+{
+  "id": "4203e1fa",
+  "name": "Mobile Wallet Transactions",
+  "tag": "div",
+  "parentId": "7997733d",
+  "children": [
+    "cc7bcef5",
+    "682e7f53"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

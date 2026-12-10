@@ -1,0 +1,21 @@
+{
+  "id": "d8a035db",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "42dd3c9c",
+  "children": [
+    "3bc97a1e",
+    "6d33becf"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-settings-tab"
+  ],
+  "componentId": "eneba-settings-nav",
+  "componentKey": "nav-security",
+  "componentRootId": "42dd3c9c",
+  "styles": {},
+  "attrs": {
+    "href": "#security"
+  }
+}

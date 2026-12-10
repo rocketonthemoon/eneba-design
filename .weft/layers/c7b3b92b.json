@@ -1,0 +1,17 @@
+{
+  "id": "c7b3b92b",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "a0a70e73",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-wallet-balance-card",
+  "componentKey": "k16",
+  "componentRootId": "c79b6fea",
+  "styles": {
+    "width": "69%",
+    "height": "6px",
+    "backgroundColor": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

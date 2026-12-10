@@ -1,0 +1,20 @@
+{
+  "id": "7bc50f43",
+  "name": "Settings Main",
+  "tag": "section",
+  "parentId": "8cd65f5f",
+  "children": [
+    "8f43fde6"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "paddingTop": "var(--space-12)",
+    "paddingBottom": "var(--space-20)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

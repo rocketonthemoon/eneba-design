@@ -1,0 +1,20 @@
+{
+  "id": "42c97c58",
+  "name": "2FA Support Help Box",
+  "tag": "div",
+  "parentId": "79fee84c",
+  "children": [
+    "a8902691",
+    "ec970b50",
+    "6e6b4e0a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel",
+    "eneba-panel--alt"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}
