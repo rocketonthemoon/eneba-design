@@ -1,0 +1,17 @@
+{
+  "id": "b53579ad",
+  "name": "Create account",
+  "tag": "button",
+  "parentId": "ba64bb64",
+  "children": [],
+  "text": "Create account",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

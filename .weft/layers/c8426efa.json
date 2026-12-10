@@ -1,0 +1,23 @@
+{
+  "id": "c8426efa",
+  "name": "Step 3 Header",
+  "tag": "header",
+  "parentId": "eeffe7ae",
+  "children": [
+    "ae870a57"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "1440px",
+    "height": "76px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

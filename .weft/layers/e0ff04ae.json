@@ -1,0 +1,16 @@
+{
+  "id": "e0ff04ae",
+  "name": "Continue shopping",
+  "tag": "a",
+  "parentId": "8166ff72",
+  "children": [],
+  "text": "Continue shopping",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

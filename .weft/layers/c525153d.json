@@ -1,0 +1,20 @@
+{
+  "id": "c525153d",
+  "name": "70",
+  "tag": "div",
+  "parentId": "abb8836e",
+  "children": [],
+  "text": "70",
+  "styles": {
+    "flex": "1",
+    "height": "36px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "paddingLeft": "var(--space-4)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7f5f3dee",
+  "name": "Account, Wishlist \u0026 Wallet — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "c92c714d",
+    "15330676",
+    "c427c5e9"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

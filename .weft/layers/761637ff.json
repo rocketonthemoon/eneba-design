@@ -1,0 +1,12 @@
+{
+  "id": "761637ff",
+  "name": "Create account",
+  "tag": "strong",
+  "parentId": "5e9e8b81",
+  "children": [],
+  "text": "Create account",
+  "styles": {
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "eeffb5e8",
+  "name": "ENEBA WALLET",
+  "tag": "span",
+  "parentId": "848ef2e3",
+  "children": [],
+  "text": "ENEBA WALLET",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

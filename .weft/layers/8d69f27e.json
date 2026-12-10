@@ -1,0 +1,19 @@
+{
+  "id": "8d69f27e",
+  "name": "Wishlist Grid",
+  "tag": "div",
+  "parentId": "a9a913c0",
+  "children": [
+    "8a3089d8",
+    "6fe94ff6",
+    "dff755c7",
+    "b679d46b"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-10)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

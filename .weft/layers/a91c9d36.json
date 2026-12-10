@@ -1,0 +1,22 @@
+{
+  "id": "a91c9d36",
+  "name": "Store GTA V Premium",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "2229ab64",
+    "9c0c9191"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

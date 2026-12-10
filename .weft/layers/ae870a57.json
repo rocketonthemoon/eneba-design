@@ -1,0 +1,26 @@
+{
+  "id": "ae870a57",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "c8426efa",
+  "children": [
+    "86b4b009",
+    "00048ca3",
+    "934a4d67"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k1",
+  "componentRootId": "c8426efa",
+  "styles": {
+    "width": "1240px",
+    "marginLeft": "auto",
+    "marginRight": "auto",
+    "paddingLeft": "var(--space-10)",
+    "paddingRight": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

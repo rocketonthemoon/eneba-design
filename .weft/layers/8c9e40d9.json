@@ -1,0 +1,22 @@
+{
+  "id": "8c9e40d9",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "c5299c60",
+  "children": [
+    "0b7ad246",
+    "69caa553",
+    "24710406"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "k10",
+  "componentRootId": "8a3089d8",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "5px",
+    "minHeight": "14px"
+  },
+  "attrs": {}
+}

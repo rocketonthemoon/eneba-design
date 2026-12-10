@@ -1,0 +1,14 @@
+{
+  "id": "f4ee7368",
+  "name": "ORDER #EN-894210 CONFIRMED",
+  "tag": "span",
+  "parentId": "b749b7f7",
+  "children": [],
+  "text": "ORDER #EN-894210 CONFIRMED",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

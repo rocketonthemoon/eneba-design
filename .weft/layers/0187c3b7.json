@@ -1,0 +1,13 @@
+{
+  "id": "0187c3b7",
+  "name": "Copyright © 2026 Eneba. All R…",
+  "tag": "span",
+  "parentId": "d4aa63da",
+  "children": [],
+  "text": "Copyright © 2026 Eneba. All Rights Reserved. JSC “Helis play”.",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

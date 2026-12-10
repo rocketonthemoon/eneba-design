@@ -1,0 +1,14 @@
+{
+  "id": "fa630d24",
+  "name": "CASHBACK CREDITED",
+  "tag": "span",
+  "parentId": "6025a77d",
+  "children": [],
+  "text": "CASHBACK CREDITED",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

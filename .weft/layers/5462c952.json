@@ -1,0 +1,14 @@
+{
+  "id": "5462c952",
+  "name": "My Wishlist (4)",
+  "tag": "h1",
+  "parentId": "a9a913c0",
+  "children": [],
+  "text": "My Wishlist (4)",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

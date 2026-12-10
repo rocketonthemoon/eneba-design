@@ -1,0 +1,14 @@
+{
+  "id": "2c8979bf",
+  "name": "+€3.45 Eneba Wallet",
+  "tag": "span",
+  "parentId": "6025a77d",
+  "children": [],
+  "text": "+€3.45 Eneba Wallet",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

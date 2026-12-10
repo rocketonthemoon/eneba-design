@@ -1,0 +1,20 @@
+{
+  "id": "192653fe",
+  "name": "Card Media",
+  "tag": "div",
+  "parentId": "45bb3398",
+  "children": [
+    "ca7b32b4",
+    "1b035697",
+    "227e41dd"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-media"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k1",
+  "componentRootId": "45bb3398",
+  "styles": {},
+  "attrs": {}
+}

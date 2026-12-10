@@ -1,0 +1,19 @@
+{
+  "id": "99518b73",
+  "name": "Store Results Column",
+  "tag": "div",
+  "parentId": "03628718",
+  "children": [
+    "18364797",
+    "80a70a65",
+    "14a10cb5"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

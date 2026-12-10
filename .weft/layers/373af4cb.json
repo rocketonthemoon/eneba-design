@@ -1,0 +1,22 @@
+{
+  "id": "373af4cb",
+  "name": "Mobile Step 3 Header",
+  "tag": "header",
+  "parentId": "9609a8bb",
+  "children": [
+    "d5ce161b",
+    "ba5828c9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "56px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "paddingLeft": "var(--space-10)",
+    "paddingRight": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

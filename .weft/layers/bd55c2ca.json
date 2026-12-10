@@ -1,0 +1,17 @@
+{
+  "id": "bd55c2ca",
+  "name": "Go to My Library",
+  "tag": "button",
+  "parentId": "8166ff72",
+  "children": [],
+  "text": "Go to My Library",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "40px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5e8e4674",
+  "name": "Store Header",
+  "tag": "header",
+  "parentId": "f27ea585",
+  "children": [
+    "a4994f73",
+    "ca61c52a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

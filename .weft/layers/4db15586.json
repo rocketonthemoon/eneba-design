@@ -1,0 +1,20 @@
+{
+  "id": "4db15586",
+  "name": "X",
+  "tag": "button",
+  "parentId": "65112bd5",
+  "children": [],
+  "text": "X",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "flex": "1",
+    "height": "40px",
+    "fontSize": "var(--fs-12)",
+    "borderColor": "var(--color-border-subtle)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

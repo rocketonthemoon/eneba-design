@@ -1,0 +1,19 @@
+{
+  "id": "711d41d6",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "cdfd1b05",
+  "children": [],
+  "text": "Grand Theft Auto V: Premium Edition",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "8a3089d8",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

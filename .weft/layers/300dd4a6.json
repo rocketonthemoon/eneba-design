@@ -1,0 +1,14 @@
+{
+  "id": "300dd4a6",
+  "name": "ORDER #EN-894210 CONFIRMED · …",
+  "tag": "span",
+  "parentId": "85e26e4b",
+  "children": [],
+  "text": "ORDER #EN-894210 CONFIRMED · SENT TO GAMER@ENEBA-USER.EU",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

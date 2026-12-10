@@ -1,0 +1,22 @@
+{
+  "id": "c6972e8f",
+  "name": "Store MC Card",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "f21489b8",
+    "d9fd449f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

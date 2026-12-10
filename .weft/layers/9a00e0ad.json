@@ -1,0 +1,14 @@
+{
+  "id": "9a00e0ad",
+  "name": "Thank you! Your digital keys …",
+  "tag": "h1",
+  "parentId": "85e26e4b",
+  "children": [],
+  "text": "Thank you! Your digital keys are ready",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

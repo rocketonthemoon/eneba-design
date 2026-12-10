@@ -1,0 +1,13 @@
+{
+  "id": "d0258125",
+  "name": "English EU",
+  "tag": "span",
+  "parentId": "f7c3dd0f",
+  "children": [],
+  "text": "English EU",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

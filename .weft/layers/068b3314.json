@@ -1,0 +1,19 @@
+{
+  "id": "068b3314",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "76714b17",
+  "children": [],
+  "text": "Steam Wallet Gift Card 10 EUR LITHUANIA",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "ef83aee4",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

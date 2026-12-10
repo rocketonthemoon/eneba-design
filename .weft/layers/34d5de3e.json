@@ -1,0 +1,20 @@
+{
+  "id": "34d5de3e",
+  "name": "Auth Split Content",
+  "tag": "section",
+  "parentId": "e5d1d091",
+  "children": [
+    "c687a320",
+    "e29c9bb2"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "40px 100px 80px 100px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-20)"
+  },
+  "attrs": {}
+}

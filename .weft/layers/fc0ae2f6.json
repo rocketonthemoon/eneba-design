@@ -1,0 +1,19 @@
+{
+  "id": "fc0ae2f6",
+  "name": "Top up",
+  "tag": "button",
+  "parentId": "71cdfeb8",
+  "children": [],
+  "text": "Top up",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "100px",
+    "height": "34px",
+    "fontSize": "var(--fs-12)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

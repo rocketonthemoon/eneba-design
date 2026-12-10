@@ -1,0 +1,17 @@
+{
+  "id": "b5525896",
+  "name": "Auth Top Bar",
+  "tag": "div",
+  "parentId": "e5d1d091",
+  "children": [
+    "a354b453"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-12) var(--space-20)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

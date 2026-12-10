@@ -1,0 +1,15 @@
+{
+  "id": "ae831e07",
+  "name": "Store Footer",
+  "tag": "footer",
+  "parentId": "f27ea585",
+  "children": [
+    "14cadf03"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "styles": {},
+  "attrs": {}
+}

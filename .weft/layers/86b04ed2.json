@@ -1,0 +1,13 @@
+{
+  "id": "86b04ed2",
+  "name": "Sign in to access your game k…",
+  "tag": "span",
+  "parentId": "c687a320",
+  "children": [],
+  "text": "Sign in to access your game keys, wishlist, and Eneba Wallet cashback.",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

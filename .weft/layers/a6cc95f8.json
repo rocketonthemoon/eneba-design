@@ -1,0 +1,22 @@
+{
+  "id": "a6cc95f8",
+  "name": "Store GTA V Enhanced",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "b7d1cf61",
+    "f2284f5d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

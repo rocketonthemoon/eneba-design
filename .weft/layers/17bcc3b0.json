@@ -1,0 +1,18 @@
+{
+  "id": "17bcc3b0",
+  "name": "‹",
+  "tag": "button",
+  "parentId": "14a10cb5",
+  "children": [],
+  "text": "‹",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "40px",
+    "height": "36px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

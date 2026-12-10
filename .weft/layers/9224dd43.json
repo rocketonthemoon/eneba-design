@@ -1,0 +1,15 @@
+{
+  "id": "9224dd43",
+  "name": "Games \u0026 Keys | Best Deals",
+  "tag": "h1",
+  "parentId": "df6f11b8",
+  "children": [],
+  "text": "Games \u0026 Keys | Best Deals",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "lineHeight": "26px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

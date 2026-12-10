@@ -1,0 +1,25 @@
+{
+  "id": "e595eab7",
+  "name": "Register — Mobile (390px)",
+  "tag": "div",
+  "parentId": "f5582d57",
+  "children": [
+    "f7c3dd0f",
+    "20a9b5b8"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-card)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

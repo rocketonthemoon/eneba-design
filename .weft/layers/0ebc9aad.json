@@ -1,0 +1,19 @@
+{
+  "id": "0ebc9aad",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "cffd2f28",
+  "children": [
+    "dc3f113c",
+    "33007bc7"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-price-row"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k11",
+  "componentRootId": "ef83aee4",
+  "styles": {},
+  "attrs": {}
+}

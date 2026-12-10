@@ -1,0 +1,20 @@
+{
+  "id": "3426b2b8",
+  "name": "Continue with Google",
+  "tag": "button",
+  "parentId": "ba64bb64",
+  "children": [],
+  "text": "Continue with Google",
+  "styles": {
+    "width": "100%",
+    "height": "44px",
+    "border": "none",
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "var(--color-text-black)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "9c2c491d",
+  "name": "menu",
+  "tag": "svg",
+  "parentId": "a08b562c",
+  "children": [
+    "92266e9b"
+  ],
+  "text": "",
+  "styles": {
+    "width": "22px",
+    "height": "22px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "86b4b009",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "ae870a57",
+  "children": [
+    "85e96aa8"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k2",
+  "componentRootId": "c8426efa",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "width": "136px",
+    "height": "42px",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

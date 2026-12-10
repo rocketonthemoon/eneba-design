@@ -1,0 +1,18 @@
+{
+  "id": "cb502765",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a8aa9f41",
+  "children": [
+    "3c11122f",
+    "8166ff72"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-start",
+    "gap": "var(--space-12)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

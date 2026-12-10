@@ -1,0 +1,22 @@
+{
+  "id": "6fe94ff6",
+  "name": "Wish Minecraft",
+  "tag": "div",
+  "parentId": "8d69f27e",
+  "children": [
+    "fd2a43db",
+    "6272625d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

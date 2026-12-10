@@ -1,0 +1,12 @@
+{
+  "id": "42f61afc",
+  "name": "Log in",
+  "tag": "strong",
+  "parentId": "8d0c8271",
+  "children": [],
+  "text": "Log in",
+  "styles": {
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

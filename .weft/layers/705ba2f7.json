@@ -1,0 +1,14 @@
+{
+  "id": "705ba2f7",
+  "name": "ENEBA WALLET BALANCE",
+  "tag": "span",
+  "parentId": "c31680e6",
+  "children": [],
+  "text": "ENEBA WALLET BALANCE",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

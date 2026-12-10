@@ -1,0 +1,16 @@
+{
+  "id": "c66cc4b2",
+  "name": "MC7K9-P2W4X-8QRTN-4F92J-88KL",
+  "tag": "span",
+  "parentId": "6d871311",
+  "children": [],
+  "text": "MC7K9-P2W4X-8QRTN-4F92J-88KL",
+  "styles": {
+    "fontFamily": "var(--font-mono)",
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)",
+    "letterSpacing": "1px"
+  },
+  "attrs": {}
+}

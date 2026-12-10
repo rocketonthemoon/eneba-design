@@ -1,0 +1,19 @@
+{
+  "id": "78a6767c",
+  "name": "My Library \u0026 Keys (2)",
+  "tag": "button",
+  "parentId": "dbfd32e6",
+  "children": [],
+  "text": "My Library \u0026 Keys (2)",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "170px",
+    "height": "40px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

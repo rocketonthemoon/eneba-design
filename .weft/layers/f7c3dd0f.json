@@ -1,0 +1,19 @@
+{
+  "id": "f7c3dd0f",
+  "name": "Mobile Auth Header",
+  "tag": "div",
+  "parentId": "e595eab7",
+  "children": [
+    "4b15ada5",
+    "d0258125"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

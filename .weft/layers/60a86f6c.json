@@ -1,0 +1,20 @@
+{
+  "id": "60a86f6c",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "4694afe1",
+  "children": [
+    "cc72d7b0"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "width": "102px",
+    "height": "44px",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

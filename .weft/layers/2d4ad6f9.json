@@ -1,0 +1,23 @@
+{
+  "id": "2d4ad6f9",
+  "name": "Payment",
+  "tag": "span",
+  "parentId": "cc8b5c22",
+  "children": [],
+  "text": "Payment",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "step2-label",
+  "componentRootId": "c8426efa",
+  "componentOverrides": {
+    "styles": [
+      "color",
+      "fontWeight"
+    ]
+  },
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

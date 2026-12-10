@@ -1,0 +1,19 @@
+{
+  "id": "24710406",
+  "name": "-49%",
+  "tag": "span",
+  "parentId": "8c9e40d9",
+  "children": [],
+  "text": "-67%",
+  "classes": [
+    "eneba-card-discount"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "discount",
+  "componentRootId": "8a3089d8",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

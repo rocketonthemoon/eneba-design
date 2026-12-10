@@ -1,0 +1,21 @@
+{
+  "id": "c1f62cb3",
+  "name": "Filter Sidebar",
+  "tag": "aside",
+  "parentId": "03628718",
+  "children": [
+    "bf406612",
+    "26603e50",
+    "a21a53e8",
+    "63c7b31e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "220px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

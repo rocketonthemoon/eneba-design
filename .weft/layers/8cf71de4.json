@@ -1,0 +1,22 @@
+{
+  "id": "8cf71de4",
+  "name": "Mobile Account Header",
+  "tag": "header",
+  "parentId": "4314ce25",
+  "children": [
+    "4694afe1",
+    "af1c0eb1"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

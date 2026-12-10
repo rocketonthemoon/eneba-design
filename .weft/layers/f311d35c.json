@@ -1,0 +1,22 @@
+{
+  "id": "f311d35c",
+  "name": "Store Fortnite DLC",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "32bfcda4",
+    "98a78cb5"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

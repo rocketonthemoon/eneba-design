@@ -1,0 +1,23 @@
+{
+  "id": "ab6b222a",
+  "name": "Cart",
+  "tag": "button",
+  "parentId": "6e1664fb",
+  "children": [
+    "f100fcb9"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k25",
+  "componentRootId": "c92c714d",
+  "styles": {
+    "width": "24px",
+    "height": "24px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

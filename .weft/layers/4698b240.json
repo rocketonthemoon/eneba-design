@@ -1,0 +1,17 @@
+{
+  "id": "4698b240",
+  "name": "Top up Wallet",
+  "tag": "button",
+  "parentId": "848ef2e3",
+  "children": [],
+  "text": "Top up Wallet",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

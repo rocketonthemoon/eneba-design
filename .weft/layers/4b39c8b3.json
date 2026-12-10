@@ -1,0 +1,22 @@
+{
+  "id": "4b39c8b3",
+  "name": "Mobile Wallet \u0026 Wishlist",
+  "tag": "section",
+  "parentId": "4314ce25",
+  "children": [
+    "848ef2e3",
+    "fa3ed33f",
+    "3b8e1eb5",
+    "969741cd"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

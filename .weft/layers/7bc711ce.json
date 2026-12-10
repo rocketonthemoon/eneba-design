@@ -1,0 +1,13 @@
+{
+  "id": "7bc711ce",
+  "name": "Game",
+  "tag": "span",
+  "parentId": "237d8671",
+  "children": [],
+  "text": "Game",
+  "styles": {
+    "color": "var(--color-text)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

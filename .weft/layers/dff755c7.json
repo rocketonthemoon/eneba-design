@@ -1,0 +1,22 @@
+{
+  "id": "dff755c7",
+  "name": "Wish Roblox 2000",
+  "tag": "div",
+  "parentId": "8d69f27e",
+  "children": [
+    "bc8988ac",
+    "8a6ff629"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2c30eef6",
+  "name": "VI",
+  "tag": "span",
+  "parentId": "f33cb576",
+  "children": [],
+  "text": "VI",
+  "componentId": "eneba-header",
+  "componentKey": "k51",
+  "componentRootId": "c92c714d",
+  "styles": {
+    "color": "var(--color-gta-vi)",
+    "fontWeight": "800",
+    "fontSize": "var(--fs-15)"
+  },
+  "attrs": {}
+}

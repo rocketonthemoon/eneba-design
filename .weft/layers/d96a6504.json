@@ -1,0 +1,19 @@
+{
+  "id": "d96a6504",
+  "name": "Copy",
+  "tag": "button",
+  "parentId": "605e31ed",
+  "children": [],
+  "text": "Copy",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "100px",
+    "height": "36px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

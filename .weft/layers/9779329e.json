@@ -1,0 +1,14 @@
+{
+  "id": "9779329e",
+  "name": "+€3.45 Cashback added to Eneb…",
+  "tag": "span",
+  "parentId": "b749b7f7",
+  "children": [],
+  "text": "+€3.45 Cashback added to Eneba Wallet",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-lime)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

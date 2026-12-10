@@ -1,0 +1,26 @@
+{
+  "id": "eeffe7ae",
+  "name": "Checkout Key Reveal — Step 3 (1440px)",
+  "tag": "div",
+  "parentId": "888f5d8d",
+  "children": [
+    "c8426efa",
+    "31a82a07",
+    "c2081062"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "980px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

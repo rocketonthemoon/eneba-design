@@ -1,0 +1,25 @@
+{
+  "id": "e29c9bb2",
+  "name": "Login Card",
+  "tag": "div",
+  "parentId": "34d5de3e",
+  "children": [
+    "b073ad1b",
+    "2f1cc99f",
+    "81808cbe",
+    "c7baf14d",
+    "4ea1bfea"
+  ],
+  "text": "",
+  "styles": {
+    "width": "380px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "padding": "var(--space-16)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

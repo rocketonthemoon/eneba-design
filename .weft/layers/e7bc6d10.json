@@ -1,0 +1,18 @@
+{
+  "id": "e7bc6d10",
+  "name": "Load more results",
+  "tag": "button",
+  "parentId": "df6f11b8",
+  "children": [],
+  "text": "Load more results",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

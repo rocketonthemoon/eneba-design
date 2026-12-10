@@ -1,0 +1,22 @@
+{
+  "id": "ef83aee4",
+  "name": "Store Steam 10 EUR",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "59799ac1",
+    "ddaf90dc"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

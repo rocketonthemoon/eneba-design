@@ -1,0 +1,16 @@
+{
+  "id": "1c2ee6ad",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "85e96aa8",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k4",
+  "componentRootId": "c8426efa",
+  "styles": {},
+  "attrs": {
+    "fill": "#fd5a20",
+    "d": "M.02 34.72C0 38.71 3.57 39.8 5.33 36.3c2.94-5.87 10.27-8.24 18.69-6.88 7.34 1.19-20.9-16.14-24 5.3z"
+  }
+}

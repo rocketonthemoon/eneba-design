@@ -1,0 +1,16 @@
+{
+  "id": "ae623236",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "bd922441",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k13",
+  "componentRootId": "c92c714d",
+  "styles": {},
+  "attrs": {
+    "fill": "#4cd69e",
+    "d": "M33.18 45.48c-3.41-9.7-11.01-12.74-16.7-11.2 16.44-1.3 13.67 15 21.78 27.57 2.74 4.25 2.63 7.7-6.3 6.83a26.39 26.39 0 0 0 18.31-3.83c-6.6 2.55-13.65-9.6-17.09-19.37z"
+  }
+}

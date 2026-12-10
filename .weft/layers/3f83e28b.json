@@ -1,0 +1,19 @@
+{
+  "id": "3f83e28b",
+  "name": "My Keys (2)",
+  "tag": "button",
+  "parentId": "fa3ed33f",
+  "children": [],
+  "text": "My Keys (2)",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "flex": "1",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

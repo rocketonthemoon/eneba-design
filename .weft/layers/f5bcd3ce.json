@@ -1,0 +1,19 @@
+{
+  "id": "f5bcd3ce",
+  "name": "Store Main",
+  "tag": "section",
+  "parentId": "f27ea585",
+  "children": [
+    "fdf73fa1"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-12)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e037bf9e",
+  "name": "Settings",
+  "tag": "button",
+  "parentId": "dbfd32e6",
+  "children": [],
+  "text": "Settings",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "140px",
+    "height": "40px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

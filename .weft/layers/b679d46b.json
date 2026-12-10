@@ -1,0 +1,22 @@
+{
+  "id": "b679d46b",
+  "name": "Wish Steam 20 EUR",
+  "tag": "div",
+  "parentId": "8d69f27e",
+  "children": [
+    "c9716fc2",
+    "8afc13ae"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

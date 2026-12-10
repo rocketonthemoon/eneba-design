@@ -1,0 +1,19 @@
+{
+  "id": "ef0694ea",
+  "name": "Header Top Row",
+  "tag": "div",
+  "parentId": "c92c714d",
+  "children": [
+    "6f763d73",
+    "6e1664fb"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header-top"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k1",
+  "componentRootId": "c92c714d",
+  "styles": {},
+  "attrs": {}
+}

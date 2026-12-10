@@ -1,0 +1,17 @@
+{
+  "id": "6e794c99",
+  "name": "MC7K9-P2W4X-8QRTN-4F92J",
+  "tag": "span",
+  "parentId": "605e31ed",
+  "children": [],
+  "text": "MC7K9-P2W4X-8QRTN-4F92J",
+  "styles": {
+    "fontFamily": "var(--font-mono)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)",
+    "backgroundColor": "var(--color-bg-card)",
+    "padding": "var(--space-4) var(--space-8)"
+  },
+  "attrs": {}
+}

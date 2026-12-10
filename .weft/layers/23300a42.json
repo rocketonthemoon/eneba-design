@@ -1,0 +1,24 @@
+{
+  "id": "23300a42",
+  "name": "cashback-plus",
+  "tag": "svg",
+  "parentId": "6fdb96ac",
+  "children": [
+    "279e61fb",
+    "c70f6010"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "k2",
+  "componentRootId": "a91c9d36",
+  "styles": {
+    "width": "13px",
+    "height": "13px",
+    "color": "var(--color-text-dark)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

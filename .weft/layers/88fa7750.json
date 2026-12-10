@@ -1,0 +1,20 @@
+{
+  "id": "88fa7750",
+  "name": "Twitch",
+  "tag": "button",
+  "parentId": "65112bd5",
+  "children": [],
+  "text": "Twitch",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "flex": "1",
+    "height": "40px",
+    "fontSize": "var(--fs-12)",
+    "borderColor": "var(--color-border-subtle)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

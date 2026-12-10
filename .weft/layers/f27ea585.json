@@ -1,0 +1,26 @@
+{
+  "id": "f27ea585",
+  "name": "Store Catalog — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "a67a916e",
+  "children": [
+    "5e8e4674",
+    "f5bcd3ce",
+    "ae831e07"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

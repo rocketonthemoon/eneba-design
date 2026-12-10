@@ -1,0 +1,20 @@
+{
+  "id": "f9caffb9",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "2adc025f",
+  "children": [
+    "fd5bf492",
+    "c3861589",
+    "6eaa74bd"
+  ],
+  "text": "",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

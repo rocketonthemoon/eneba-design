@@ -1,0 +1,17 @@
+{
+  "id": "db8ff5e3",
+  "name": "Mobile Store Footer",
+  "tag": "footer",
+  "parentId": "ec16b664",
+  "children": [
+    "542f7e9e"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "styles": {
+    "padding": "var(--space-10)"
+  },
+  "attrs": {}
+}

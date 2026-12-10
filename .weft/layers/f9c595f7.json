@@ -1,0 +1,17 @@
+{
+  "id": "f9c595f7",
+  "name": "Cashback ✕",
+  "tag": "span",
+  "parentId": "5ec8e08a",
+  "children": [],
+  "text": "Cashback ✕",
+  "styles": {
+    "padding": "var(--space-2) var(--space-5)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-teal)",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

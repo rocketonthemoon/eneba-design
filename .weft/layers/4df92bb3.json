@@ -1,0 +1,18 @@
+{
+  "id": "4df92bb3",
+  "name": "Back to Marketplace",
+  "tag": "button",
+  "parentId": "abe4f6af",
+  "children": [],
+  "text": "Back to Marketplace",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "e76fd779",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "e52aed86",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "60px",
+    "height": "84px",
+    "objectFit": "cover",
+    "display": "block"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/61b5e001.jpg",
+    "alt": "RBX"
+  }
+}

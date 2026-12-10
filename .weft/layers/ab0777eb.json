@@ -1,0 +1,16 @@
+{
+  "id": "ab0777eb",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "aa4328d9",
+  "children": [],
+  "text": "Minecraft: Java \u0026 Bedrock Edition (PC)",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "6fe94ff6",
+  "styles": {},
+  "attrs": {}
+}

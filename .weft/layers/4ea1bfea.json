@@ -1,0 +1,17 @@
+{
+  "id": "4ea1bfea",
+  "name": "Get magic link",
+  "tag": "button",
+  "parentId": "e29c9bb2",
+  "children": [],
+  "text": "Get magic link",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "15330676",
+  "name": "Account Main",
+  "tag": "section",
+  "parentId": "7f5f3dee",
+  "children": [
+    "66a219dc"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-12)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

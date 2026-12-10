@@ -1,0 +1,26 @@
+{
+  "id": "fba00ac2",
+  "name": "2",
+  "tag": "div",
+  "parentId": "cc8b5c22",
+  "children": [],
+  "text": "✓",
+  "classes": [
+    "eneba-checkout-step"
+  ],
+  "componentId": "eneba-checkout-header",
+  "componentKey": "step2-dot",
+  "componentRootId": "c8426efa",
+  "componentOverrides": {
+    "text": true,
+    "styles": [
+      "backgroundColor",
+      "color"
+    ]
+  },
+  "styles": {
+    "backgroundColor": "var(--color-bg-tile)",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

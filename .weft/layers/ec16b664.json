@@ -1,0 +1,26 @@
+{
+  "id": "ec16b664",
+  "name": "Store Catalog — Mobile (390px)",
+  "tag": "div",
+  "parentId": "a67a916e",
+  "children": [
+    "fce35e05",
+    "df6f11b8",
+    "db8ff5e3"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

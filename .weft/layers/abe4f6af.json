@@ -1,0 +1,21 @@
+{
+  "id": "abe4f6af",
+  "name": "Mobile Key Reveal Body",
+  "tag": "section",
+  "parentId": "9609a8bb",
+  "children": [
+    "b749b7f7",
+    "eccee53c",
+    "4df92bb3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

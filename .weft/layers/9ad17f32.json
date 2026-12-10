@@ -1,0 +1,19 @@
+{
+  "id": "9ad17f32",
+  "name": "GLOBAL",
+  "tag": "span",
+  "parentId": "bb1eaa63",
+  "children": [],
+  "text": "EUROPE",
+  "classes": [
+    "eneba-card-region"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "region",
+  "componentRootId": "f311d35c",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

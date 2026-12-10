@@ -34,6 +34,29 @@ Open any screen's HTML file in a browser to see it.
 | Checkout Payment — Step 2 (1440px) | 1440px × fit-content | [cart-checkout/checkout-payment-step-2-1440px.html](cart-checkout/checkout-payment-step-2-1440px.html) |
 | Cart — Mobile (390px) | 390px × fit-content | [cart-checkout/cart-mobile-390px.html](cart-checkout/cart-mobile-390px.html) |
 | Checkout Payment — Mobile (390px) | 390px × fit-content | [cart-checkout/checkout-payment-mobile-390px.html](cart-checkout/checkout-payment-mobile-390px.html) |
+| Checkout Key Reveal — Step 3 (1440px) | 1440px × fit-content | [cart-checkout/checkout-key-reveal-step-3-1440px.html](cart-checkout/checkout-key-reveal-step-3-1440px.html) |
+| Checkout Key Reveal — Mobile (390px) | 390px × fit-content | [cart-checkout/checkout-key-reveal-mobile-390px.html](cart-checkout/checkout-key-reveal-mobile-390px.html) |
+
+### Store Catalog & Search
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Store Catalog — Desktop (1440px) | 1440px × fit-content | [store-catalog-search/store-catalog-desktop-1440px.html](store-catalog-search/store-catalog-desktop-1440px.html) |
+| Store Catalog — Mobile (390px) | 390px × fit-content | [store-catalog-search/store-catalog-mobile-390px.html](store-catalog-search/store-catalog-mobile-390px.html) |
+
+### Auth (Log in & Register)
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Log in — Desktop (1440px) | 1440px × fit-content | [auth-log-in-register/log-in-desktop-1440px.html](auth-log-in-register/log-in-desktop-1440px.html) |
+| Register — Mobile (390px) | 390px × fit-content | [auth-log-in-register/register-mobile-390px.html](auth-log-in-register/register-mobile-390px.html) |
+
+### Account, Wishlist & Wallet
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Account, Wishlist & Wallet — Desktop (1440px) | 1440px × fit-content | [account-wishlist-wallet/account-wishlist-wallet-desktop-1440px.html](account-wishlist-wallet/account-wishlist-wallet-desktop-1440px.html) |
+| Account, Wishlist & Wallet — Mobile (390px) | 390px × fit-content | [account-wishlist-wallet/account-wishlist-wallet-mobile-390px.html](account-wishlist-wallet/account-wishlist-wallet-mobile-390px.html) |
 
 ## What's in here
 

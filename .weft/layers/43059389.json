@@ -1,0 +1,14 @@
+{
+  "id": "43059389",
+  "name": "Your digital keys are ready!",
+  "tag": "h1",
+  "parentId": "b749b7f7",
+  "children": [],
+  "text": "Your digital keys are ready!",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

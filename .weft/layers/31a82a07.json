@@ -1,0 +1,19 @@
+{
+  "id": "31a82a07",
+  "name": "Step 3 Main",
+  "tag": "section",
+  "parentId": "eeffe7ae",
+  "children": [
+    "a8aa9f41"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-16)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

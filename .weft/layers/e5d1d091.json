@@ -1,0 +1,26 @@
+{
+  "id": "e5d1d091",
+  "name": "Log in — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "f5582d57",
+  "children": [
+    "b5525896",
+    "34d5de3e",
+    "f3180576"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-card)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

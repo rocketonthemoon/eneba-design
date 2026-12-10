@@ -1,0 +1,22 @@
+{
+  "id": "2cd2aa92",
+  "name": "Store GTA VI PS5",
+  "tag": "div",
+  "parentId": "80a70a65",
+  "children": [
+    "be69e7f8",
+    "6f7338ad"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

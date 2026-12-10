@@ -1,0 +1,22 @@
+{
+  "id": "8a3089d8",
+  "name": "Wish GTA V Premium",
+  "tag": "div",
+  "parentId": "8d69f27e",
+  "children": [
+    "86515373",
+    "d24a9af4"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

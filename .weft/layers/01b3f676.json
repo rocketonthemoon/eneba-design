@@ -1,0 +1,15 @@
+{
+  "id": "01b3f676",
+  "name": "MC7K9-P2W4X-8QRTN-4F92J",
+  "tag": "span",
+  "parentId": "c57f875f",
+  "children": [],
+  "text": "MC7K9-P2W4X-8QRTN-4F92J",
+  "styles": {
+    "fontFamily": "var(--font-mono)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

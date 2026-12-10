@@ -1,0 +1,15 @@
+{
+  "id": "bfba6138",
+  "name": "Hi! It’s nice to see you!",
+  "tag": "span",
+  "parentId": "20a9b5b8",
+  "children": [],
+  "text": "Hi! It’s nice to see you!",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "lineHeight": "32px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

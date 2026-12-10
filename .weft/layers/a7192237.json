@@ -1,0 +1,17 @@
+{
+  "id": "a7192237",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "29a88e8f",
+  "children": [
+    "29f59477",
+    "588a8c54"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

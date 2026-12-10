@@ -1,0 +1,19 @@
+{
+  "id": "f537cc85",
+  "name": "Email address",
+  "tag": "div",
+  "parentId": "ba64bb64",
+  "children": [],
+  "text": "Email address",
+  "styles": {
+    "height": "44px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-subtle)",
+    "paddingLeft": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

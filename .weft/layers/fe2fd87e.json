@@ -1,0 +1,12 @@
+{
+  "id": "fe2fd87e",
+  "name": "-",
+  "tag": "span",
+  "parentId": "abb8836e",
+  "children": [],
+  "text": "-",
+  "styles": {
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

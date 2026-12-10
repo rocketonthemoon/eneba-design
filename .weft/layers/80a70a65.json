@@ -1,0 +1,23 @@
+{
+  "id": "80a70a65",
+  "name": "Store Grid Row 1",
+  "tag": "div",
+  "parentId": "99518b73",
+  "children": [
+    "c6972e8f",
+    "a6cc95f8",
+    "a91c9d36",
+    "2cd2aa92",
+    "f311d35c",
+    "45bb3398",
+    "eb2c8c99",
+    "ef83aee4"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

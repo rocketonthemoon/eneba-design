@@ -1,0 +1,21 @@
+{
+  "id": "71cdfeb8",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "7b83d238",
+  "children": [
+    "c31680e6",
+    "ab4081a3",
+    "fc0ae2f6"
+  ],
+  "text": "",
+  "styles": {
+    "backgroundColor": "var(--color-bg-tile)",
+    "padding": "var(--space-5) var(--space-10)",
+    "boxShadow": "var(--shadow-tile)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

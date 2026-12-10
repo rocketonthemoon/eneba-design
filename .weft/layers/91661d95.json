@@ -1,0 +1,15 @@
+{
+  "id": "91661d95",
+  "name": "•••••-•••••-•••••-•••••",
+  "tag": "span",
+  "parentId": "97e7bc16",
+  "children": [],
+  "text": "•••••-•••••-•••••-•••••",
+  "styles": {
+    "fontFamily": "var(--font-mono)",
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

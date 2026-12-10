@@ -1,0 +1,18 @@
+{
+  "id": "e5b76687",
+  "name": "Recent Keys Section",
+  "tag": "div",
+  "parentId": "66a219dc",
+  "children": [
+    "784355b2",
+    "29a88e8f"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

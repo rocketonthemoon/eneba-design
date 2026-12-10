@@ -1,0 +1,21 @@
+{
+  "id": "69caa553",
+  "name": "€29.99",
+  "tag": "span",
+  "parentId": "8c9e40d9",
+  "children": [],
+  "text": "€29.98",
+  "classes": [
+    "eneba-card-from"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "old-price",
+  "componentRootId": "8a3089d8",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "textDecoration": "line-through"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "c92c714d",
+  "name": "Account Header",
+  "tag": "header",
+  "parentId": "7f5f3dee",
+  "children": [
+    "ef0694ea",
+    "8983e704"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

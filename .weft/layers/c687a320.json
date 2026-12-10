@@ -1,0 +1,18 @@
+{
+  "id": "c687a320",
+  "name": "Auth Hero Copy",
+  "tag": "div",
+  "parentId": "34d5de3e",
+  "children": [
+    "613a9c49",
+    "86b04ed2"
+  ],
+  "text": "",
+  "styles": {
+    "width": "540px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dd732dcc",
+  "name": "GLOBAL · Windows Store · Key …",
+  "tag": "span",
+  "parentId": "935c33c2",
+  "children": [],
+  "text": "GLOBAL · Windows Store · Key Revealed",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal)"
+  },
+  "attrs": {}
+}

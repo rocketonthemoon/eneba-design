@@ -1,0 +1,19 @@
+{
+  "id": "3c11122f",
+  "name": "Keys List",
+  "tag": "div",
+  "parentId": "cb502765",
+  "children": [
+    "3bc16b50",
+    "1672590f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "800px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

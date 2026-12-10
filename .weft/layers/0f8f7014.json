@@ -1,0 +1,14 @@
+{
+  "id": "0f8f7014",
+  "name": "Create account",
+  "tag": "h1",
+  "parentId": "ba64bb64",
+  "children": [],
+  "text": "Create account",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

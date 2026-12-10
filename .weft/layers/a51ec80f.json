@@ -1,0 +1,14 @@
+{
+  "id": "a51ec80f",
+  "name": "Activation Guide",
+  "tag": "h2",
+  "parentId": "8166ff72",
+  "children": [],
+  "text": "Activation Guide",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

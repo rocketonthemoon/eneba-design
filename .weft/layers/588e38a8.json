@@ -1,0 +1,19 @@
+{
+  "id": "588e38a8",
+  "name": "heart-filled",
+  "tag": "svg",
+  "parentId": "969741cd",
+  "children": [
+    "b96d97a6"
+  ],
+  "text": "",
+  "styles": {
+    "width": "20px",
+    "height": "20px",
+    "color": "var(--color-danger)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f3180576",
+  "name": "Auth Footer",
+  "tag": "footer",
+  "parentId": "e5d1d091",
+  "children": [
+    "085535fe",
+    "1cbc9dba",
+    "ae21174b",
+    "0f423eca",
+    "e35b8991",
+    "16bfa9af"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-12) var(--space-20)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-12)",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

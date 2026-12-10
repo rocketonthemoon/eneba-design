@@ -1,0 +1,19 @@
+{
+  "id": "20a9b5b8",
+  "name": "Mobile Auth Card",
+  "tag": "section",
+  "parentId": "e595eab7",
+  "children": [
+    "bfba6138",
+    "ba64bb64"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

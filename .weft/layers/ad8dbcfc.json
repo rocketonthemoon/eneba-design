@@ -1,0 +1,21 @@
+{
+  "id": "ad8dbcfc",
+  "name": "GLOBAL",
+  "tag": "span",
+  "parentId": "db54b74f",
+  "children": [],
+  "text": "UNITED KINGDOM",
+  "classes": [
+    "eneba-card-region",
+    "eneba-card-region--warn"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "region",
+  "componentRootId": "2cd2aa92",
+  "componentOverrides": {
+    "text": true,
+    "classes": true
+  },
+  "styles": {},
+  "attrs": {}
+}
