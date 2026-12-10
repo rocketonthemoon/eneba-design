@@ -1,0 +1,19 @@
+{
+  "id": "4cc55ee9",
+  "name": "Payment Main",
+  "tag": "section",
+  "parentId": "108712d5",
+  "children": [
+    "f8744dfb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-16)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "6db14bbe",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "2eb277f0",
+  "children": [
+    "5324420d",
+    "6e8e773d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "styles": {
+    "backgroundColor": "var(--color-bg-offer-hover)",
+    "borderColor": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

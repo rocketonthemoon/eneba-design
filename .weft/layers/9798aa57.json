@@ -1,0 +1,16 @@
+{
+  "id": "9798aa57",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "7380c31c",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "5px solid var(--color-yellow)",
+    "backgroundColor": "var(--color-bg-card)"
+  },
+  "attrs": {}
+}

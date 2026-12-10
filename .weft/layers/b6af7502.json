@@ -1,0 +1,13 @@
+{
+  "id": "b6af7502",
+  "name": "Fast checkout",
+  "tag": "span",
+  "parentId": "483833d2",
+  "children": [],
+  "text": "Fast checkout",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

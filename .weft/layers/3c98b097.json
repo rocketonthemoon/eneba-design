@@ -1,0 +1,20 @@
+{
+  "id": "3c98b097",
+  "name": "Safe Checkout Card",
+  "tag": "div",
+  "parentId": "f7f5991a",
+  "children": [
+    "8cb27d9d",
+    "b1afddd4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "350px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

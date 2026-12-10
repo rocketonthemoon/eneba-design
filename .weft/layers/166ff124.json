@@ -1,0 +1,23 @@
+{
+  "id": "166ff124",
+  "name": "Checkout Stepper",
+  "tag": "div",
+  "parentId": "501b939c",
+  "children": [
+    "125c16ee",
+    "ede2280a",
+    "7e1495c8",
+    "0abad711",
+    "9152f951"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k14",
+  "componentRootId": "041ee645",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

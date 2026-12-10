@@ -1,0 +1,20 @@
+{
+  "id": "2b418dda",
+  "name": "PayPal",
+  "tag": "button",
+  "parentId": "f127c737",
+  "children": [],
+  "text": "PayPal",
+  "styles": {
+    "width": "100%",
+    "height": "38px",
+    "border": "none",
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "#003087",
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

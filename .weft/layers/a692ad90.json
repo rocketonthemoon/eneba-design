@@ -1,0 +1,14 @@
+{
+  "id": "a692ad90",
+  "name": "Minecraft (PC) Key",
+  "tag": "span",
+  "parentId": "b1ec8a64",
+  "children": [],
+  "text": "Minecraft (PC) Key",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

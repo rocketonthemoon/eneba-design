@@ -1,0 +1,15 @@
+{
+  "id": "59960fc2",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "c836611c",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "2px solid var(--color-border-muted)"
+  },
+  "attrs": {}
+}

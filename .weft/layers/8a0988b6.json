@@ -1,0 +1,22 @@
+{
+  "id": "8a0988b6",
+  "name": "✓",
+  "tag": "div",
+  "parentId": "bd9a2e2c",
+  "children": [],
+  "text": "✓",
+  "styles": {
+    "width": "28px",
+    "height": "28px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "1px solid var(--color-teal)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "color": "var(--color-teal-bright)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "daaeb78b",
+  "name": "Checkout summary",
+  "tag": "h2",
+  "parentId": "5e5da248",
+  "children": [],
+  "text": "Checkout summary",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

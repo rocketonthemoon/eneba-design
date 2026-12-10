@@ -1,0 +1,14 @@
+{
+  "id": "a307d402",
+  "name": "My shopping cart",
+  "tag": "span",
+  "parentId": "b3a43a27",
+  "children": [],
+  "text": "My shopping cart",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "c9fa40ee",
+  "name": "Windows",
+  "tag": "strong",
+  "parentId": "c9689779",
+  "children": [],
+  "text": "Windows",
+  "styles": {
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

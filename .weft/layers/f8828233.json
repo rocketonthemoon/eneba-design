@@ -1,0 +1,21 @@
+{
+  "id": "f8828233",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "5e5da248",
+  "children": [
+    "a1118a84",
+    "c4e044f5",
+    "06676802",
+    "2c38a932"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "borderBottom": "1px solid var(--color-border-subtle)",
+    "paddingBottom": "var(--space-6)"
+  },
+  "attrs": {}
+}

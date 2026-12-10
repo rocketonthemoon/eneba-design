@@ -1,0 +1,26 @@
+{
+  "id": "4c1eb0d3",
+  "name": "Product Detail — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "7503e96d",
+  "children": [
+    "7ac28943",
+    "c48e8ae0",
+    "1df11982"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

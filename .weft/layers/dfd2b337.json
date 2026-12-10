@@ -1,0 +1,13 @@
+{
+  "id": "dfd2b337",
+  "name": "Check region restrictions",
+  "tag": "span",
+  "parentId": "31a7dfac",
+  "children": [],
+  "text": "Check region restrictions",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7c322bdb",
+  "name": "eneba-logo",
+  "tag": "svg",
+  "parentId": "d6c37019",
+  "children": [
+    "30b9240b",
+    "73eb75c1",
+    "d04cd864",
+    "83b75642",
+    "b6d2e100",
+    "30be9bec",
+    "a3793c8a",
+    "8b0c2f79",
+    "96c60f12",
+    "d221a106"
+  ],
+  "text": "",
+  "styles": {
+    "width": "110px",
+    "height": "34px"
+  },
+  "attrs": {
+    "viewBox": "0 0 221.97 69"
+  }
+}

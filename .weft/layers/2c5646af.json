@@ -1,0 +1,16 @@
+{
+  "id": "2c5646af",
+  "name": "2",
+  "tag": "div",
+  "parentId": "7e1495c8",
+  "children": [],
+  "text": "2",
+  "classes": [
+    "eneba-checkout-step"
+  ],
+  "componentId": "eneba-checkout-header",
+  "componentKey": "step2-dot",
+  "componentRootId": "041ee645",
+  "styles": {},
+  "attrs": {}
+}

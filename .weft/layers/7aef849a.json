@@ -1,0 +1,14 @@
+{
+  "id": "7aef849a",
+  "name": "Total",
+  "tag": "span",
+  "parentId": "7ae514ca",
+  "children": [],
+  "text": "Total",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

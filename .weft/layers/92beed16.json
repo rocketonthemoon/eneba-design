@@ -1,0 +1,18 @@
+{
+  "id": "92beed16",
+  "name": "Register",
+  "tag": "a",
+  "parentId": "6934de95",
+  "children": [],
+  "text": "Register",
+  "componentId": "eneba-header",
+  "componentKey": "k36",
+  "componentRootId": "7ac28943",
+  "styles": {
+    "color": "var(--color-text)",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "36e3c3f3",
+  "name": "Product Hero Summary",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "6eaae953",
+    "6eeea815"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-10)",
+    "alignItems": "flex-start"
+  },
+  "attrs": {}
+}

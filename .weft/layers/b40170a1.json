@@ -1,0 +1,14 @@
+{
+  "id": "b40170a1",
+  "name": "Your shopping cart is empty",
+  "tag": "span",
+  "parentId": "a5e1fb7d",
+  "children": [],
+  "text": "Your shopping cart is empty",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

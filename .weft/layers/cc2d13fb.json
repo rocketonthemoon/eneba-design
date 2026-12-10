@@ -1,0 +1,19 @@
+{
+  "id": "cc2d13fb",
+  "name": "Apply",
+  "tag": "button",
+  "parentId": "21ab5e29",
+  "children": [],
+  "text": "Apply",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "90px",
+    "height": "36px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

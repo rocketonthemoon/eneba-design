@@ -1,0 +1,13 @@
+{
+  "id": "e0c51730",
+  "name": "GLOBAL · Qty 1",
+  "tag": "span",
+  "parentId": "b1ec8a64",
+  "children": [],
+  "text": "GLOBAL · Qty 1",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-teal-bright)"
+  },
+  "attrs": {}
+}

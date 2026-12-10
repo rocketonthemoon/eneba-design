@@ -1,0 +1,14 @@
+{
+  "id": "996a5a40",
+  "name": "Global",
+  "tag": "span",
+  "parentId": "31a7dfac",
+  "children": [],
+  "text": "Global",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

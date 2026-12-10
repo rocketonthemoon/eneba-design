@@ -1,0 +1,20 @@
+{
+  "id": "4f4761d2",
+  "name": "Cart Items Column",
+  "tag": "div",
+  "parentId": "4ed8b37d",
+  "children": [
+    "8d15a5a7",
+    "d648fba3",
+    "a98811a4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "800px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

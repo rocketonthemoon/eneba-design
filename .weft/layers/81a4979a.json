@@ -1,0 +1,21 @@
+{
+  "id": "81a4979a",
+  "name": "menu",
+  "tag": "svg",
+  "parentId": "77f24e53",
+  "children": [
+    "e76e7ee0"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k40",
+  "componentRootId": "7ac28943",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

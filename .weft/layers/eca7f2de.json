@@ -1,0 +1,20 @@
+{
+  "id": "eca7f2de",
+  "name": "Payment Card Selected",
+  "tag": "div",
+  "parentId": "f73169c2",
+  "children": [
+    "11ec03b4",
+    "8b107b03"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-payment-option",
+    "eneba-payment-option--selected"
+  ],
+  "styles": {
+    "flexDirection": "column",
+    "alignItems": "stretch"
+  },
+  "attrs": {}
+}

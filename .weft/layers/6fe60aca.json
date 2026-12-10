@@ -1,0 +1,19 @@
+{
+  "id": "6fe60aca",
+  "name": "Cart Main",
+  "tag": "section",
+  "parentId": "05b4daba",
+  "children": [
+    "b81d5f76"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "var(--space-16)",
+    "paddingBottom": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

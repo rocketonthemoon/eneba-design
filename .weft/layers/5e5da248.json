@@ -1,0 +1,25 @@
+{
+  "id": "5e5da248",
+  "name": "Checkout Final Summary",
+  "tag": "div",
+  "parentId": "36415850",
+  "children": [
+    "daaeb78b",
+    "f8828233",
+    "7ae514ca",
+    "83866e8b",
+    "2be4c033"
+  ],
+  "text": "",
+  "styles": {
+    "width": "376px",
+    "backgroundColor": "var(--color-bg-tile)",
+    "boxShadow": "var(--shadow-tile)",
+    "padding": "var(--space-12)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

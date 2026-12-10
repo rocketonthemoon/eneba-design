@@ -1,0 +1,13 @@
+{
+  "id": "05d6ebd4",
+  "name": "BTC, ETH, USDC",
+  "tag": "span",
+  "parentId": "7f1738ae",
+  "children": [],
+  "text": "BTC, ETH, USDC",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

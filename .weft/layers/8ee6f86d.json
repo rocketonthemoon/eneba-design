@@ -1,0 +1,14 @@
+{
+  "id": "8ee6f86d",
+  "name": "Digital key",
+  "tag": "span",
+  "parentId": "7f7699b4",
+  "children": [],
+  "text": "Digital key",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

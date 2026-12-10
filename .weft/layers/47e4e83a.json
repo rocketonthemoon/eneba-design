@@ -1,0 +1,16 @@
+{
+  "id": "47e4e83a",
+  "name": "Search for games, top-ups and…",
+  "tag": "span",
+  "parentId": "cc414c44",
+  "children": [],
+  "text": "Search for games, top-ups and more",
+  "classes": [
+    "eneba-search-text"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "search-placeholder",
+  "componentRootId": "7ac28943",
+  "styles": {},
+  "attrs": {}
+}

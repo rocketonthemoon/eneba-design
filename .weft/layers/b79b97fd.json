@@ -1,0 +1,21 @@
+{
+  "id": "b79b97fd",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "b1b4b944",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k21",
+  "componentRootId": "041ee645",
+  "styles": {
+    "width": "18px",
+    "height": "13px",
+    "borderRadius": "var(--radius-pill)",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/0d979506.svg",
+    "alt": "LT"
+  }
+}

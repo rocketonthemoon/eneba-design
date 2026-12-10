@@ -1,0 +1,14 @@
+{
+  "id": "466194cc",
+  "name": "22 other offers",
+  "tag": "h2",
+  "parentId": "99737a6c",
+  "children": [],
+  "text": "22 other offers",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

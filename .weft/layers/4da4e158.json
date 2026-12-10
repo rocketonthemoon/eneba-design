@@ -1,0 +1,17 @@
+{
+  "id": "4da4e158",
+  "name": "Cart",
+  "tag": "span",
+  "parentId": "125c16ee",
+  "children": [],
+  "text": "Cart",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "step1-label",
+  "componentRootId": "041ee645",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d72293dd",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "3b281c73",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "28px",
+    "height": "28px",
+    "objectFit": "contain",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/51622022.png",
+    "alt": "Windows"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "125c16ee",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "166ff124",
+  "children": [
+    "ffa91d26",
+    "4da4e158"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k15",
+  "componentRootId": "041ee645",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

@@ -19,6 +19,19 @@ Open any screen's HTML file in a browser to see it.
 | --- | --- | --- |
 | Eneba Design System & Component States | 1440px × fit-content | [design-system-states/eneba-design-system-component-states.html](design-system-states/eneba-design-system-component-states.html) |
 
+### Product Detail
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Product Detail — Desktop (1440px) | 1440px × fit-content | [product-detail/product-detail-desktop-1440px.html](product-detail/product-detail-desktop-1440px.html) |
+
+### Cart & Checkout
+
+| Screen | Size | File |
+| --- | --- | --- |
+| Cart — Step 1 (1440px) | 1440px × fit-content | [cart-checkout/cart-step-1-1440px.html](cart-checkout/cart-step-1-1440px.html) |
+| Checkout Payment — Step 2 (1440px) | 1440px × fit-content | [cart-checkout/checkout-payment-step-2-1440px.html](cart-checkout/checkout-payment-step-2-1440px.html) |
+
 ## What's in here
 
 - **One folder per page**, with an HTML file per screen.

@@ -1,0 +1,18 @@
+{
+  "id": "cb395097",
+  "name": "trustpilot-star",
+  "tag": "svg",
+  "parentId": "c620c166",
+  "children": [
+    "4d68d864"
+  ],
+  "text": "",
+  "styles": {
+    "width": "11px",
+    "height": "11px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24"
+  }
+}

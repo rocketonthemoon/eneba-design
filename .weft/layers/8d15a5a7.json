@@ -1,0 +1,21 @@
+{
+  "id": "8d15a5a7",
+  "name": "Cart Item 1",
+  "tag": "div",
+  "parentId": "4f4761d2",
+  "children": [
+    "ea989afc",
+    "6b9ccd67"
+  ],
+  "text": "",
+  "styles": {
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

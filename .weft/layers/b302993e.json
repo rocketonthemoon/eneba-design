@@ -1,0 +1,16 @@
+{
+  "id": "b302993e",
+  "name": "G Pay",
+  "tag": "span",
+  "parentId": "486ecba6",
+  "children": [],
+  "text": "G Pay",
+  "styles": {
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "#3c4043",
+    "padding": "4px 8px",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

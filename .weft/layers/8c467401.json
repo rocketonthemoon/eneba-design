@@ -1,0 +1,20 @@
+{
+  "id": "8c467401",
+  "name": "Digital Imperium",
+  "tag": "span",
+  "parentId": "5e9479ba",
+  "children": [],
+  "text": "Featured offer · Verified by Eneba",
+  "componentId": "eneba-offer-row",
+  "componentKey": "seller-name",
+  "componentRootId": "bbb01c6a",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

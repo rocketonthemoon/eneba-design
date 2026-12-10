@@ -1,0 +1,15 @@
+{
+  "id": "489e9346",
+  "name": "Continue shopping",
+  "tag": "button",
+  "parentId": "720c123b",
+  "children": [],
+  "text": "Continue shopping",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

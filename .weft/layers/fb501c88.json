@@ -1,0 +1,13 @@
+{
+  "id": "fb501c88",
+  "name": "Can be activated in Lithuania",
+  "tag": "span",
+  "parentId": "31a7dfac",
+  "children": [],
+  "text": "Can be activated in Lithuania",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

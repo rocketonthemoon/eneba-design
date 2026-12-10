@@ -1,0 +1,14 @@
+{
+  "id": "3e9d10b9",
+  "name": "Shopping on Eneba is risk-fre…",
+  "tag": "span",
+  "parentId": "5a7fb5d4",
+  "children": [],
+  "text": "Shopping on Eneba is risk-free \u0026 easy! ",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "108712d5",
+  "name": "Checkout Payment — Step 2 (1440px)",
+  "tag": "div",
+  "parentId": "888f5d8d",
+  "children": [
+    "2fa2bcc5",
+    "4cc55ee9",
+    "ff2f5585"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

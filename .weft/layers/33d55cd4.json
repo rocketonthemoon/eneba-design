@@ -1,0 +1,25 @@
+{
+  "id": "33d55cd4",
+  "name": "eneba-mark",
+  "tag": "svg",
+  "parentId": "b5113ec6",
+  "children": [
+    "203b5168",
+    "5154113f",
+    "a3ae2979",
+    "6114f1a2",
+    "fb52b637",
+    "2c48d32e",
+    "f32e5055",
+    "62e5b889",
+    "b4786c1c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px"
+  },
+  "attrs": {
+    "viewBox": "0 0 69 69"
+  }
+}

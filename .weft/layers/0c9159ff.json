@@ -1,0 +1,20 @@
+{
+  "id": "0c9159ff",
+  "name": "Important Notice",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "d8cb9721",
+    "25addc80"
+  ],
+  "text": "",
+  "styles": {
+    "border": "1px solid var(--color-yellow)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "padding": "var(--space-8) var(--space-10)",
+    "display": "flex",
+    "alignItems": "flex-start",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

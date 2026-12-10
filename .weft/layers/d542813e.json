@@ -1,0 +1,21 @@
+{
+  "id": "d542813e",
+  "name": "PDP Left Column",
+  "tag": "div",
+  "parentId": "0418c750",
+  "children": [
+    "36e3c3f3",
+    "0c9159ff",
+    "4a92d864",
+    "5aa2dff9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "830px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

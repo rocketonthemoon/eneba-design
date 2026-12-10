@@ -1,0 +1,18 @@
+{
+  "id": "0418c750",
+  "name": "PDP Two Columns",
+  "tag": "div",
+  "parentId": "ed99759e",
+  "children": [
+    "d542813e",
+    "f7f5991a"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-start",
+    "gap": "var(--space-10)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

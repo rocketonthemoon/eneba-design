@@ -1,0 +1,20 @@
+{
+  "id": "291bc199",
+  "name": "14% Cashback",
+  "tag": "span",
+  "parentId": "7067afdc",
+  "children": [],
+  "text": "6% Cashback",
+  "componentId": "eneba-offer-row",
+  "componentKey": "offer-tag",
+  "componentRootId": "4151526a",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

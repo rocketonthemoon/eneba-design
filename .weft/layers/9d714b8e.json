@@ -1,0 +1,19 @@
+{
+  "id": "9d714b8e",
+  "name": "Offer \u0026 Modal States Column",
+  "tag": "div",
+  "parentId": "4ac71d23",
+  "children": [
+    "52d34d32",
+    "2eb277f0",
+    "720c123b"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ea2f3cf7",
+  "name": "€35.10",
+  "tag": "span",
+  "parentId": "3ae87dac",
+  "children": [],
+  "text": "€35.10",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

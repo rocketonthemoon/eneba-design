@@ -1,0 +1,20 @@
+{
+  "id": "5aa2dff9",
+  "name": "Other Offers List",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "99737a6c",
+    "0af7cc85",
+    "d8e858a4",
+    "d648a4b8",
+    "9d13c02b"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

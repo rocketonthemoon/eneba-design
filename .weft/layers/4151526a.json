@@ -1,0 +1,21 @@
+{
+  "id": "4151526a",
+  "name": "Offer Digital Imperium",
+  "tag": "div",
+  "parentId": "4a92d864",
+  "children": [
+    "a2bcfbfb",
+    "6a943d69"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

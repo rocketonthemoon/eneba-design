@@ -1,0 +1,18 @@
+{
+  "id": "34c0ce76",
+  "name": "Featured Offer Box",
+  "tag": "div",
+  "parentId": "f7f5991a",
+  "children": [
+    "b9ab3aa4",
+    "e16463f4",
+    "f127c737",
+    "72af0a0c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-featured-box"
+  ],
+  "styles": {},
+  "attrs": {}
+}

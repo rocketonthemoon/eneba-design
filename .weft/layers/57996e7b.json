@@ -1,0 +1,14 @@
+{
+  "id": "57996e7b",
+  "name": "Safe Checkout Guaranteed",
+  "tag": "span",
+  "parentId": "8cb27d9d",
+  "children": [],
+  "text": "Safe Checkout Guaranteed",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

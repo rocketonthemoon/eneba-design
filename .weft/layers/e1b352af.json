@@ -1,0 +1,24 @@
+{
+  "id": "e1b352af",
+  "name": "search",
+  "tag": "svg",
+  "parentId": "cc414c44",
+  "children": [
+    "eae87df0",
+    "724e1e25"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k16",
+  "componentRootId": "7ac28943",
+  "styles": {
+    "width": "20px",
+    "height": "20px",
+    "color": "var(--color-text)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

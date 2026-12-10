@@ -1,0 +1,21 @@
+{
+  "id": "195e0d07",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "61df71ba",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k21",
+  "componentRootId": "7ac28943",
+  "styles": {
+    "width": "18px",
+    "height": "13px",
+    "borderRadius": "var(--radius-pill)",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/0d979506.svg",
+    "alt": "LT"
+  }
+}

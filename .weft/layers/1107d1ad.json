@@ -1,0 +1,16 @@
+{
+  "id": "1107d1ad",
+  "name": "VISA",
+  "tag": "span",
+  "parentId": "486ecba6",
+  "children": [],
+  "text": "VISA",
+  "styles": {
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "#1a1f71",
+    "padding": "4px 8px",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

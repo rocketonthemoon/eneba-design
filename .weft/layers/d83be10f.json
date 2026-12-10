@@ -1,0 +1,13 @@
+{
+  "id": "d83be10f",
+  "name": "Cashback deal",
+  "tag": "span",
+  "parentId": "bfc22a2c",
+  "children": [],
+  "text": "Cashback deal",
+  "classes": [
+    "eneba-badge-deal"
+  ],
+  "styles": {},
+  "attrs": {}
+}

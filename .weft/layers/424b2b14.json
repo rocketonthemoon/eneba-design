@@ -1,0 +1,17 @@
+{
+  "id": "424b2b14",
+  "name": "★ 9.83 Superb rating",
+  "tag": "span",
+  "parentId": "03fc2627",
+  "children": [],
+  "text": "★ 9.83 Superb rating",
+  "componentId": "eneba-offer-row",
+  "componentKey": "seller-rating",
+  "componentRootId": "4151526a",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

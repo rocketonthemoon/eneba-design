@@ -1,0 +1,14 @@
+{
+  "id": "4a184662",
+  "name": "Bank Card (Visa / Mastercard)",
+  "tag": "span",
+  "parentId": "7380c31c",
+  "children": [],
+  "text": "Bank Card (Visa / Mastercard)",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

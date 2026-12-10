@@ -1,0 +1,15 @@
+{
+  "id": "d219a52d",
+  "name": "Load 19 more offers",
+  "tag": "button",
+  "parentId": "9d13c02b",
+  "children": [],
+  "text": "Load 19 more offers",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

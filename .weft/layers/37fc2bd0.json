@@ -1,0 +1,28 @@
+{
+  "id": "37fc2bd0",
+  "name": "Categories Drawer Spec",
+  "tag": "div",
+  "parentId": "4ac71d23",
+  "children": [
+    "d6c37019",
+    "574551d5",
+    "75a72b79",
+    "11ead3b9",
+    "4a528e1a",
+    "56d567b1",
+    "64737753"
+  ],
+  "text": "",
+  "styles": {
+    "width": "300px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "border": "1px solid var(--color-border-subtle)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "padding": "var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

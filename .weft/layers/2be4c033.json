@@ -1,0 +1,14 @@
+{
+  "id": "2be4c033",
+  "name": "256-bit SSL encrypted · Insta…",
+  "tag": "span",
+  "parentId": "5e5da248",
+  "children": [],
+  "text": "256-bit SSL encrypted · Instant key delivery",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-secondary)",
+    "textAlign": "center"
+  },
+  "attrs": {}
+}

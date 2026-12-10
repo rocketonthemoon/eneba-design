@@ -1,0 +1,23 @@
+{
+  "id": "2fa2bcc5",
+  "name": "Payment Stepper Header",
+  "tag": "header",
+  "parentId": "108712d5",
+  "children": [
+    "a29f4b14"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "1440px",
+    "height": "76px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

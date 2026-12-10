@@ -1,0 +1,24 @@
+{
+  "id": "1880a4c0",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a2bcfbfb",
+  "children": [
+    "c7fe0e2f"
+  ],
+  "text": "",
+  "componentId": "eneba-offer-row",
+  "componentKey": "k2",
+  "componentRootId": "4151526a",
+  "styles": {
+    "width": "40px",
+    "height": "40px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-card)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

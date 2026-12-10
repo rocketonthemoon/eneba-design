@@ -1,0 +1,14 @@
+{
+  "id": "72b4bdbd",
+  "name": "NAV BAR HOVER + ACTIVE",
+  "tag": "span",
+  "parentId": "52d34d32",
+  "children": [],
+  "text": "NAV BAR HOVER + ACTIVE",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

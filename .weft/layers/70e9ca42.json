@@ -1,0 +1,13 @@
+{
+  "id": "70e9ca42",
+  "name": "It seems you haven’t chosen y…",
+  "tag": "span",
+  "parentId": "a5e1fb7d",
+  "children": [],
+  "text": "It seems you haven’t chosen your products yet",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "72ea1d66",
+  "name": "Payment Option Wallet",
+  "tag": "div",
+  "parentId": "f73169c2",
+  "children": [
+    "c836611c",
+    "4caf8222"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-payment-option"
+  ],
+  "styles": {},
+  "attrs": {}
+}

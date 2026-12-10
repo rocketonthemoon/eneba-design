@@ -1,0 +1,19 @@
+{
+  "id": "7c1dcd3b",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "259c46dd",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "68px",
+    "height": "94px",
+    "objectFit": "cover",
+    "display": "block",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/61b5e001.jpg",
+    "alt": "Roblox"
+  }
+}

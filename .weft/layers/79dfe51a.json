@@ -1,0 +1,14 @@
+{
+  "id": "79dfe51a",
+  "name": "SCAMADVISER",
+  "tag": "span",
+  "parentId": "b1afddd4",
+  "children": [],
+  "text": "SCAMADVISER",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

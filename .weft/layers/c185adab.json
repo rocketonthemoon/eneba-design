@@ -1,0 +1,14 @@
+{
+  "id": "c185adab",
+  "name": "€29.99",
+  "tag": "span",
+  "parentId": "b121aaeb",
+  "children": [],
+  "text": "€29.99",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)",
+    "textDecoration": "line-through"
+  },
+  "attrs": {}
+}

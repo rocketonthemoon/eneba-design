@@ -1,0 +1,14 @@
+{
+  "id": "ad9d224c",
+  "name": "GLOBAL · Roblox · Lotkeys",
+  "tag": "span",
+  "parentId": "5986670a",
+  "children": [],
+  "text": "GLOBAL · Roblox · Lotkeys",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal)"
+  },
+  "attrs": {}
+}

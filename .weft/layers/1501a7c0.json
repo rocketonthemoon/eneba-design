@@ -1,0 +1,13 @@
+{
+  "id": "1501a7c0",
+  "name": "Categories Slide-Out Drawer, …",
+  "tag": "span",
+  "parentId": "78db8115",
+  "children": [],
+  "text": "Categories Slide-Out Drawer, Nav Hover, Offer Row Hover, Cart Popovers (Empty \u0026 Populated), and Out-of-Stock Modal",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

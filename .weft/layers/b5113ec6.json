@@ -1,0 +1,24 @@
+{
+  "id": "b5113ec6",
+  "name": "Breadcrumbs",
+  "tag": "div",
+  "parentId": "ed99759e",
+  "children": [
+    "33d55cd4",
+    "1ebe2d25",
+    "ec9b083c",
+    "1bd4e907",
+    "60bc7cd0",
+    "8562bb61",
+    "26a7ae9f"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

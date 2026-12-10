@@ -1,0 +1,14 @@
+{
+  "id": "b84d0214",
+  "name": "€16.81",
+  "tag": "span",
+  "parentId": "747ffdbe",
+  "children": [],
+  "text": "€16.81",
+  "styles": {
+    "fontSize": "var(--fs-30)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "10bb1761",
+  "name": "+",
+  "tag": "button",
+  "parentId": "b38cb97e",
+  "children": [],
+  "text": "+",
+  "styles": {
+    "width": "30px",
+    "height": "32px",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

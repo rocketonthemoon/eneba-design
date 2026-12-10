@@ -1,0 +1,14 @@
+{
+  "id": "08a34f8d",
+  "name": "Delivery email for digital keys",
+  "tag": "span",
+  "parentId": "1eefafc9",
+  "children": [],
+  "text": "Delivery email for digital keys",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

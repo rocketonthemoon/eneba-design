@@ -1,0 +1,14 @@
+{
+  "id": "95649e7b",
+  "name": "Order summary",
+  "tag": "h2",
+  "parentId": "e6e6094b",
+  "children": [],
+  "text": "Order summary",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

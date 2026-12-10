@@ -1,0 +1,14 @@
+{
+  "id": "58edbb31",
+  "name": "Important Notice:",
+  "tag": "span",
+  "parentId": "25addc80",
+  "children": [],
+  "text": "Important Notice:",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

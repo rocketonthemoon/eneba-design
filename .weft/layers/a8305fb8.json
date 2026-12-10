@@ -1,0 +1,16 @@
+{
+  "id": "a8305fb8",
+  "name": "Row",
+  "tag": "span",
+  "parentId": "3729d4f4",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "8px",
+    "height": "8px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-teal-bright)",
+    "display": "flex"
+  },
+  "attrs": {}
+}

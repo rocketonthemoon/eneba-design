@@ -1,0 +1,17 @@
+{
+  "id": "985bbdf0",
+  "name": "Get your product",
+  "tag": "span",
+  "parentId": "9152f951",
+  "children": [],
+  "text": "Get your product",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "step3-label",
+  "componentRootId": "041ee645",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

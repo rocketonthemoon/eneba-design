@@ -1,0 +1,20 @@
+{
+  "id": "f7f5991a",
+  "name": "PDP Right Sidebar",
+  "tag": "div",
+  "parentId": "0418c750",
+  "children": [
+    "7f2ee308",
+    "34c0ce76",
+    "3c98b097"
+  ],
+  "text": "",
+  "styles": {
+    "width": "350px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

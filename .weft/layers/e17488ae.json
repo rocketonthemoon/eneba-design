@@ -1,0 +1,16 @@
+{
+  "id": "e17488ae",
+  "name": "1",
+  "tag": "span",
+  "parentId": "b38cb97e",
+  "children": [],
+  "text": "1",
+  "styles": {
+    "width": "28px",
+    "textAlign": "center",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

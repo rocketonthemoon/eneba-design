@@ -1,0 +1,23 @@
+{
+  "id": "48d60b2a",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a29f4b14",
+  "children": [
+    "0e69ad32",
+    "04f0444f"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k20",
+  "componentRootId": "2fa2bcc5",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

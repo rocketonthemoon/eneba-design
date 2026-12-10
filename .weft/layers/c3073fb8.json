@@ -1,0 +1,28 @@
+{
+  "id": "c3073fb8",
+  "name": "eneba-mark",
+  "tag": "svg",
+  "parentId": "b6c33d8e",
+  "children": [
+    "598955b3",
+    "601a2659",
+    "3325fd81",
+    "773fe74b",
+    "b66bcf45",
+    "ec20e159",
+    "a3570b33",
+    "9954c767",
+    "bd7ea321"
+  ],
+  "text": "",
+  "componentId": "eneba-offer-row",
+  "componentKey": "k3",
+  "componentRootId": "d648a4b8",
+  "styles": {
+    "width": "24px",
+    "height": "24px"
+  },
+  "attrs": {
+    "viewBox": "0 0 69 69"
+  }
+}

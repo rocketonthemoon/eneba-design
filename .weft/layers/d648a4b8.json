@@ -1,0 +1,21 @@
+{
+  "id": "d648a4b8",
+  "name": "Offer Big Games",
+  "tag": "div",
+  "parentId": "5aa2dff9",
+  "children": [
+    "23ef46ac",
+    "046b868c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

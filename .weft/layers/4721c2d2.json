@@ -1,0 +1,24 @@
+{
+  "id": "4721c2d2",
+  "name": "✓",
+  "tag": "span",
+  "parentId": "0820a3bb",
+  "children": [],
+  "text": "✓",
+  "componentId": "eneba-offer-row",
+  "componentKey": "k15",
+  "componentRootId": "4151526a",
+  "styles": {
+    "width": "14px",
+    "height": "14px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-teal)",
+    "color": "var(--color-text-black)",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

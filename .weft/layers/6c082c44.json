@@ -1,0 +1,14 @@
+{
+  "id": "6c082c44",
+  "name": "GLOBAL · Windows Store · Veri…",
+  "tag": "span",
+  "parentId": "65430860",
+  "children": [],
+  "text": "GLOBAL · Windows Store · Verified by Eneba",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-teal)"
+  },
+  "attrs": {}
+}

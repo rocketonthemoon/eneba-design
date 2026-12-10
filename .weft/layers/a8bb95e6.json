@@ -1,0 +1,16 @@
+{
+  "id": "a8bb95e6",
+  "name": "Apple Pay",
+  "tag": "span",
+  "parentId": "486ecba6",
+  "children": [],
+  "text": "Apple Pay",
+  "styles": {
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "#111827",
+    "padding": "4px 8px",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

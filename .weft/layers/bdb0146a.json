@@ -1,0 +1,14 @@
+{
+  "id": "bdb0146a",
+  "name": "Instant · No hidden fee",
+  "tag": "span",
+  "parentId": "11ec03b4",
+  "children": [],
+  "text": "Instant · No hidden fee",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

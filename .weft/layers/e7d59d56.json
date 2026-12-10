@@ -1,0 +1,14 @@
+{
+  "id": "e7d59d56",
+  "name": "Got a discount code?",
+  "tag": "span",
+  "parentId": "a98811a4",
+  "children": [],
+  "text": "Got a discount code?",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

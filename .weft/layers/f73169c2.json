@@ -1,0 +1,22 @@
+{
+  "id": "f73169c2",
+  "name": "Payment Methods Column",
+  "tag": "div",
+  "parentId": "36415850",
+  "children": [
+    "1eefafc9",
+    "eca7f2de",
+    "72ea1d66",
+    "483833d2",
+    "7f1738ae"
+  ],
+  "text": "",
+  "styles": {
+    "width": "800px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

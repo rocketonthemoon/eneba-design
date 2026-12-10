@@ -1,0 +1,15 @@
+{
+  "id": "574551d5",
+  "name": "All offers",
+  "tag": "div",
+  "parentId": "37fc2bd0",
+  "children": [],
+  "text": "All offers",
+  "styles": {
+    "padding": "var(--space-4) var(--space-5)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

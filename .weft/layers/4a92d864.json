@@ -1,0 +1,18 @@
+{
+  "id": "4a92d864",
+  "name": "Recommended Offers List",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "7a13be01",
+    "bbb01c6a",
+    "4151526a"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

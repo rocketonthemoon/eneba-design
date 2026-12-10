@@ -1,0 +1,23 @@
+{
+  "id": "720c123b",
+  "name": "Out of Stock Modal",
+  "tag": "div",
+  "parentId": "9d714b8e",
+  "children": [
+    "0cd50ed5",
+    "78d31ed7",
+    "489e9346"
+  ],
+  "text": "",
+  "styles": {
+    "backgroundColor": "var(--color-bg-primary)",
+    "border": "1px solid var(--color-border-subtle)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "padding": "var(--space-12)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

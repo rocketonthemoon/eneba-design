@@ -1,0 +1,23 @@
+{
+  "id": "efb46771",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "7ad74991",
+  "children": [
+    "1d981c68",
+    "4189aa32"
+  ],
+  "text": "",
+  "styles": {
+    "width": "46px",
+    "height": "56px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-2)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

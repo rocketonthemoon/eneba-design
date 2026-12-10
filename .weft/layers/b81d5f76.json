@@ -1,0 +1,18 @@
+{
+  "id": "b81d5f76",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "6fe60aca",
+  "children": [
+    "9d86af1a",
+    "4ed8b37d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-container"
+  ],
+  "styles": {
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "8df0ec3b",
+  "name": "Buy now",
+  "tag": "button",
+  "parentId": "52b355b1",
+  "children": [],
+  "text": "Buy now",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "flex": "1",
+    "height": "38px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

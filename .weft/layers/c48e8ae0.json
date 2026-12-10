@@ -1,0 +1,19 @@
+{
+  "id": "c48e8ae0",
+  "name": "PDP Body",
+  "tag": "section",
+  "parentId": "4c1eb0d3",
+  "children": [
+    "ed99759e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingTop": "var(--space-10)",
+    "paddingBottom": "var(--space-20)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

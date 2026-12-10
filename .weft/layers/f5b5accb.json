@@ -1,0 +1,20 @@
+{
+  "id": "f5b5accb",
+  "name": "Digital Imperium",
+  "tag": "span",
+  "parentId": "48458aef",
+  "children": [],
+  "text": "Lotkeys",
+  "componentId": "eneba-offer-row",
+  "componentKey": "seller-name",
+  "componentRootId": "0af7cc85",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "56a2d66c",
+  "name": "Buy now",
+  "tag": "button",
+  "parentId": "adffec9d",
+  "children": [],
+  "text": "Buy now",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "k24",
+  "componentRootId": "d8e858a4",
+  "styles": {
+    "width": "96px",
+    "height": "35px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

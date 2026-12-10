@@ -1,0 +1,13 @@
+{
+  "id": "48f05007",
+  "name": "Digital edition (CD-KEY)",
+  "tag": "span",
+  "parentId": "7f7699b4",
+  "children": [],
+  "text": "Digital edition (CD-KEY)",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

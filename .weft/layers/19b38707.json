@@ -1,0 +1,14 @@
+{
+  "id": "19b38707",
+  "name": "Apple Pay / Google Pay / Crypto",
+  "tag": "span",
+  "parentId": "c2b6c12d",
+  "children": [],
+  "text": "Apple Pay / Google Pay / Crypto",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

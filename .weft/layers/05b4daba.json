@@ -1,0 +1,26 @@
+{
+  "id": "05b4daba",
+  "name": "Cart — Step 1 (1440px)",
+  "tag": "div",
+  "parentId": "888f5d8d",
+  "children": [
+    "041ee645",
+    "6fe60aca",
+    "943c388a"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

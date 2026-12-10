@@ -1,0 +1,19 @@
+{
+  "id": "544d13b2",
+  "name": "Cart Popovers Column",
+  "tag": "div",
+  "parentId": "4ac71d23",
+  "children": [
+    "b051c23c",
+    "9800fa22"
+  ],
+  "text": "",
+  "styles": {
+    "width": "360px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

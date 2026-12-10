@@ -1,0 +1,13 @@
+{
+  "id": "cd758246",
+  "name": "Trust score 100/100",
+  "tag": "span",
+  "parentId": "b1afddd4",
+  "children": [],
+  "text": "Trust score 100/100",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

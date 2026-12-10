@@ -1,0 +1,13 @@
+{
+  "id": "e0e15ddd",
+  "name": "Get an instant refund for unv…",
+  "tag": "span",
+  "parentId": "4d0a1861",
+  "children": [],
+  "text": "Get an instant refund for unviewed keys",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

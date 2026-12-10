@@ -1,0 +1,23 @@
+{
+  "id": "92b3453d",
+  "name": "info-circle",
+  "tag": "svg",
+  "parentId": "abd49785",
+  "children": [
+    "50d50cf6",
+    "d5ba765e"
+  ],
+  "text": "",
+  "componentId": "eneba-offer-row",
+  "componentKey": "k21",
+  "componentRootId": "d8e858a4",
+  "styles": {
+    "width": "13px",
+    "height": "13px",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

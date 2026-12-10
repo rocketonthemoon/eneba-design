@@ -1,0 +1,14 @@
+{
+  "id": "24715676",
+  "name": "Recommended offers",
+  "tag": "h2",
+  "parentId": "7a13be01",
+  "children": [],
+  "text": "Recommended offers",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

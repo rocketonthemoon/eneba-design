@@ -1,0 +1,21 @@
+{
+  "id": "0af7cc85",
+  "name": "Offer Lotkeys",
+  "tag": "div",
+  "parentId": "5aa2dff9",
+  "children": [
+    "5a41589d",
+    "b9357a1b"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

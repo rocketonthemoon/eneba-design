@@ -1,0 +1,14 @@
+{
+  "id": "eafb54d4",
+  "name": "✕",
+  "tag": "span",
+  "parentId": "d6c37019",
+  "children": [],
+  "text": "✕",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

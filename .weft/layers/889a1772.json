@@ -1,0 +1,14 @@
+{
+  "id": "889a1772",
+  "name": "SELLER OFFER ROW HOVER",
+  "tag": "span",
+  "parentId": "2eb277f0",
+  "children": [],
+  "text": "SELLER OFFER ROW HOVER",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

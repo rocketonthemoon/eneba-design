@@ -1,0 +1,19 @@
+{
+  "id": "6eaae953",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "36e3c3f3",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "196px",
+    "height": "275px",
+    "objectFit": "cover",
+    "display": "block",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/c46b82d8.png",
+    "alt": "Minecraft Cover"
+  }
+}

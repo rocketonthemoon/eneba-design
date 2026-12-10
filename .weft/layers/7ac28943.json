@@ -1,0 +1,21 @@
+{
+  "id": "7ac28943",
+  "name": "PDP Header",
+  "tag": "header",
+  "parentId": "4c1eb0d3",
+  "children": [
+    "756222c6",
+    "fbdd5ea5"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

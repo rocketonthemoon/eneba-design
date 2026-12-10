@@ -1,0 +1,14 @@
+{
+  "id": "7c71ba9b",
+  "name": "Instant refunds",
+  "tag": "span",
+  "parentId": "4d0a1861",
+  "children": [],
+  "text": "Instant refunds",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "4189aa32",
+  "name": "131160",
+  "tag": "span",
+  "parentId": "efb46771",
+  "children": [],
+  "text": "131160",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e67e47ec",
+  "name": "Digital Imperium",
+  "tag": "span",
+  "parentId": "389815e6",
+  "children": [],
+  "text": "Big Games",
+  "componentId": "eneba-offer-row",
+  "componentKey": "seller-name",
+  "componentRootId": "d648a4b8",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

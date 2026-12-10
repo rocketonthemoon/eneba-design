@@ -1,0 +1,21 @@
+{
+  "id": "bbb01c6a",
+  "name": "Featured Offer Row",
+  "tag": "div",
+  "parentId": "4a92d864",
+  "children": [
+    "463d205d",
+    "600032ea"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

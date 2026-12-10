@@ -1,0 +1,14 @@
+{
+  "id": "7563ed6c",
+  "name": "Microsoft account is required…",
+  "tag": "span",
+  "parentId": "25addc80",
+  "children": [],
+  "text": "Microsoft account is required in order to activate the code. Code can be redeemed on Microsoft or Official Minecraft website.",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

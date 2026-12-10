@@ -1,0 +1,17 @@
+{
+  "id": "840ea1c4",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "5c5028f5",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "k18",
+  "componentRootId": "2fa2bcc5",
+  "styles": {
+    "width": "110px",
+    "height": "1px",
+    "backgroundColor": "var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

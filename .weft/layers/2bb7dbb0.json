@@ -1,0 +1,15 @@
+{
+  "id": "2bb7dbb0",
+  "name": "Proceed to checkout",
+  "tag": "button",
+  "parentId": "9800fa22",
+  "children": [],
+  "text": "Proceed to checkout",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "041ee645",
+  "name": "Cart Stepper Header",
+  "tag": "header",
+  "parentId": "05b4daba",
+  "children": [
+    "501b939c"
+  ],
+  "text": "",
+  "componentId": "eneba-checkout-header",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "1440px",
+    "height": "76px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,25 @@
+{
+  "id": "e6e6094b",
+  "name": "Cart Summary Sidebar",
+  "tag": "div",
+  "parentId": "4ed8b37d",
+  "children": [
+    "95649e7b",
+    "e32fb674",
+    "3ae87dac",
+    "4e976331",
+    "a301b87a"
+  ],
+  "text": "",
+  "styles": {
+    "width": "376px",
+    "backgroundColor": "var(--color-bg-tile)",
+    "boxShadow": "var(--shadow-tile)",
+    "padding": "var(--space-12)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "943c388a",
+  "name": "Cart Footer",
+  "tag": "footer",
+  "parentId": "05b4daba",
+  "children": [
+    "bdf87547"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "styles": {},
+  "attrs": {}
+}

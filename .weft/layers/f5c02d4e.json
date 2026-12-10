@@ -1,0 +1,13 @@
+{
+  "id": "f5c02d4e",
+  "name": "Check activation guide",
+  "tag": "span",
+  "parentId": "933e7907",
+  "children": [],
+  "text": "Check activation guide",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

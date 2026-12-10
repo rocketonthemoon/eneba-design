@@ -1,0 +1,21 @@
+{
+  "id": "53faee39",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "600032ea",
+  "children": [
+    "73bad9f2",
+    "085ddf4a"
+  ],
+  "text": "",
+  "componentId": "eneba-offer-row",
+  "componentKey": "k19",
+  "componentRootId": "bbb01c6a",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "flex-end",
+    "gap": "var(--space-2)"
+  },
+  "attrs": {}
+}

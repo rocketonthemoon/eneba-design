@@ -1,0 +1,16 @@
+{
+  "id": "50c61adb",
+  "name": "PayPal",
+  "tag": "span",
+  "parentId": "486ecba6",
+  "children": [],
+  "text": "PayPal",
+  "styles": {
+    "backgroundColor": "var(--color-bg-white)",
+    "color": "#003087",
+    "padding": "4px 8px",
+    "fontSize": "var(--fs-10)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

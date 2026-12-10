@@ -1,0 +1,20 @@
+{
+  "id": "d74b79ca",
+  "name": "€15.27",
+  "tag": "span",
+  "parentId": "d875d4b1",
+  "children": [],
+  "text": "€15.27",
+  "componentId": "eneba-offer-row",
+  "componentKey": "offer-price",
+  "componentRootId": "0af7cc85",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-19)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

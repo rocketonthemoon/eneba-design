@@ -1,0 +1,17 @@
+{
+  "id": "72af0a0c",
+  "name": "+22 offers from €15.27",
+  "tag": "div",
+  "parentId": "34c0ce76",
+  "children": [],
+  "text": "+22 offers from €15.27",
+  "styles": {
+    "borderTop": "1px solid var(--color-border-subtle)",
+    "paddingTop": "var(--space-6)",
+    "textAlign": "center",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

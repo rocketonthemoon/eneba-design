@@ -1,0 +1,22 @@
+{
+  "id": "75a72b79",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "37fc2bd0",
+  "children": [
+    "bb71d286",
+    "8a57a5e3"
+  ],
+  "text": "",
+  "styles": {
+    "padding": "var(--space-4) var(--space-5)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "borderLeft": "3px solid var(--color-yellow)",
+    "display": "flex",
+    "justifyContent": "space-between",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "483833d2",
+  "name": "Payment Option PayPal",
+  "tag": "div",
+  "parentId": "f73169c2",
+  "children": [
+    "1aec0d39",
+    "b6af7502"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-payment-option"
+  ],
+  "styles": {},
+  "attrs": {}
+}

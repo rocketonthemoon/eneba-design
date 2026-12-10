@@ -1,0 +1,21 @@
+{
+  "id": "d8e858a4",
+  "name": "Offer Digital Harbour",
+  "tag": "div",
+  "parentId": "5aa2dff9",
+  "children": [
+    "83466f5a",
+    "adffec9d"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-offer-row"
+  ],
+  "componentId": "eneba-offer-row",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}
