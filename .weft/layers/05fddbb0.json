@@ -1,0 +1,16 @@
+{
+  "id": "05fddbb0",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "cc5e2a72",
+  "children": [
+    "3a54849a"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "flex-start"
+  },
+  "attrs": {}
+}

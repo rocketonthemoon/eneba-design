@@ -1,0 +1,19 @@
+{
+  "id": "51c339c3",
+  "name": "Column",
+  "tag": "section",
+  "parentId": "b13e3f16",
+  "children": [
+    "863ab6f9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "paddingTop": "32px",
+    "paddingBottom": "48px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

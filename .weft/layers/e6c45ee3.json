@@ -1,0 +1,14 @@
+{
+  "id": "e6c45ee3",
+  "name": "Add products to Wishlist and …",
+  "tag": "span",
+  "parentId": "c3b76bdd",
+  "children": [],
+  "text": "Add products to Wishlist and they will appear here.",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

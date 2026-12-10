@@ -1,0 +1,23 @@
+{
+  "id": "c5be3f30",
+  "name": "SVG",
+  "tag": "svg",
+  "parentId": "21837961",
+  "children": [
+    "50cf1657",
+    "0ad7607f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "16px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

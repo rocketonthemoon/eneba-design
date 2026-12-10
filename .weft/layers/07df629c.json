@@ -1,0 +1,14 @@
+{
+  "id": "07df629c",
+  "name": "Product name",
+  "tag": "span",
+  "parentId": "64a79263",
+  "children": [],
+  "text": "Product name",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

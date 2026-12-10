@@ -1,0 +1,13 @@
+{
+  "id": "e3a5af9d",
+  "name": "Search wishlist",
+  "tag": "span",
+  "parentId": "1c0e1e5b",
+  "children": [],
+  "text": "Search wishlist",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

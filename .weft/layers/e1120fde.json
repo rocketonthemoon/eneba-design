@@ -1,0 +1,14 @@
+{
+  "id": "e1120fde",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "239c99dd",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "cx": "12",
+    "cy": "12",
+    "r": "3"
+  }
+}

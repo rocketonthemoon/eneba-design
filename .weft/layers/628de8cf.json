@@ -11,6 +11,8 @@
     "eneba-section",
     "eneba-section--alt"
   ],
-  "styles": {},
+  "styles": {
+    "backgroundColor": "var(--color-bg-primary)"
+  },
   "attrs": {}
 }

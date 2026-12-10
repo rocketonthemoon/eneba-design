@@ -1,0 +1,13 @@
+{
+  "id": "3a755782",
+  "name": "You don’t have wishlisted pro…",
+  "tag": "span",
+  "parentId": "c3b76bdd",
+  "children": [],
+  "text": "You don’t have wishlisted products yet.",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

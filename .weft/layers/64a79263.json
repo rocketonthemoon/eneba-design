@@ -1,0 +1,21 @@
+{
+  "id": "64a79263",
+  "name": "Column",
+  "tag": "aside",
+  "parentId": "83c6923f",
+  "children": [
+    "07df629c",
+    "1c0e1e5b"
+  ],
+  "text": "",
+  "styles": {
+    "width": "220px",
+    "backgroundColor": "var(--color-bg-tile)",
+    "padding": "16px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "12px",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

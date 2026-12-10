@@ -1,0 +1,15 @@
+{
+  "id": "a40046cd",
+  "name": "Wishlist",
+  "tag": "h1",
+  "parentId": "4ee2fc69",
+  "children": [],
+  "text": "Wishlist",
+  "styles": {
+    "fontSize": "var(--fs-26)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "margin": "0"
+  },
+  "attrs": {}
+}
