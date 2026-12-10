@@ -1,0 +1,23 @@
+{
+  "id": "f49fad78",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "a88dbd83",
+  "children": [
+    "bae6a379"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k22",
+  "componentRootId": "194ea5f2",
+  "styles": {
+    "width": "44px",
+    "height": "44px"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

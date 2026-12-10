@@ -1,0 +1,16 @@
+{
+  "id": "c91d823e",
+  "name": "/ 5 from 1 ratings",
+  "tag": "span",
+  "parentId": "cb9582ce",
+  "children": [],
+  "text": "/ 5 from 1 ratings",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k11",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

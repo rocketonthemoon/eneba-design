@@ -1,0 +1,19 @@
+{
+  "id": "28233e91",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "ff5ae192",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k33",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "cx": "12",
+    "cy": "8",
+    "r": "4",
+    "stroke": "currentColor",
+    "stroke-width": "1.8"
+  }
+}

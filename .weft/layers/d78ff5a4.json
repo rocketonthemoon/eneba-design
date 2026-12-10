@@ -1,0 +1,21 @@
+{
+  "id": "d78ff5a4",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "0d2e7a41",
+  "children": [
+    "14f4ac3c"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k28",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

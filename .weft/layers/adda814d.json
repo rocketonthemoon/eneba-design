@@ -1,0 +1,23 @@
+{
+  "id": "adda814d",
+  "name": "Activation guide",
+  "tag": "button",
+  "parentId": "be1d98b0",
+  "children": [],
+  "text": "Activation guide",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k5",
+  "componentRootId": "51895a04",
+  "styles": {
+    "padding": "0 var(--space-12)",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text-secondary)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "600",
+    "height": "50px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

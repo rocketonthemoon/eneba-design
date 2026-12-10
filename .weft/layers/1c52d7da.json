@@ -1,0 +1,17 @@
+{
+  "id": "1c52d7da",
+  "name": "Payment verification failed",
+  "tag": "span",
+  "parentId": "db071674",
+  "children": [],
+  "text": "Payment verification failed",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "banner-title",
+  "componentRootId": "7c76af6c",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

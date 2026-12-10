@@ -1,0 +1,17 @@
+{
+  "id": "513b6bf4",
+  "name": "Eneba Footer",
+  "tag": "footer",
+  "parentId": "4c1eb0d3",
+  "children": [
+    "07c04a6a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

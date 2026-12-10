@@ -1,0 +1,16 @@
+{
+  "id": "c340717f",
+  "name": "FAQ",
+  "tag": "span",
+  "parentId": "b8fc488c",
+  "children": [],
+  "text": "FAQ",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k20",
+  "componentRootId": "00cdf1be",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

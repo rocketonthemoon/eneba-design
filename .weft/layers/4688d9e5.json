@@ -1,0 +1,17 @@
+{
+  "id": "4688d9e5",
+  "name": "Mobile Skeleton List",
+  "tag": "div",
+  "parentId": "8997dd9d",
+  "children": [
+    "a2e466c9",
+    "492795d6"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

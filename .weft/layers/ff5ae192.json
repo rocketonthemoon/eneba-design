@@ -1,0 +1,22 @@
+{
+  "id": "ff5ae192",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "fa560a7e",
+  "children": [
+    "28233e91",
+    "68be7777"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k32",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

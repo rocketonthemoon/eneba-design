@@ -1,0 +1,17 @@
+{
+  "id": "f2e78466",
+  "name": "Apple Pay",
+  "tag": "span",
+  "parentId": "e6df3d51",
+  "children": [],
+  "text": "Apple Pay",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k16",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text-black)"
+  },
+  "attrs": {}
+}

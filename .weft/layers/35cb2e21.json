@@ -1,0 +1,14 @@
+{
+  "id": "35cb2e21",
+  "name": "Someone just purchased",
+  "tag": "span",
+  "parentId": "64ba784f",
+  "children": [],
+  "text": "Someone just purchased",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-black)"
+  },
+  "attrs": {}
+}

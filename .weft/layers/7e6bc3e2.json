@@ -1,0 +1,21 @@
+{
+  "id": "7e6bc3e2",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "b7bc6b0c",
+  "children": [
+    "bc0834c4",
+    "861e34d7"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-cashback-pill"
+  ],
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k5",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "bottom": "32px"
+  },
+  "attrs": {}
+}

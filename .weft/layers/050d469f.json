@@ -1,0 +1,24 @@
+{
+  "id": "050d469f",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a874aa4a",
+  "children": [
+    "59c03ead"
+  ],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "error-icon-wrap",
+  "componentRootId": "a874aa4a",
+  "styles": {
+    "width": "64px",
+    "height": "64px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-danger)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

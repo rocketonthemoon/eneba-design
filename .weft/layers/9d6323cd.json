@@ -1,0 +1,18 @@
+{
+  "id": "9d6323cd",
+  "name": "Add funds",
+  "tag": "a",
+  "parentId": "14da15ef",
+  "children": [],
+  "text": "Add funds",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-addfunds",
+  "componentRootId": "1f0e14f7",
+  "styles": {},
+  "attrs": {
+    "href": "#add-funds"
+  }
+}

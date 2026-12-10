@@ -1,0 +1,23 @@
+{
+  "id": "deec6077",
+  "name": "Activation guide",
+  "tag": "button",
+  "parentId": "cd4f71a1",
+  "children": [],
+  "text": "Activation guide",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k5",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "padding": "0 var(--space-12)",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text-secondary)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "600",
+    "height": "50px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "4ff29dfd",
+  "name": "Orders Content Area",
+  "tag": "main",
+  "parentId": "e4b3e662",
+  "children": [
+    "18f10bb8",
+    "316ae004",
+    "7a458a51",
+    "de107d4d",
+    "74388ff7",
+    "c6bbcc25",
+    "aebc83f2"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) var(--space-16) var(--space-20) var(--space-16)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)"
+  },
+  "attrs": {}
+}

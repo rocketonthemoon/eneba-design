@@ -1,0 +1,28 @@
+{
+  "id": "8aa3b7d4",
+  "name": "eneba-mark",
+  "tag": "svg",
+  "parentId": "7325dfeb",
+  "children": [
+    "791d076e",
+    "22541a57",
+    "6d1bec7c",
+    "a9e34979",
+    "544ba822",
+    "7dc8ce05",
+    "f90c1285",
+    "ab276e07",
+    "caa5305a"
+  ],
+  "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k3",
+  "componentRootId": "57b8c428",
+  "styles": {
+    "width": "22px",
+    "height": "22px"
+  },
+  "attrs": {
+    "viewBox": "0 0 69 69"
+  }
+}

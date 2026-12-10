@@ -1,0 +1,19 @@
+{
+  "id": "74ed27f9",
+  "name": "Search Bar",
+  "tag": "div",
+  "parentId": "6a432ce1",
+  "children": [
+    "57a2765b",
+    "9d12b331"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-search-box"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k15",
+  "componentRootId": "6fa6b297",
+  "styles": {},
+  "attrs": {}
+}

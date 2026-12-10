@@ -1,0 +1,15 @@
+{
+  "id": "218de0d5",
+  "name": "Polyline",
+  "tag": "polyline",
+  "parentId": "7dda15a0",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k67",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "points": "16 17 21 12 16 7"
+  }
+}

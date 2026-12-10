@@ -1,0 +1,18 @@
+{
+  "id": "b00f8a26",
+  "name": "Content reporting",
+  "tag": "a",
+  "parentId": "9d9c980d",
+  "children": [],
+  "text": "Content reporting",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k22",
+  "componentRootId": "513b6bf4",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

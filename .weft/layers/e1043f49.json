@@ -1,0 +1,15 @@
+{
+  "id": "e1043f49",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "59c03ead",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "k4",
+  "componentRootId": "a874aa4a",
+  "styles": {},
+  "attrs": {
+    "d": "M5 12.859a10 10 0 0 1 5.17-2.69"
+  }
+}

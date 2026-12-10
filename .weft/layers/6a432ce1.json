@@ -1,0 +1,20 @@
+{
+  "id": "6a432ce1",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "444c7776",
+  "children": [
+    "6d34c8d4",
+    "74ed27f9"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k2",
+  "componentRootId": "6fa6b297",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "28px"
+  },
+  "attrs": {}
+}

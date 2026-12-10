@@ -1,0 +1,16 @@
+{
+  "id": "a1e4e831",
+  "name": "We couldn’t reach your bank d…",
+  "tag": "span",
+  "parentId": "9cc24cbb",
+  "children": [],
+  "text": "We couldn’t reach your bank due to a temporary network error. No funds were charged.",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "banner-desc",
+  "componentRootId": "85d9b8c3",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

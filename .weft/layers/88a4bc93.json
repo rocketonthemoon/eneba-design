@@ -1,0 +1,18 @@
+{
+  "id": "88a4bc93",
+  "name": "Loading deals \u0026 live prices...",
+  "tag": "span",
+  "parentId": "906139ae",
+  "children": [],
+  "text": "Loading deals \u0026 live prices...",
+  "componentId": "eneba-spinner",
+  "componentKey": "spinner-label",
+  "componentRootId": "906139ae",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "textAlign": "center"
+  },
+  "attrs": {}
+}

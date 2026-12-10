@@ -1,0 +1,26 @@
+{
+  "id": "df1021d2",
+  "name": "gamepad-key",
+  "tag": "svg",
+  "parentId": "716adc91",
+  "children": [
+    "8e94899b",
+    "f7c4d006"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k60",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

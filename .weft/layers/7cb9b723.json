@@ -1,0 +1,17 @@
+{
+  "id": "7cb9b723",
+  "name": "G Pay",
+  "tag": "span",
+  "parentId": "e6df3d51",
+  "children": [],
+  "text": "G Pay",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k17",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text-black)"
+  },
+  "attrs": {}
+}

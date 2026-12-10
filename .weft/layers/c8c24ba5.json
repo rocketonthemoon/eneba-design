@@ -1,0 +1,18 @@
+{
+  "id": "c8c24ba5",
+  "name": "Mobile Error Slot",
+  "tag": "div",
+  "parentId": "456338ee",
+  "children": [
+    "a874aa4a",
+    "85d9b8c3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "9396a40b",
+  "name": "Subscribe",
+  "tag": "button",
+  "parentId": "5aac19d3",
+  "children": [],
+  "text": "Subscribe",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k79",
+  "componentRootId": "ad15bdd0",
+  "styles": {
+    "height": "44px",
+    "padding": "0 var(--space-10)",
+    "backgroundColor": "transparent",
+    "border": "1px solid var(--color-border-white)",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

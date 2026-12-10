@@ -1,0 +1,20 @@
+{
+  "id": "51895a04",
+  "name": "PDP Product Details Tabs",
+  "tag": "div",
+  "parentId": "4a23dd35",
+  "children": [
+    "31e8c22e",
+    "1e8e8b6a"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "root",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

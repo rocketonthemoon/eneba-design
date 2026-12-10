@@ -1,0 +1,16 @@
+{
+  "id": "af9fa41d",
+  "name": "Careers",
+  "tag": "span",
+  "parentId": "04bb3bcb",
+  "children": [],
+  "text": "Careers",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k25",
+  "componentRootId": "3aa65940",
+  "styles": {},
+  "attrs": {}
+}

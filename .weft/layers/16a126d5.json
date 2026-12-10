@@ -1,0 +1,18 @@
+{
+  "id": "16a126d5",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "59c03ead",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "k8",
+  "componentRootId": "a874aa4a",
+  "styles": {},
+  "attrs": {
+    "x1": "12",
+    "y1": "20",
+    "x2": "12.01",
+    "y2": "20"
+  }
+}

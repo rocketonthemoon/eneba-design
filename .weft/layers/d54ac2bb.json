@@ -1,0 +1,22 @@
+{
+  "id": "d54ac2bb",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "bf34c78e",
+  "children": [
+    "48c1cca9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "88px",
+    "height": "88px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "border": "2px solid var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

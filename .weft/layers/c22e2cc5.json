@@ -1,0 +1,17 @@
+{
+  "id": "c22e2cc5",
+  "name": "1. Install and launch the Ste…",
+  "tag": "span",
+  "parentId": "96c57d72",
+  "children": [],
+  "text": "1. Install and launch the Steam desktop application, then sign into your account.",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k16",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

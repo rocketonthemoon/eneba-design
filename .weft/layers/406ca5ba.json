@@ -1,0 +1,17 @@
+{
+  "id": "406ca5ba",
+  "name": "MONSTER",
+  "tag": "span",
+  "parentId": "0dadbcd3",
+  "children": [],
+  "text": "MONSTER",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k65",
+  "componentRootId": "a0cca486",
+  "styles": {
+    "fontSize": "12px",
+    "fontWeight": "800",
+    "color": "var(--color-lime)"
+  },
+  "attrs": {}
+}

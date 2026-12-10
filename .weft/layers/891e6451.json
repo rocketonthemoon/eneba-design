@@ -1,0 +1,19 @@
+{
+  "id": "891e6451",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "7a458a51",
+  "children": [
+    "1dbab000",
+    "f198d842"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "borderBottom": "1px solid var(--color-portal-divider)",
+    "paddingBottom": "var(--space-5)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "a8dc4d06",
+  "name": "Reconnecting to Eneba...",
+  "tag": "span",
+  "parentId": "b6341c42",
+  "children": [],
+  "text": "Reconnecting to Eneba...",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

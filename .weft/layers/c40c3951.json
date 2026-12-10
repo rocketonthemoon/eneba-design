@@ -1,0 +1,22 @@
+{
+  "id": "c40c3951",
+  "name": "Live Purchase Toast",
+  "tag": "div",
+  "parentId": "4ac71d23",
+  "children": [
+    "b05019be",
+    "deac435c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "320px",
+    "backgroundColor": "var(--color-bg-white)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "padding": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

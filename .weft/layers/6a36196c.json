@@ -1,0 +1,17 @@
+{
+  "id": "6a36196c",
+  "name": "3. Choose Redeem a Steam Gift…",
+  "tag": "span",
+  "parentId": "96c57d72",
+  "children": [],
+  "text": "3. Choose Redeem a Steam Gift Card or Wallet Code.",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k18",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

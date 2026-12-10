@@ -1,0 +1,17 @@
+{
+  "id": "099e04ea",
+  "name": "PC MAG",
+  "tag": "span",
+  "parentId": "9d199afd",
+  "children": [],
+  "text": "PC MAG",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k62",
+  "componentRootId": "ad15bdd0",
+  "styles": {
+    "fontSize": "11px",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

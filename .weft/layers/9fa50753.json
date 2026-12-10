@@ -1,0 +1,16 @@
+{
+  "id": "9fa50753",
+  "name": "How to buy",
+  "tag": "span",
+  "parentId": "1e617f2f",
+  "children": [],
+  "text": "How to buy",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k31",
+  "componentRootId": "ad15bdd0",
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "d1c14405",
+  "name": "cashback-plus",
+  "tag": "svg",
+  "parentId": "9ec39d3a",
+  "children": [
+    "2406127b",
+    "921dd12b"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k49",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

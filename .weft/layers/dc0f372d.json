@@ -1,0 +1,14 @@
+{
+  "id": "dc0f372d",
+  "name": "Try your luck everyday",
+  "tag": "span",
+  "parentId": "b976e80a",
+  "children": [],
+  "text": "Try your luck everyday",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

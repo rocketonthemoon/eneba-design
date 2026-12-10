@@ -1,0 +1,21 @@
+{
+  "id": "c134675a",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "b2662e95",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k82",
+  "componentRootId": "a0cca486",
+  "styles": {
+    "width": "16px",
+    "height": "12px",
+    "borderRadius": "var(--radius-pill)",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "alt": "LT",
+    "src": "http://127.0.0.1:3000/api/assets/0d979506.svg"
+  }
+}

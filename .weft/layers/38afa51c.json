@@ -1,0 +1,30 @@
+{
+  "id": "38afa51c",
+  "name": "Mobile Payment White Bar",
+  "tag": "div",
+  "parentId": "ad15bdd0",
+  "children": [
+    "c1ff4d16",
+    "09355ab7",
+    "cc0285f5",
+    "853cdaf8",
+    "aad28b97",
+    "50e9e2b0",
+    "dab0d085"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k1",
+  "componentRootId": "ad15bdd0",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-white)",
+    "padding": "var(--space-8) var(--space-8)",
+    "display": "flex",
+    "flexWrap": "wrap",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

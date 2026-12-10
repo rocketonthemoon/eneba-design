@@ -1,0 +1,16 @@
+{
+  "id": "f1a39682",
+  "name": "Drawer Host",
+  "tag": "div",
+  "parentId": "c10bfbed",
+  "children": [
+    "83c122c3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

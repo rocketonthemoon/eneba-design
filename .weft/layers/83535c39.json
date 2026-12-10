@@ -1,0 +1,14 @@
+{
+  "id": "83535c39",
+  "name": "Contextual Inline Error \u0026 Por…",
+  "tag": "span",
+  "parentId": "a67c18eb",
+  "children": [],
+  "text": "Contextual Inline Error \u0026 Portal Fallback Banners",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

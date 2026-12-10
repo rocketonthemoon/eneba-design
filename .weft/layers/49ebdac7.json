@@ -1,0 +1,14 @@
+{
+  "id": "49ebdac7",
+  "name": "Collect Enebium and enjoy awe…",
+  "tag": "span",
+  "parentId": "d6dc48e3",
+  "children": [],
+  "text": "Collect Enebium and enjoy awesome perks!",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

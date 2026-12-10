@@ -1,0 +1,23 @@
+{
+  "id": "3aebe79d",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "b88b15ec",
+  "children": [
+    "4b8fe9a0",
+    "971068c4",
+    "27788dab"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k54",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

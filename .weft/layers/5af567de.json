@@ -1,0 +1,25 @@
+{
+  "id": "5af567de",
+  "name": "alert-circle",
+  "tag": "svg",
+  "parentId": "42e3a3f1",
+  "children": [
+    "36c2a073",
+    "c3c17222",
+    "43e94ff9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

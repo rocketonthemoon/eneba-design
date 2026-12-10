@@ -1,0 +1,29 @@
+{
+  "id": "1b612eb6",
+  "name": "eneba-logo",
+  "tag": "svg",
+  "parentId": "396e2c37",
+  "children": [
+    "00a71c1f",
+    "22c91d50",
+    "940d284f",
+    "d4e60d0f",
+    "1c122502",
+    "a2d30c38",
+    "cc56e2f0",
+    "939b8ffd",
+    "0628b5db",
+    "f59a368e"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-topbar",
+  "componentKey": "k2",
+  "componentRootId": "c5f9b25d",
+  "styles": {
+    "width": "100px",
+    "height": "31px"
+  },
+  "attrs": {
+    "viewBox": "0 0 221.97 69"
+  }
+}

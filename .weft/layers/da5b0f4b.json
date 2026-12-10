@@ -1,0 +1,17 @@
+{
+  "id": "da5b0f4b",
+  "name": "Copyright © 2026 Eneba. All R…",
+  "tag": "span",
+  "parentId": "4cd162ce",
+  "children": [],
+  "text": "Copyright © 2026 Eneba. All Rights Reserved. JSC “Helis play”, Gynėjų st. 4-333, Vilnius, Republic of Lithuania. Terms and Conditions, Privacy notice, Cookie preferences.",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k49",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "lineHeight": "17px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "d43284ab",
+  "name": "Advertise with Us",
+  "tag": "span",
+  "parentId": "0a90fa2a",
+  "children": [],
+  "text": "Advertise with Us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k52",
+  "componentRootId": "ad15bdd0",
+  "styles": {},
+  "attrs": {}
+}

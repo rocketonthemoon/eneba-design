@@ -1,0 +1,25 @@
+{
+  "id": "a90b87ac",
+  "name": "alert-triangle",
+  "tag": "svg",
+  "parentId": "cf5bd7e8",
+  "children": [
+    "9fdf5c85",
+    "6b8fad5e",
+    "09be2202"
+  ],
+  "text": "",
+  "styles": {
+    "width": "20px",
+    "height": "20px",
+    "color": "var(--color-danger-dark)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

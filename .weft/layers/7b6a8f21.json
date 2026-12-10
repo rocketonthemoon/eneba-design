@@ -1,0 +1,19 @@
+{
+  "id": "7b6a8f21",
+  "name": "Loading Storefront Main",
+  "tag": "section",
+  "parentId": "7104ee0a",
+  "children": [
+    "4f2c81f5"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) 0 var(--space-20) 0",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "28840d13",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "18890234",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "k5",
+  "componentRootId": "7c76af6c",
+  "styles": {},
+  "attrs": {
+    "x1": "12",
+    "y1": "17",
+    "x2": "12.01",
+    "y2": "17"
+  }
+}

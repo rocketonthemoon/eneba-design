@@ -1,0 +1,19 @@
+{
+  "id": "1cb68883",
+  "name": "We couldn’t reach your bank d…",
+  "tag": "span",
+  "parentId": "eb16427a",
+  "children": [],
+  "text": "Error code 500 — couldn’t decrypt key #EN-894210 right now. Try refreshing in a few seconds.",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "banner-desc",
+  "componentRootId": "9cadce1e",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

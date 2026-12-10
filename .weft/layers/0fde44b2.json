@@ -1,0 +1,26 @@
+{
+  "id": "0fde44b2",
+  "name": "gamepad-key",
+  "tag": "svg",
+  "parentId": "0a24c1e9",
+  "children": [
+    "b4122a95",
+    "82d33bae"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k22",
+  "componentRootId": "1f0e14f7",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

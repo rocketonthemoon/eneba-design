@@ -1,0 +1,30 @@
+{
+  "id": "bf3b54f2",
+  "name": "Mobile Footer Body",
+  "tag": "div",
+  "parentId": "ad15bdd0",
+  "children": [
+    "16b52217",
+    "f2dc826f",
+    "811390d7",
+    "53c122ec",
+    "29175dd4",
+    "0820f481",
+    "9134b3a6",
+    "2ed802c0"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k20",
+  "componentRootId": "ad15bdd0",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-footer)",
+    "padding": "var(--space-16) var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

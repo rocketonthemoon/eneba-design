@@ -1,0 +1,22 @@
+{
+  "id": "326a7a41",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "71dfc71c",
+  "children": [
+    "2241eb1c",
+    "240072c7"
+  ],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "k10",
+  "componentRootId": "71dfc71c",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-6)",
+    "flexWrap": "wrap",
+    "justifyContent": "center",
+    "width": "100%"
+  },
+  "attrs": {}
+}

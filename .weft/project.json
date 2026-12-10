@@ -10,9 +10,11 @@
     "a67a916e",
     "f5582d57",
     "fcaf00b7",
-    "e6f4ff6c"
+    "e6f4ff6c",
+    "84dac2be",
+    "e2b2d3fe"
   ],
-  "rootId": "fcaf00b7",
+  "rootId": "e6f4ff6c",
   "rootCss": {
     "rules": [
       {
@@ -1134,6 +1136,47 @@
             "y1": "16",
             "x2": "12.01",
             "y2": "16"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
+    },
+    "alert-triangle": {
+      "name": "alert-triangle",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"
+          }
+        },
+        {
+          "tag": "line",
+          "children": [],
+          "attrs": {
+            "x1": "12",
+            "y1": "9",
+            "x2": "12",
+            "y2": "13"
+          }
+        },
+        {
+          "tag": "line",
+          "children": [],
+          "attrs": {
+            "x1": "12",
+            "y1": "17",
+            "x2": "12.01",
+            "y2": "17"
           }
         }
       ],
@@ -2673,6 +2716,75 @@
           "children": [],
           "attrs": {
             "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+          }
+        }
+      ],
+      "attrs": {
+        "viewBox": "0 0 24 24",
+        "fill": "none",
+        "stroke": "currentColor",
+        "stroke-width": "2",
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round"
+      }
+    },
+    "wifi-off": {
+      "name": "wifi-off",
+      "viewBox": "0 0 24 24",
+      "children": [
+        {
+          "tag": "line",
+          "children": [],
+          "attrs": {
+            "x1": "2",
+            "y1": "2",
+            "x2": "22",
+            "y2": "22"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M8.5 16.5a5 5 0 0 1 7 0"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M5 12.859a10 10 0 0 1 5.17-2.69"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M19 12.859a10 10 0 0 0-2.007-1.523"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M2 8.82a15 15 0 0 1 4.177-2.643"
+          }
+        },
+        {
+          "tag": "path",
+          "children": [],
+          "attrs": {
+            "d": "M22 8.82a15 15 0 0 0-11.288-3.764"
+          }
+        },
+        {
+          "tag": "line",
+          "children": [],
+          "attrs": {
+            "x1": "12",
+            "y1": "20",
+            "x2": "12.01",
+            "y2": "20"
           }
         }
       ],
@@ -6222,6 +6334,53 @@
                           "width": "132px"
                         },
                         "attrs": {}
+                      },
+                      {
+                        "key": "k82",
+                        "tag": "div",
+                        "name": "Row",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k83",
+                            "tag": "span",
+                            "name": "MONSTER",
+                            "text": "MONSTER",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "13px",
+                              "fontWeight": "800",
+                              "color": "var(--color-lime)",
+                              "letterSpacing": "0.6px"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k84",
+                            "tag": "span",
+                            "name": "ENERGY",
+                            "text": "ENERGY",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "8px",
+                              "fontWeight": "800",
+                              "color": "var(--color-text)",
+                              "letterSpacing": "0.8px"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "width": "132px",
+                          "backgroundColor": "#0b0b0b",
+                          "border": "1px solid var(--color-border-subtle)",
+                          "padding": "5px 8px",
+                          "display": "flex",
+                          "alignItems": "center",
+                          "justifyContent": "center",
+                          "gap": "6px"
+                        },
+                        "attrs": {}
                       }
                     ],
                     "styles": {
@@ -7843,6 +8002,1207 @@
         "attrs": {}
       }
     },
+    "eneba-inline-error-banner": {
+      "id": "eneba-inline-error-banner",
+      "name": "eneba-inline-error-banner",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Inline Error Banner",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "svg",
+                "name": "alert-triangle",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"
+                    }
+                  },
+                  {
+                    "key": "k4",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "12",
+                      "y1": "9",
+                      "x2": "12",
+                      "y2": "13"
+                    }
+                  },
+                  {
+                    "key": "k5",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "12",
+                      "y1": "17",
+                      "x2": "12.01",
+                      "y2": "17"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px",
+                  "color": "var(--color-danger-bright)",
+                  "flexShrink": "0"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k6",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "banner-title",
+                    "slot": "banner-title",
+                    "tag": "span",
+                    "name": "Payment verification failed",
+                    "text": "Payment verification failed",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-13)",
+                      "fontWeight": "800",
+                      "color": "var(--color-danger-bright)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "banner-desc",
+                    "slot": "banner-desc",
+                    "tag": "span",
+                    "name": "We couldn’t reach your bank d…",
+                    "text": "We couldn’t reach your bank due to a temporary network error. No funds were charged.",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-1)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-6)",
+              "minWidth": "0",
+              "flex": "1"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "banner-cta",
+            "slot": "banner-cta",
+            "tag": "button",
+            "name": "Retry check",
+            "text": "Retry check",
+            "classes": [
+              "eneba-btn-outline"
+            ],
+            "children": [],
+            "styles": {
+              "width": "128px",
+              "height": "44px",
+              "fontSize": "var(--fs-12)",
+              "borderColor": "var(--color-danger-bright)",
+              "color": "var(--color-danger-bright)"
+            },
+            "attrs": {
+              "type": "button"
+            }
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "backgroundColor": "var(--color-bg-card)",
+          "border": "1px solid var(--color-danger)",
+          "padding": "var(--space-8) var(--space-10)",
+          "display": "flex",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "gap": "var(--space-8)",
+          "flexWrap": "wrap"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-mobile-avatar-drawer": {
+      "id": "eneba-mobile-avatar-drawer",
+      "name": "eneba-mobile-avatar-drawer",
+      "tree": {
+        "key": "root",
+        "tag": "aside",
+        "name": "Mobile Avatar Drawer",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "svg",
+                "name": "eneba-logo",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#fd5a20",
+                      "d": "M.02 34.72C0 38.71 3.57 39.8 5.33 36.3c2.94-5.87 10.27-8.24 18.69-6.88 7.34 1.19-20.9-16.14-24 5.3z"
+                    }
+                  },
+                  {
+                    "key": "k4",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#fdbf45",
+                      "d": "M42.82 14.13a13.79 13.79 0 0 0-5.26-5.72 1.49 1.49 0 0 1 .3-.47 1.8 1.8 0 0 0 .43-1.82 1.52 1.52 0 0 1 .26-1.34 1.72 1.72 0 0 0 .33-1.43 1.49 1.49 0 0 1 .12-.92c.3-.67.69-1.83-.1-2.26-.94-.5-2.17.68-2.65 1.7a1.48 1.48 0 0 1-.75.74 2.58 2.58 0 0 0-1.4 1.52 1.49 1.49 0 0 1-.86.97 2.59 2.59 0 0 0-1.33 1.23 25.7 25.7 0 0 0-14.03 1.78 29.89 29.89 0 0 0-12.75 9.84A26.38 26.38 0 0 0 .02 34.72a5.65 5.65 0 0 1 3-4.01 16.92 16.92 0 0 1 6.27-1.87 43.7 43.7 0 0 1 7.97-.19 64.39 64.39 0 0 1 8.09 1 19.52 19.52 0 0 0 9.2-.27 13.57 13.57 0 0 0 6.2-3.76 11.33 11.33 0 0 0 2.86-5.63 9.33 9.33 0 0 0-.79-5.86z"
+                    }
+                  },
+                  {
+                    "key": "k5",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#fa9837",
+                      "d": "M25.35 29.66c10.1 1.92 16.54-3.13 18.07-8.82-7.13 14.87-19.84 4.3-34.78 5-5.05.24-7.99-1.6-2.75-8.88A26.39 26.39 0 0 0 .02 34.72c1.1-7 15.16-6.99 25.33-5.06z"
+                    }
+                  },
+                  {
+                    "key": "k6",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#a30011",
+                      "d": "M51.32 6.26c-3.44-2-6.18.54-4.02 3.81 3.6 5.49 1.98 13.01-3.41 19.62-4.7 5.76 24.43-10 7.43-23.43z"
+                    }
+                  },
+                  {
+                    "key": "k7",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#f33d96",
+                      "d": "M66.08 33.18c3.64-2.84 3.17-4.46-.5-4.84a29 29 0 0 0-2.3-9.26A26.38 26.38 0 0 0 51.31 6.26a5.64 5.64 0 0 1 1.97 4.6 16.92 16.92 0 0 1-1.52 6.37 43.7 43.7 0 0 1-3.83 7 64.39 64.39 0 0 1-4.93 6.5 19.52 19.52 0 0 0-4.37 8.1 13.57 13.57 0 0 0 .16 7.25 11.33 11.33 0 0 0 3.43 5.3 9.33 9.33 0 0 0 5.48 2.25 14.48 14.48 0 0 0 11.87-5.16 20.46 20.46 0 0 0 2.09-2.8 2.02 2.02 0 0 1 .68-.66c6.37-3.8 7.14-5.9 3.08-6.28 5.66-3.62 5.6-5.47.65-5.55z"
+                    }
+                  },
+                  {
+                    "key": "k8",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#e10d66",
+                      "d": "M43.01 30.72c-6.72 7.79-5.57 15.89-1.42 20.06-9.29-13.62 6.23-19.32 13.1-32.6 2.32-4.5 5.38-6.12 9.06 2.07A26.39 26.39 0 0 0 51.32 6.26c5.5 4.47-1.54 16.63-8.3 24.46z"
+                    }
+                  },
+                  {
+                    "key": "k9",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#1f9175",
+                      "d": "M50.27 64.85c3.46-2 2.61-5.63-1.3-5.39-6.55.4-12.28-4.74-15.33-12.7C31 39.8 30.17 72.91 50.27 64.84z"
+                    }
+                  },
+                  {
+                    "key": "k10",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#7ef4c3",
+                      "d": "M45.3 64.27a16.92 16.92 0 0 1-4.76-4.49 43.7 43.7 0 0 1-4.17-6.8 64.38 64.38 0 0 1-3.19-7.5l-.19-.52c2.17-1.61 2.94-2.89 2.25-3.78-.59-.75-2.24-1.22-5.01-1.37a16.65 16.65 0 0 0-1.9-2.16 13.57 13.57 0 0 0-6.37-3.46 11.33 11.33 0 0 0-6.3.35 9.33 9.33 0 0 0-4.68 3.62 14.24 14.24 0 0 0-1.8 11.65c-1.62 2.23-2.3 3.81-2.08 4.74.25 1.1 1.74 1.3 4.37.63a27.55 27.55 0 0 0 6.82 7.57 29.89 29.89 0 0 0 14.92 6.1 26.38 26.38 0 0 0 17.06-4 5.64 5.64 0 0 1-4.97-.58z"
+                    }
+                  },
+                  {
+                    "key": "k11",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "fill": "#4cd69e",
+                      "d": "M33.18 45.48c-3.41-9.7-11.01-12.74-16.7-11.2 16.44-1.3 13.67 15 21.78 27.57 2.74 4.25 2.63 7.7-6.3 6.83a26.39 26.39 0 0 0 18.31-3.83c-6.6 2.55-13.65-9.6-17.09-19.37z"
+                    }
+                  },
+                  {
+                    "key": "k12",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M117.65 25.57a14.85 14.85 0 0 1 1.27-1.39 8.4 8.4 0 0 1 1.7-1.25 9.58 9.58 0 0 1 2.24-.9 11.21 11.21 0 0 1 2.93-.35 12.61 12.61 0 0 1 3.24.42 7.36 7.36 0 0 1 2.78 1.39 6.9 6.9 0 0 1 1.92 2.52 9.07 9.07 0 0 1 .72 3.82V46.9h-9.63V32.74a5.22 5.22 0 0 0-.6-2.57 2.45 2.45 0 0 0-2.36-1.08 3.69 3.69 0 0 0-1.66.34 4.22 4.22 0 0 0-1.18.86 3.29 3.29 0 0 0-.72 1.13 4.53 4.53 0 0 0-.28 1.23V46.9h-9.62V22.15h.34a13.3 13.3 0 0 1 8.91 3.42zM192.06 26.29a7.98 7.98 0 0 0-2.04-2.53 9.05 9.05 0 0 0-2.8-1.55 9.43 9.43 0 0 0-3.07-.53 10.22 10.22 0 0 0-4.24.93 11.29 11.29 0 0 0-3.4 2.27v-10.4a2.14 2.14 0 0 0-.57-1.82 13.3 13.3 0 0 0-8.14-2.78h-.91V46.9h.91a13.3 13.3 0 0 0 8.14-2.78l.3-.23a14.11 14.11 0 0 0 1.22 1.34 6.93 6.93 0 0 0 1.53 1.11 8.49 8.49 0 0 0 1.94.75 10.26 10.26 0 0 0 2.52.27 11.78 11.78 0 0 0 3.66-.55 8.85 8.85 0 0 0 2.98-1.62 7.66 7.66 0 0 0 2.01-2.62 8.12 8.12 0 0 0 .74-3.54v-9.25a7.43 7.43 0 0 0-.78-3.5zm-8.84 10.57q0 3.56-2.96 3.56a3.67 3.67 0 0 1-2.75-1.02 3.08 3.08 0 0 1-1-2.17v-5a3.24 3.24 0 0 1 .26-1.22 3.69 3.69 0 0 1 .76-1.16 4.13 4.13 0 0 1 1.25-.88 3.88 3.88 0 0 1 1.66-.35 2.39 2.39 0 0 1 2.13.95 4.87 4.87 0 0 1 .65 2.75zM196.76 26.7a8.01 8.01 0 0 1 2.01-2.7 9.03 9.03 0 0 1 2.98-1.72 10.94 10.94 0 0 1 3.66-.6 10.36 10.36 0 0 1 2.4.26 7.45 7.45 0 0 1 1.9.71 8.97 8.97 0 0 1 1.5 1.04 9.6 9.6 0 0 1 1.23 1.28l.86-.57a13.3 13.3 0 0 1 7.4-2.25h1.27V46.9h-1.27a13.3 13.3 0 0 1-7.4-2.25l-.86-.57a9.78 9.78 0 0 1-3.42 2.36 10.7 10.7 0 0 1-4.3.92 10.24 10.24 0 0 1-3.08-.48 8.81 8.81 0 0 1-2.8-1.46 7.62 7.62 0 0 1-2.04-2.43 7.16 7.16 0 0 1-.78-3.45V30.3a8.43 8.43 0 0 1 .74-3.59zm13.32 13.38a4.14 4.14 0 0 0 1.25-.88 3.68 3.68 0 0 0 .77-1.16 3.24 3.24 0 0 0 .25-1.23v-5.23a3.17 3.17 0 0 0-1.09-2 3.7 3.7 0 0 0-2.66-.96q-2.96 0-2.96 3.57v4.53a4.87 4.87 0 0 0 .65 2.75 2.39 2.39 0 0 0 2.13.95 3.88 3.88 0 0 0 1.66-.34zM163.72 36.17v-5a7.6 7.6 0 0 0-.98-3.77 9.45 9.45 0 0 0-2.7-3.01 13.5 13.5 0 0 0-4.1-1.99 17.43 17.43 0 0 0-5.09-.72 16.65 16.65 0 0 0-5.3.81 13.36 13.36 0 0 0-4.18 2.22 10.43 10.43 0 0 0-2.76 3.31 8.73 8.73 0 0 0-1 4.12v5.78a7.69 7.69 0 0 0 1.17 4.28 9.29 9.29 0 0 0 3.03 2.92 14.48 14.48 0 0 0 4.3 1.69 22.47 22.47 0 0 0 5.02.55 19.7 19.7 0 0 0 5.14-.62 12.74 12.74 0 0 0 3.98-1.78 8.45 8.45 0 0 0 2.56-2.73 6.76 6.76 0 0 0 .45-.94 12.25 12.25 0 0 0-8.06-3.04v.32q0 2.08-3.8 2.08a5.52 5.52 0 0 1-3.14-.71 2.82 2.82 0 0 1-1.02-2.48v-1.3zm-15.7-7.04a3.57 3.57 0 0 1 2.97-1.02 3.68 3.68 0 0 1 2.82.88 3.4 3.4 0 0 1 .79 2.36v.23h-7.36a3.9 3.9 0 0 1 .79-2.45zM105.22 36.17v-5a7.6 7.6 0 0 0-.97-3.77 9.45 9.45 0 0 0-2.7-3.01 13.5 13.5 0 0 0-4.1-1.99 17.43 17.43 0 0 0-5.09-.72 16.65 16.65 0 0 0-5.3.81 13.36 13.36 0 0 0-4.18 2.22 10.43 10.43 0 0 0-2.76 3.31 8.73 8.73 0 0 0-1 4.12v5.78a7.69 7.69 0 0 0 1.16 4.28 9.29 9.29 0 0 0 3.04 2.92 14.48 14.48 0 0 0 4.3 1.69 22.47 22.47 0 0 0 5.02.55 19.7 19.7 0 0 0 5.14-.62 12.74 12.74 0 0 0 3.97-1.78 8.45 8.45 0 0 0 2.57-2.73 6.76 6.76 0 0 0 .45-.94 12.25 12.25 0 0 0-8.06-3.04v.32q0 2.08-3.8 2.08a5.52 5.52 0 0 1-3.14-.71 2.82 2.82 0 0 1-1.02-2.48v-1.3zm-15.68-7.04a3.57 3.57 0 0 1 2.96-1.02 3.68 3.68 0 0 1 2.82.88 3.4 3.4 0 0 1 .79 2.36v.23h-7.36a3.9 3.9 0 0 1 .79-2.45z",
+                      "fill": "#FFF"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "100px",
+                  "height": "31px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 221.97 69"
+                }
+              },
+              {
+                "key": "k13",
+                "tag": "button",
+                "name": "✕",
+                "text": "✕",
+                "children": [],
+                "styles": {
+                  "width": "44px",
+                  "height": "44px",
+                  "backgroundColor": "transparent",
+                  "border": "none",
+                  "color": "var(--color-text)",
+                  "fontSize": "var(--fs-18)",
+                  "fontWeight": "800",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "center"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              }
+            ],
+            "styles": {
+              "height": "60px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "borderBottom": "1px solid var(--color-border-subtle)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k14",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k15",
+                "tag": "div",
+                "name": "EN",
+                "text": "EN",
+                "children": [],
+                "styles": {
+                  "width": "42px",
+                  "height": "42px",
+                  "borderRadius": "var(--radius-pill)",
+                  "backgroundColor": "var(--color-bg-tile)",
+                  "border": "2px solid var(--color-cashback)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "center",
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text)",
+                  "flexShrink": "0"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k16",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k17",
+                    "tag": "span",
+                    "name": "enebian_user",
+                    "text": "enebian_user",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-14)",
+                      "fontWeight": "800",
+                      "color": "var(--color-text)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k18",
+                    "tag": "span",
+                    "name": "user***@gmail.com",
+                    "text": "user***@gmail.com",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-1)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-6)",
+              "borderBottom": "1px solid var(--color-border-subtle)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k19",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k20",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k21",
+                    "tag": "span",
+                    "name": "Complete your profile (33%)",
+                    "text": "Complete your profile (33%)",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-14)",
+                      "fontWeight": "800",
+                      "color": "var(--color-text)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k22",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k23",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "33%",
+                          "height": "7px",
+                          "backgroundColor": "var(--color-yellow)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "width": "100%",
+                      "height": "7px",
+                      "backgroundColor": "rgba(255,255,255,0.2)",
+                      "display": "flex"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k24",
+                    "tag": "span",
+                    "name": "2 of 6 tasks completed",
+                    "text": "2 of 6 tasks completed",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)",
+                  "flex": "1"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k25",
+                "tag": "svg",
+                "name": "chevron-right",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k26",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M5.5 3.5L10.5 8l-5 4.5",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8",
+                      "stroke-linecap": "round",
+                      "stroke-linejoin": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "16px",
+                  "height": "16px",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 16 16"
+                }
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "gap": "var(--space-6)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "textDecoration": "none",
+              "color": "var(--color-text)"
+            },
+            "attrs": {
+              "href": "#wizard"
+            }
+          },
+          {
+            "key": "k27",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k28",
+                "tag": "svg",
+                "name": "heart",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k29",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M12 20.5s-7.5-4.7-9.2-9.2C1.6 8 3.4 4.5 6.8 4.5c2 0 3.6 1 5.2 2.9 1.6-1.9 3.2-2.9 5.2-2.9 3.4 0 5.2 3.5 4 6.8-1.7 4.5-9.2 9.2-9.2 9.2z",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8",
+                      "stroke-linejoin": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 24 24"
+                }
+              },
+              {
+                "key": "k30",
+                "tag": "span",
+                "name": "Favorites",
+                "text": "Favorites",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "58px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#favorites"
+            }
+          },
+          {
+            "key": "k31",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k32",
+                "tag": "svg",
+                "name": "user",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k33",
+                    "tag": "circle",
+                    "name": "Circle",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "cx": "12",
+                      "cy": "8",
+                      "r": "4",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8"
+                    }
+                  },
+                  {
+                    "key": "k34",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M4.5 20.5c1.5-3.5 4.3-5 7.5-5s6 1.5 7.5 5",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8",
+                      "stroke-linecap": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 24 24"
+                }
+              },
+              {
+                "key": "k35",
+                "tag": "span",
+                "name": "My account",
+                "text": "My account",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#my-account"
+            }
+          },
+          {
+            "key": "k36",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k37",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k38",
+                    "tag": "svg",
+                    "name": "wallet",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k39",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"
+                        }
+                      },
+                      {
+                        "key": "k40",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "width": "20px",
+                      "height": "20px"
+                    },
+                    "attrs": {
+                      "viewBox": "0 0 24 24",
+                      "fill": "none",
+                      "stroke": "currentColor",
+                      "stroke-width": "2",
+                      "stroke-linecap": "round",
+                      "stroke-linejoin": "round"
+                    }
+                  },
+                  {
+                    "key": "k41",
+                    "tag": "span",
+                    "name": "Balance",
+                    "text": "Balance",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-8)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k42",
+                "tag": "span",
+                "name": "€0.00",
+                "text": "€0.00",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800",
+                  "color": "var(--color-cashback)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#balance"
+            }
+          },
+          {
+            "key": "k43",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k44",
+                "tag": "svg",
+                "name": "gem-diamond",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k45",
+                    "tag": "polygon",
+                    "name": "Polygon",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "points": "6 3 18 3 22 9 12 22 2 9"
+                    }
+                  },
+                  {
+                    "key": "k46",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "2",
+                      "y1": "9",
+                      "x2": "22",
+                      "y2": "9"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "1.8",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k47",
+                "tag": "span",
+                "name": "Enebium",
+                "text": "Enebium",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#enebium"
+            }
+          },
+          {
+            "key": "k48",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k49",
+                "tag": "svg",
+                "name": "cashback-plus",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k50",
+                    "tag": "circle",
+                    "name": "Circle",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "cx": "8",
+                      "cy": "8",
+                      "r": "6.2",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.4",
+                      "stroke-dasharray": "28 5"
+                    }
+                  },
+                  {
+                    "key": "k51",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M8 5.2v5.6M5.2 8h5.6",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.5",
+                      "stroke-linecap": "round"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 16 16"
+                }
+              },
+              {
+                "key": "k52",
+                "tag": "span",
+                "name": "Cashback",
+                "text": "Cashback",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#cashback"
+            }
+          },
+          {
+            "key": "k53",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k54",
+                "tag": "svg",
+                "name": "cart",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k55",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M3 4h2l2.4 10.5a1 1 0 0 0 1 .8h9.6a1 1 0 0 0 1-.8L21 7H6.5",
+                      "stroke": "currentColor",
+                      "stroke-width": "1.8",
+                      "stroke-linecap": "round",
+                      "stroke-linejoin": "round"
+                    }
+                  },
+                  {
+                    "key": "k56",
+                    "tag": "circle",
+                    "name": "Circle",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "cx": "9.5",
+                      "cy": "19.5",
+                      "r": "1.5",
+                      "fill": "currentColor"
+                    }
+                  },
+                  {
+                    "key": "k57",
+                    "tag": "circle",
+                    "name": "Circle",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "cx": "17.5",
+                      "cy": "19.5",
+                      "r": "1.5",
+                      "fill": "currentColor"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "fill": "none",
+                  "viewBox": "0 0 24 24"
+                }
+              },
+              {
+                "key": "k58",
+                "tag": "span",
+                "name": "Orders",
+                "text": "Orders",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#orders"
+            }
+          },
+          {
+            "key": "k59",
+            "tag": "a",
+            "name": "Link",
+            "text": "",
+            "children": [
+              {
+                "key": "k60",
+                "tag": "svg",
+                "name": "gamepad-key",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k61",
+                    "tag": "rect",
+                    "name": "Rect",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x": "2",
+                      "y": "6",
+                      "width": "20",
+                      "height": "12",
+                      "rx": "4"
+                    }
+                  },
+                  {
+                    "key": "k62",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M6 12h4M8 10v4M15 11h.01M18 13h.01"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "1.8",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k63",
+                "tag": "span",
+                "name": "Keys library",
+                "text": "Keys library",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600",
+              "textDecoration": "none"
+            },
+            "attrs": {
+              "href": "#library"
+            }
+          },
+          {
+            "key": "k64",
+            "tag": "button",
+            "name": "Button",
+            "text": "",
+            "children": [
+              {
+                "key": "k65",
+                "tag": "svg",
+                "name": "logout-exit",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k66",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"
+                    }
+                  },
+                  {
+                    "key": "k67",
+                    "tag": "polyline",
+                    "name": "Polyline",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "points": "16 17 21 12 16 7"
+                    }
+                  },
+                  {
+                    "key": "k68",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "21",
+                      "y1": "12",
+                      "x2": "9",
+                      "y2": "12"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "20px",
+                  "height": "20px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "1.8",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              },
+              {
+                "key": "k69",
+                "tag": "span",
+                "name": "Logout",
+                "text": "Logout",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "56px",
+              "padding": "0 var(--space-10)",
+              "display": "flex",
+              "alignItems": "center",
+              "gap": "var(--space-8)",
+              "backgroundColor": "transparent",
+              "border": "none",
+              "color": "var(--color-text)",
+              "fontSize": "var(--fs-15)",
+              "fontWeight": "600"
+            },
+            "attrs": {
+              "type": "button"
+            }
+          }
+        ],
+        "styles": {
+          "width": "390px",
+          "backgroundColor": "#290e67",
+          "color": "var(--color-text)",
+          "display": "flex",
+          "flexDirection": "column"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-mobile-checkout-header": {
       "id": "eneba-mobile-checkout-header",
       "name": "eneba-mobile-checkout-header",
@@ -8072,6 +9432,1140 @@
         ],
         "styles": {
           "padding": "var(--space-10)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-mobile-footer-full": {
+      "id": "eneba-mobile-footer-full",
+      "name": "eneba-mobile-footer-full",
+      "tree": {
+        "key": "root",
+        "tag": "footer",
+        "name": "Mobile Full Footer",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Mobile Payment White Bar",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "svg",
+                    "name": "eneba-mark",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k4",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#fd5a20",
+                          "d": "M.02 34.72C0 38.71 3.57 39.8 5.33 36.3c2.94-5.87 10.27-8.24 18.69-6.88 7.34 1.19-20.9-16.14-24 5.3z"
+                        }
+                      },
+                      {
+                        "key": "k5",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#fdbf45",
+                          "d": "M42.82 14.13a13.79 13.79 0 0 0-5.26-5.72 1.49 1.49 0 0 1 .3-.47 1.8 1.8 0 0 0 .43-1.82 1.52 1.52 0 0 1 .26-1.34 1.72 1.72 0 0 0 .33-1.43 1.49 1.49 0 0 1 .12-.92c.3-.67.69-1.83-.1-2.26-.94-.5-2.17.68-2.65 1.7a1.48 1.48 0 0 1-.75.74 2.58 2.58 0 0 0-1.4 1.52 1.49 1.49 0 0 1-.86.97 2.59 2.59 0 0 0-1.33 1.23 25.7 25.7 0 0 0-14.03 1.78 29.89 29.89 0 0 0-12.75 9.84A26.38 26.38 0 0 0 .02 34.72a5.65 5.65 0 0 1 3-4.01 16.92 16.92 0 0 1 6.27-1.87 43.7 43.7 0 0 1 7.97-.19 64.39 64.39 0 0 1 8.09 1 19.52 19.52 0 0 0 9.2-.27 13.57 13.57 0 0 0 6.2-3.76 11.33 11.33 0 0 0 2.86-5.63 9.33 9.33 0 0 0-.79-5.86z"
+                        }
+                      },
+                      {
+                        "key": "k6",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#fa9837",
+                          "d": "M25.35 29.66c10.1 1.92 16.54-3.13 18.07-8.82-7.13 14.87-19.84 4.3-34.78 5-5.05.24-7.99-1.6-2.75-8.88A26.39 26.39 0 0 0 .02 34.72c1.1-7 15.16-6.99 25.33-5.06z"
+                        }
+                      },
+                      {
+                        "key": "k7",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#a30011",
+                          "d": "M51.32 6.26c-3.44-2-6.18.54-4.02 3.81 3.6 5.49 1.98 13.01-3.41 19.62-4.7 5.76 24.43-10 7.43-23.43z"
+                        }
+                      },
+                      {
+                        "key": "k8",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#f33d96",
+                          "d": "M66.08 33.18c3.64-2.84 3.17-4.46-.5-4.84a29 29 0 0 0-2.3-9.26A26.38 26.38 0 0 0 51.31 6.26a5.64 5.64 0 0 1 1.97 4.6 16.92 16.92 0 0 1-1.52 6.37 43.7 43.7 0 0 1-3.83 7 64.39 64.39 0 0 1-4.93 6.5 19.52 19.52 0 0 0-4.37 8.1 13.57 13.57 0 0 0 .16 7.25 11.33 11.33 0 0 0 3.43 5.3 9.33 9.33 0 0 0 5.48 2.25 14.48 14.48 0 0 0 11.87-5.16 20.46 20.46 0 0 0 2.09-2.8 2.02 2.02 0 0 1 .68-.66c6.37-3.8 7.14-5.9 3.08-6.28 5.66-3.62 5.6-5.47.65-5.55z"
+                        }
+                      },
+                      {
+                        "key": "k9",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#e10d66",
+                          "d": "M43.01 30.72c-6.72 7.79-5.57 15.89-1.42 20.06-9.29-13.62 6.23-19.32 13.1-32.6 2.32-4.5 5.38-6.12 9.06 2.07A26.39 26.39 0 0 0 51.32 6.26c5.5 4.47-1.54 16.63-8.3 24.46z"
+                        }
+                      },
+                      {
+                        "key": "k10",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#1f9175",
+                          "d": "M50.27 64.85c3.46-2 2.61-5.63-1.3-5.39-6.55.4-12.28-4.74-15.33-12.7C31 39.8 30.17 72.91 50.27 64.84z"
+                        }
+                      },
+                      {
+                        "key": "k11",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#7ef4c3",
+                          "d": "M45.3 64.27a16.92 16.92 0 0 1-4.76-4.49 43.7 43.7 0 0 1-4.17-6.8 64.38 64.38 0 0 1-3.19-7.5l-.19-.52c2.17-1.61 2.94-2.89 2.25-3.78-.59-.75-2.24-1.22-5.01-1.37a16.65 16.65 0 0 0-1.9-2.16 13.57 13.57 0 0 0-6.37-3.46 11.33 11.33 0 0 0-6.3.35 9.33 9.33 0 0 0-4.68 3.62 14.24 14.24 0 0 0-1.8 11.65c-1.62 2.23-2.3 3.81-2.08 4.74.25 1.1 1.74 1.3 4.37.63a27.55 27.55 0 0 0 6.82 7.57 29.89 29.89 0 0 0 14.92 6.1 26.38 26.38 0 0 0 17.06-4 5.64 5.64 0 0 1-4.97-.58z"
+                        }
+                      },
+                      {
+                        "key": "k12",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "fill": "#4cd69e",
+                          "d": "M33.18 45.48c-3.41-9.7-11.01-12.74-16.7-11.2 16.44-1.3 13.67 15 21.78 27.57 2.74 4.25 2.63 7.7-6.3 6.83a26.39 26.39 0 0 0 18.31-3.83c-6.6 2.55-13.65-9.6-17.09-19.37z"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "width": "18px",
+                      "height": "18px"
+                    },
+                    "attrs": {
+                      "viewBox": "0 0 69 69"
+                    }
+                  },
+                  {
+                    "key": "k13",
+                    "tag": "span",
+                    "name": "eneba wallet",
+                    "text": "eneba wallet",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "fontWeight": "800",
+                      "color": "var(--color-text-dark)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-2)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k14",
+                "tag": "span",
+                "name": "VISA",
+                "text": "VISA",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-13)",
+                  "fontWeight": "800",
+                  "color": "#1434cb"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k15",
+                "tag": "span",
+                "name": "mastercard",
+                "text": "mastercard",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-11)",
+                  "fontWeight": "800",
+                  "color": "#eb001b"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k16",
+                "tag": "span",
+                "name": "Apple Pay",
+                "text": "Apple Pay",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-12)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text-black)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k17",
+                "tag": "span",
+                "name": "G Pay",
+                "text": "G Pay",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-12)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text-black)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k18",
+                "tag": "span",
+                "name": "PayPal",
+                "text": "PayPal",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-13)",
+                  "fontWeight": "800",
+                  "color": "#003087"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k19",
+                "tag": "span",
+                "name": "Crypto",
+                "text": "Crypto",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-11)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text-dark)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "100%",
+              "backgroundColor": "var(--color-bg-white)",
+              "padding": "var(--space-8) var(--space-8)",
+              "display": "flex",
+              "flexWrap": "wrap",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "gap": "var(--space-8)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k20",
+            "tag": "div",
+            "name": "Mobile Footer Body",
+            "text": "",
+            "children": [
+              {
+                "key": "k21",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k22",
+                    "tag": "span",
+                    "name": "About Eneba",
+                    "text": "About Eneba",
+                    "classes": [
+                      "eneba-footer-heading"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "marginBottom": "var(--space-3)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k23",
+                    "tag": "span",
+                    "name": "About us",
+                    "text": "About us",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k24",
+                    "tag": "span",
+                    "name": "Contact us",
+                    "text": "Contact us",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k25",
+                    "tag": "span",
+                    "name": "Careers",
+                    "text": "Careers",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k26",
+                    "tag": "span",
+                    "name": "Eneba Trust \u0026 Transparency",
+                    "text": "Eneba Trust \u0026 Transparency",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k27",
+                    "tag": "span",
+                    "name": "Engineering",
+                    "text": "Engineering",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-2)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k28",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k29",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k30",
+                        "tag": "span",
+                        "name": "Buy",
+                        "text": "Buy",
+                        "classes": [
+                          "eneba-footer-heading"
+                        ],
+                        "children": [],
+                        "styles": {
+                          "marginBottom": "var(--space-3)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k31",
+                        "tag": "span",
+                        "name": "How to buy",
+                        "text": "How to buy",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k32",
+                        "tag": "span",
+                        "name": "Collections",
+                        "text": "Collections",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k33",
+                        "tag": "span",
+                        "name": "Loyalty program",
+                        "text": "Loyalty program",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k34",
+                        "tag": "span",
+                        "name": "Discounts",
+                        "text": "Discounts",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "flex": "1",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-2)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k35",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k36",
+                        "tag": "span",
+                        "name": "Help",
+                        "text": "Help",
+                        "classes": [
+                          "eneba-footer-heading"
+                        ],
+                        "children": [],
+                        "styles": {
+                          "marginBottom": "var(--space-3)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k37",
+                        "tag": "span",
+                        "name": "FAQ",
+                        "text": "FAQ",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k38",
+                        "tag": "span",
+                        "name": "How to activate game",
+                        "text": "How to activate game",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k39",
+                        "tag": "span",
+                        "name": "Create a ticket",
+                        "text": "Create a ticket",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k40",
+                        "tag": "span",
+                        "name": "Return policy",
+                        "text": "Return policy",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k41",
+                        "tag": "span",
+                        "name": "Content reporting",
+                        "text": "Content reporting",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "flex": "1",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-2)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "gap": "var(--space-10)",
+                  "width": "100%"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k42",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k43",
+                    "tag": "span",
+                    "name": "Community",
+                    "text": "Community",
+                    "classes": [
+                      "eneba-footer-heading"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "marginBottom": "var(--space-3)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k44",
+                    "tag": "span",
+                    "name": "Gaming news",
+                    "text": "Gaming news",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k45",
+                    "tag": "span",
+                    "name": "Giveaways",
+                    "text": "Giveaways",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k46",
+                    "tag": "span",
+                    "name": "Become affiliate",
+                    "text": "Become affiliate",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k47",
+                    "tag": "span",
+                    "name": "Snakzy: Play and Earn",
+                    "text": "Snakzy: Play and Earn",
+                    "classes": [
+                      "eneba-footer-link"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-2)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k48",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k49",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k50",
+                        "tag": "span",
+                        "name": "Business",
+                        "text": "Business",
+                        "classes": [
+                          "eneba-footer-heading"
+                        ],
+                        "children": [],
+                        "styles": {
+                          "marginBottom": "var(--space-3)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k51",
+                        "tag": "span",
+                        "name": "Sell on Eneba",
+                        "text": "Sell on Eneba",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k52",
+                        "tag": "span",
+                        "name": "Advertise with Us",
+                        "text": "Advertise with Us",
+                        "classes": [
+                          "eneba-footer-link"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "flex": "1",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-2)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k53",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k54",
+                        "tag": "span",
+                        "name": "Follow us",
+                        "text": "Follow us",
+                        "classes": [
+                          "eneba-footer-heading"
+                        ],
+                        "children": [],
+                        "styles": {
+                          "marginBottom": "0"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k55",
+                        "tag": "div",
+                        "name": "Row",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k56",
+                            "tag": "span",
+                            "name": "f",
+                            "text": "f",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k57",
+                            "tag": "span",
+                            "name": "X",
+                            "text": "X",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k58",
+                            "tag": "span",
+                            "name": "IG",
+                            "text": "IG",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k59",
+                            "tag": "span",
+                            "name": "DC",
+                            "text": "DC",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k60",
+                            "tag": "span",
+                            "name": "RD",
+                            "text": "RD",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "gap": "var(--space-5)",
+                          "fontSize": "var(--fs-14)",
+                          "fontWeight": "800",
+                          "color": "var(--color-text)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k61",
+                        "tag": "div",
+                        "name": "Row",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k62",
+                            "tag": "span",
+                            "name": "PC MAG",
+                            "text": "PC MAG",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "11px",
+                              "fontWeight": "800",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k63",
+                            "tag": "span",
+                            "name": "EDITOR’S CHOICE",
+                            "text": "EDITOR’S CHOICE",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "9px",
+                              "fontWeight": "800",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "width": "136px",
+                          "backgroundColor": "#d32252",
+                          "padding": "6px 10px",
+                          "display": "flex",
+                          "alignItems": "center",
+                          "gap": "6px"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k64",
+                        "tag": "div",
+                        "name": "Row",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k65",
+                            "tag": "span",
+                            "name": "MONSTER",
+                            "text": "MONSTER",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "12px",
+                              "fontWeight": "800",
+                              "color": "var(--color-lime)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k66",
+                            "tag": "span",
+                            "name": "ENERGY",
+                            "text": "ENERGY",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "8px",
+                              "fontWeight": "800",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "width": "136px",
+                          "backgroundColor": "#0b0b0b",
+                          "border": "1px solid var(--color-border-subtle)",
+                          "padding": "6px 10px",
+                          "display": "flex",
+                          "alignItems": "center",
+                          "gap": "6px"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "flex": "1",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "gap": "var(--space-10)",
+                  "width": "100%"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k67",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k68",
+                    "tag": "span",
+                    "name": "See our reviews on",
+                    "text": "See our reviews on",
+                    "classes": [
+                      "eneba-footer-heading"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "marginBottom": "0"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k69",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k70",
+                        "tag": "svg",
+                        "name": "trustpilot-star",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k71",
+                            "tag": "path",
+                            "name": "Path",
+                            "text": "",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {
+                              "fill": "currentColor",
+                              "d": "M12 2l2.9 6.6 7.1.7-5.3 4.8 1.5 7L12 17.5 5.8 21.1l1.5-7L2 9.3l7.1-.7z"
+                            }
+                          }
+                        ],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "color": "var(--color-trustpilot)"
+                        },
+                        "attrs": {
+                          "viewBox": "0 0 24 24"
+                        }
+                      },
+                      {
+                        "key": "k72",
+                        "tag": "span",
+                        "name": "Trustpilot",
+                        "text": "Trustpilot",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-14)",
+                          "fontWeight": "800",
+                          "color": "var(--color-text)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k73",
+                        "tag": "span",
+                        "name": "★★★★★",
+                        "text": "★★★★★",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-12)",
+                          "fontWeight": "800",
+                          "color": "var(--color-trustpilot)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k74",
+                    "tag": "span",
+                    "name": "TrustScore 4.4 · 339,325 reviews",
+                    "text": "TrustScore 4.4 · 339,325 reviews",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k75",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k76",
+                    "tag": "span",
+                    "name": "Get personalized game deals",
+                    "text": "Get personalized game deals",
+                    "classes": [
+                      "eneba-footer-heading"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "marginBottom": "0"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k77",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k78",
+                        "tag": "div",
+                        "name": "Enter your email",
+                        "text": "Enter your email",
+                        "children": [],
+                        "styles": {
+                          "flex": "1",
+                          "height": "44px",
+                          "backgroundColor": "var(--color-bg-input)",
+                          "border": "1px solid var(--color-border-muted)",
+                          "padding": "0 var(--space-8)",
+                          "display": "flex",
+                          "alignItems": "center",
+                          "fontSize": "var(--fs-13)",
+                          "color": "var(--color-text-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k79",
+                        "tag": "button",
+                        "name": "Subscribe",
+                        "text": "Subscribe",
+                        "children": [],
+                        "styles": {
+                          "height": "44px",
+                          "padding": "0 var(--space-10)",
+                          "backgroundColor": "transparent",
+                          "border": "1px solid var(--color-border-white)",
+                          "color": "var(--color-text)",
+                          "fontSize": "var(--fs-13)",
+                          "fontWeight": "800"
+                        },
+                        "attrs": {
+                          "type": "button"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "width": "100%"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k80",
+                    "tag": "span",
+                    "name": "You can unsubscribe at any ti…",
+                    "text": "You can unsubscribe at any time. Visit Privacy notice for more information",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-11)",
+                      "lineHeight": "16px",
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k81",
+                "tag": "button",
+                "name": "Button",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k82",
+                    "tag": "img",
+                    "name": "Image",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "12px",
+                      "borderRadius": "var(--radius-pill)",
+                      "objectFit": "cover"
+                    },
+                    "attrs": {
+                      "alt": "LT",
+                      "src": "http://127.0.0.1:3000/api/assets/0d979506.svg"
+                    }
+                  },
+                  {
+                    "key": "k83",
+                    "tag": "span",
+                    "name": "English EU | EUR",
+                    "text": "English EU | EUR",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "width": "fit-content",
+                  "height": "44px",
+                  "padding": "0 var(--space-8)",
+                  "backgroundColor": "transparent",
+                  "border": "1px solid var(--color-border-white)",
+                  "color": "var(--color-text)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-4)",
+                  "fontSize": "var(--fs-12)",
+                  "fontWeight": "800"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              },
+              {
+                "key": "k84",
+                "tag": "span",
+                "name": "Copyright © 2026 Eneba. All R…",
+                "text": "Copyright © 2026 Eneba. All Rights Reserved. JSC “Helis play”, Gyneju St. 4-333, Vilnius, the Republic of Lithuania. Terms and Conditions, Privacy notice, Cookie preferences.",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-11)",
+                  "lineHeight": "17px",
+                  "color": "var(--color-text-muted)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "100%",
+              "backgroundColor": "var(--color-bg-footer)",
+              "padding": "var(--space-16) var(--space-10)",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-12)",
+              "color": "var(--color-text)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "display": "flex",
+          "flexDirection": "column"
         },
         "attrs": {}
       }
@@ -9752,6 +12246,269 @@
         "attrs": {}
       }
     },
+    "eneba-network-error-card": {
+      "id": "eneba-network-error-card",
+      "name": "eneba-network-error-card",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Network Error Card",
+        "text": "",
+        "classes": [
+          "eneba-panel"
+        ],
+        "children": [
+          {
+            "key": "error-icon-wrap",
+            "slot": "error-icon-wrap",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k1",
+                "tag": "svg",
+                "name": "wifi-off",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k2",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "2",
+                      "y1": "2",
+                      "x2": "22",
+                      "y2": "22"
+                    }
+                  },
+                  {
+                    "key": "k3",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M8.5 16.5a5 5 0 0 1 7 0"
+                    }
+                  },
+                  {
+                    "key": "k4",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M5 12.859a10 10 0 0 1 5.17-2.69"
+                    }
+                  },
+                  {
+                    "key": "k5",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M19 12.859a10 10 0 0 0-2.007-1.523"
+                    }
+                  },
+                  {
+                    "key": "k6",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M2 8.82a15 15 0 0 1 4.177-2.643"
+                    }
+                  },
+                  {
+                    "key": "k7",
+                    "tag": "path",
+                    "name": "Path",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "d": "M22 8.82a15 15 0 0 0-11.288-3.764"
+                    }
+                  },
+                  {
+                    "key": "k8",
+                    "tag": "line",
+                    "name": "Line",
+                    "text": "",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {
+                      "x1": "12",
+                      "y1": "20",
+                      "x2": "12.01",
+                      "y2": "20"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "30px",
+                  "height": "30px"
+                },
+                "attrs": {
+                  "viewBox": "0 0 24 24",
+                  "fill": "none",
+                  "stroke": "currentColor",
+                  "stroke-width": "2",
+                  "stroke-linecap": "round",
+                  "stroke-linejoin": "round"
+                }
+              }
+            ],
+            "styles": {
+              "width": "64px",
+              "height": "64px",
+              "backgroundColor": "var(--color-bg-section-alt)",
+              "border": "1px solid var(--color-danger)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "color": "var(--color-danger-bright)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k9",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "error-code",
+                "slot": "error-code",
+                "tag": "span",
+                "name": "NETWORK HICCUP · ERR_CONNECTI…",
+                "text": "NETWORK HICCUP · ERR_CONNECTION_TIMED_OUT",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-11)",
+                  "fontWeight": "800",
+                  "letterSpacing": "0.6px",
+                  "color": "var(--color-danger-bright)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "error-title",
+                "slot": "error-title",
+                "tag": "h2",
+                "name": "Something went wrong while lo…",
+                "text": "Something went wrong while loading",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-22)",
+                  "fontWeight": "800",
+                  "lineHeight": "28px",
+                  "color": "var(--color-text)",
+                  "margin": "0"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "error-desc",
+                "slot": "error-desc",
+                "tag": "span",
+                "name": "Your connection hiccuped or E…",
+                "text": "Your connection hiccuped or Eneba servers took too long to respond. Your cart and wallet balance are safe.",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-13)",
+                  "lineHeight": "20px",
+                  "color": "var(--color-text-secondary)",
+                  "maxWidth": "420px"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-4)",
+              "alignItems": "center"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k10",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "retry-btn",
+                "slot": "retry-btn",
+                "tag": "button",
+                "name": "Try again",
+                "text": "Try again",
+                "classes": [
+                  "eneba-btn-primary"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "180px",
+                  "height": "44px",
+                  "fontSize": "var(--fs-14)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              },
+              {
+                "key": "secondary-btn",
+                "slot": "secondary-btn",
+                "tag": "button",
+                "name": "Go to Homepage",
+                "text": "Go to Homepage",
+                "classes": [
+                  "eneba-btn-outline"
+                ],
+                "children": [],
+                "styles": {
+                  "width": "180px",
+                  "height": "44px",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              }
+            ],
+            "styles": {
+              "display": "flex",
+              "gap": "var(--space-6)",
+              "flexWrap": "wrap",
+              "justifyContent": "center",
+              "width": "100%"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "maxWidth": "560px",
+          "width": "100%",
+          "alignItems": "center",
+          "textAlign": "center",
+          "padding": "var(--space-20) var(--space-16)",
+          "gap": "var(--space-8)",
+          "borderColor": "var(--color-danger)"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-offer-row": {
       "id": "eneba-offer-row",
       "name": "eneba-offer-row",
@@ -10738,6 +13495,446 @@
           "backgroundColor": "var(--color-bg-white)",
           "display": "flex",
           "alignItems": "center"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-pdp-details-tabs": {
+      "id": "eneba-pdp-details-tabs",
+      "name": "eneba-pdp-details-tabs",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "PDP Product Details Tabs",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "span",
+            "name": "Product Details",
+            "text": "Product Details",
+            "children": [],
+            "styles": {
+              "fontSize": "var(--fs-22)",
+              "fontWeight": "800",
+              "color": "var(--color-text)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k2",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k3",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k4",
+                    "tag": "button",
+                    "name": "Description",
+                    "text": "Description",
+                    "children": [],
+                    "styles": {
+                      "padding": "0 var(--space-12)",
+                      "backgroundColor": "var(--color-bg-card)",
+                      "border": "none",
+                      "color": "var(--color-text)",
+                      "fontSize": "var(--fs-14)",
+                      "fontWeight": "800",
+                      "height": "50px"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  },
+                  {
+                    "key": "k5",
+                    "tag": "button",
+                    "name": "Activation guide",
+                    "text": "Activation guide",
+                    "children": [],
+                    "styles": {
+                      "padding": "0 var(--space-12)",
+                      "backgroundColor": "transparent",
+                      "border": "none",
+                      "color": "var(--color-text-secondary)",
+                      "fontSize": "var(--fs-14)",
+                      "fontWeight": "600",
+                      "height": "50px"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  }
+                ],
+                "styles": {
+                  "width": "100%",
+                  "height": "50px",
+                  "backgroundColor": "var(--color-bg-section-alt)",
+                  "display": "flex",
+                  "alignItems": "stretch",
+                  "borderBottom": "1px solid var(--color-border-subtle)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k6",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k7",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "desc-heading",
+                        "slot": "desc-heading",
+                        "tag": "span",
+                        "name": "Steam Wallet Gift Card 20 EUR",
+                        "text": "Steam Wallet Gift Card 20 EUR",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-16)",
+                          "fontWeight": "800",
+                          "color": "var(--color-text)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k8",
+                        "tag": "div",
+                        "name": "Row",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k9",
+                            "tag": "span",
+                            "name": "★★★★★",
+                            "text": "★★★★★",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-15)",
+                              "fontWeight": "800",
+                              "color": "var(--color-yellow)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k10",
+                            "tag": "span",
+                            "name": "5.00",
+                            "text": "5.00",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-13)",
+                              "fontWeight": "800",
+                              "color": "var(--color-yellow)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k11",
+                            "tag": "span",
+                            "name": "/ 5 from 1 ratings",
+                            "text": "/ 5 from 1 ratings",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-12)",
+                              "color": "var(--color-text-secondary)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "alignItems": "center",
+                          "gap": "var(--space-4)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-3)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k12",
+                    "tag": "span",
+                    "name": "You can buy Steam card credit…",
+                    "text": "You can buy Steam card credit here with the Steam Gift Card digital wallet code. It enables instant wallet top-ups for games, DLCs, in-game items, and Valve Store purchases.",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-13)",
+                      "lineHeight": "20px",
+                      "color": "var(--color-text-secondary)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k13",
+                    "tag": "div",
+                    "name": "Column",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k14",
+                        "tag": "span",
+                        "name": "How to activate (Activation G…",
+                        "text": "How to activate (Activation Guide Preview)",
+                        "children": [],
+                        "styles": {
+                          "fontSize": "var(--fs-14)",
+                          "fontWeight": "800",
+                          "color": "var(--color-text)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k15",
+                        "tag": "div",
+                        "name": "Column",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k16",
+                            "tag": "span",
+                            "name": "1. Install and launch the Ste…",
+                            "text": "1. Install and launch the Steam desktop application, then sign into your account.",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-12)",
+                              "lineHeight": "18px",
+                              "color": "var(--color-text-secondary)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k17",
+                            "tag": "span",
+                            "name": "2. Click your profile name in…",
+                            "text": "2. Click your profile name in the top-right corner and select View my wallet.",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-12)",
+                              "lineHeight": "18px",
+                              "color": "var(--color-text-secondary)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k18",
+                            "tag": "span",
+                            "name": "3. Choose Redeem a Steam Gift…",
+                            "text": "3. Choose Redeem a Steam Gift Card or Wallet Code.",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-12)",
+                              "lineHeight": "18px",
+                              "color": "var(--color-text-secondary)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k19",
+                            "tag": "span",
+                            "name": "4. Paste your 15-character di…",
+                            "text": "4. Paste your 15-character digital activation key from Eneba and click Continue.",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-12)",
+                              "lineHeight": "18px",
+                              "color": "var(--color-text-secondary)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "gap": "var(--space-2)",
+                          "padding": "var(--space-8)",
+                          "backgroundColor": "var(--color-bg-section-alt)",
+                          "border": "1px solid var(--color-border-subtle)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "gap": "var(--space-3)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k20",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k21",
+                        "tag": "div",
+                        "name": "Column",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k22",
+                            "tag": "span",
+                            "name": "Release date",
+                            "text": "Release date",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-11)",
+                              "color": "var(--color-text-muted)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k23",
+                            "tag": "span",
+                            "name": "September 10, 2013",
+                            "text": "September 10, 2013",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-13)",
+                              "fontWeight": "600",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "gap": "var(--space-1)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k24",
+                        "tag": "div",
+                        "name": "Column",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k25",
+                            "tag": "span",
+                            "name": "Publisher",
+                            "text": "Publisher",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-11)",
+                              "color": "var(--color-text-muted)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k26",
+                            "tag": "span",
+                            "name": "Valve",
+                            "text": "Valve",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-13)",
+                              "fontWeight": "600",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "gap": "var(--space-1)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k27",
+                        "tag": "div",
+                        "name": "Column",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k28",
+                            "tag": "span",
+                            "name": "Developers",
+                            "text": "Developers",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-11)",
+                              "color": "var(--color-text-muted)"
+                            },
+                            "attrs": {}
+                          },
+                          {
+                            "key": "k29",
+                            "tag": "span",
+                            "name": "Valve Corporation",
+                            "text": "Valve Corporation",
+                            "children": [],
+                            "styles": {
+                              "fontSize": "var(--fs-13)",
+                              "fontWeight": "600",
+                              "color": "var(--color-text)"
+                            },
+                            "attrs": {}
+                          }
+                        ],
+                        "styles": {
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "gap": "var(--space-1)"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "gap": "var(--space-16)",
+                      "flexWrap": "wrap",
+                      "paddingTop": "var(--space-6)",
+                      "borderTop": "1px solid var(--color-border-subtle)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-12)",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-8)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "100%",
+              "backgroundColor": "var(--color-bg-card)",
+              "border": "1px solid var(--color-border-subtle)",
+              "display": "flex",
+              "flexDirection": "column"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "100%",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "var(--space-10)"
         },
         "attrs": {}
       }
@@ -14159,6 +17356,424 @@
         "attrs": {}
       }
     },
+    "eneba-product-card-hover": {
+      "id": "eneba-product-card-hover",
+      "name": "eneba-product-card-hover",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Hovered Product Card",
+        "text": "",
+        "classes": [
+          "eneba-card"
+        ],
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Frame",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "img",
+                "name": "Image",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "100%",
+                  "height": "100%",
+                  "objectFit": "cover",
+                  "display": "block"
+                },
+                "attrs": {
+                  "alt": "Steam 20 EUR",
+                  "src": "http://127.0.0.1:3000/api/assets/a5d63ff0.jpg"
+                }
+              },
+              {
+                "key": "wishlist-corner",
+                "slot": "wishlist-corner",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k3",
+                    "tag": "svg",
+                    "name": "heart",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k4",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M12 20.5s-7.5-4.7-9.2-9.2C1.6 8 3.4 4.5 6.8 4.5c2 0 3.6 1 5.2 2.9 1.6-1.9 3.2-2.9 5.2-2.9 3.4 0 5.2 3.5 4 6.8-1.7 4.5-9.2 9.2-9.2 9.2z",
+                          "stroke": "currentColor",
+                          "stroke-width": "1.8",
+                          "stroke-linejoin": "round"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "width": "18px",
+                      "height": "18px"
+                    },
+                    "attrs": {
+                      "fill": "none",
+                      "viewBox": "0 0 24 24"
+                    }
+                  }
+                ],
+                "styles": {
+                  "position": "absolute",
+                  "top": "0",
+                  "right": "0",
+                  "width": "44px",
+                  "height": "44px",
+                  "backgroundColor": "rgba(255,255,255,0.82)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "center",
+                  "color": "var(--color-text-dark)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k5",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "classes": [
+                  "eneba-cashback-pill"
+                ],
+                "children": [
+                  {
+                    "key": "k6",
+                    "tag": "svg",
+                    "name": "cashback-plus",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k7",
+                        "tag": "circle",
+                        "name": "Circle",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "cx": "8",
+                          "cy": "8",
+                          "r": "6.2",
+                          "stroke": "currentColor",
+                          "stroke-width": "1.4",
+                          "stroke-dasharray": "28 5"
+                        }
+                      },
+                      {
+                        "key": "k8",
+                        "tag": "path",
+                        "name": "Path",
+                        "text": "",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {
+                          "d": "M8 5.2v5.6M5.2 8h5.6",
+                          "stroke": "currentColor",
+                          "stroke-width": "1.5",
+                          "stroke-linecap": "round"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "width": "12px",
+                      "height": "12px"
+                    },
+                    "attrs": {
+                      "fill": "none",
+                      "viewBox": "0 0 16 16"
+                    }
+                  },
+                  {
+                    "key": "k9",
+                    "tag": "span",
+                    "name": "CASHBACK",
+                    "text": "CASHBACK",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "bottom": "32px"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k10",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "classes": [
+                  "eneba-card-platform"
+                ],
+                "children": [
+                  {
+                    "key": "k11",
+                    "tag": "span",
+                    "name": "Steam Gift Card",
+                    "text": "Steam Gift Card",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "100%",
+              "height": "190px",
+              "position": "relative",
+              "overflow": "hidden",
+              "backgroundColor": "var(--color-bg-card)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k12",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k13",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "title",
+                    "slot": "title",
+                    "tag": "span",
+                    "name": "Steam Wallet Gift Card 20 EUR…",
+                    "text": "Steam Wallet Gift Card 20 EUR Steam Key LITHUANIA",
+                    "children": [],
+                    "styles": {
+                      "fontSize": "var(--fs-12)",
+                      "fontWeight": "800",
+                      "lineHeight": "17px",
+                      "color": "var(--color-text)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "region",
+                    "slot": "region",
+                    "tag": "span",
+                    "name": "LITHUANIA",
+                    "text": "LITHUANIA",
+                    "classes": [
+                      "eneba-card-region"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-2)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k14",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k15",
+                    "tag": "span",
+                    "name": "From",
+                    "text": "From",
+                    "classes": [
+                      "eneba-card-from"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k16",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "price",
+                        "slot": "price",
+                        "tag": "span",
+                        "name": "€22.16",
+                        "text": "€22.16",
+                        "classes": [
+                          "eneba-card-price"
+                        ],
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k17",
+                        "tag": "svg",
+                        "name": "info-circle",
+                        "text": "",
+                        "children": [
+                          {
+                            "key": "k18",
+                            "tag": "circle",
+                            "name": "Circle",
+                            "text": "",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {
+                              "cx": "8",
+                              "cy": "8",
+                              "r": "6.8",
+                              "stroke": "currentColor",
+                              "stroke-width": "1.2"
+                            }
+                          },
+                          {
+                            "key": "k19",
+                            "tag": "path",
+                            "name": "Path",
+                            "text": "",
+                            "children": [],
+                            "styles": {},
+                            "attrs": {
+                              "d": "M8 7.2v4M8 5h.01",
+                              "stroke": "currentColor",
+                              "stroke-width": "1.4",
+                              "stroke-linecap": "round"
+                            }
+                          }
+                        ],
+                        "styles": {
+                          "width": "14px",
+                          "height": "14px",
+                          "color": "var(--color-text-muted)"
+                        },
+                        "attrs": {
+                          "fill": "none",
+                          "viewBox": "0 0 16 16"
+                        }
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-3)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "cashback",
+                    "slot": "cashback",
+                    "tag": "span",
+                    "name": "Cashback: €1.11",
+                    "text": "Cashback: €1.11",
+                    "classes": [
+                      "eneba-card-cashback-text"
+                    ],
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-2)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k20",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k21",
+                    "tag": "button",
+                    "name": "Add to cart",
+                    "text": "Add to cart",
+                    "classes": [
+                      "eneba-btn-primary"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "height": "35px",
+                      "fontSize": "var(--fs-14)"
+                    },
+                    "attrs": {
+                      "type": "button"
+                    }
+                  },
+                  {
+                    "key": "k22",
+                    "tag": "a",
+                    "name": "View offers",
+                    "text": "View offers",
+                    "classes": [
+                      "eneba-btn-outline",
+                      "eneba-btn-outline--full"
+                    ],
+                    "children": [],
+                    "styles": {
+                      "height": "35px",
+                      "fontSize": "var(--fs-14)"
+                    },
+                    "attrs": {
+                      "href": "#offers"
+                    }
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)",
+                  "paddingTop": "var(--space-2)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "12px 15px 15px 15px",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-5)",
+              "backgroundColor": "var(--color-bg-card)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "222px",
+          "borderColor": "var(--color-yellow)",
+          "boxShadow": "var(--shadow-dropdown)"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-product-card-lg": {
       "id": "eneba-product-card-lg",
       "name": "eneba-product-card-lg",
@@ -15439,6 +19054,125 @@
         "attrs": {}
       }
     },
+    "eneba-skeleton-card": {
+      "id": "eneba-skeleton-card",
+      "name": "eneba-skeleton-card",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Skeleton Product Card",
+        "text": "",
+        "classes": [
+          "eneba-card"
+        ],
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "100px",
+                  "height": "14px",
+                  "backgroundColor": "var(--color-bg-tile)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "width": "100%",
+              "height": "252px",
+              "backgroundColor": "var(--color-bg-section-alt)",
+              "display": "flex",
+              "alignItems": "flex-end",
+              "justifyContent": "center",
+              "padding": "var(--space-6)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k3",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k4",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "100%",
+                  "height": "14px",
+                  "backgroundColor": "var(--color-bg-tile)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k5",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "72%",
+                  "height": "14px",
+                  "backgroundColor": "var(--color-bg-tile)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k6",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "45%",
+                  "height": "12px",
+                  "backgroundColor": "var(--color-bg-section-alt)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k7",
+                "tag": "div",
+                "name": "Frame",
+                "text": "",
+                "children": [],
+                "styles": {
+                  "width": "58%",
+                  "height": "24px",
+                  "backgroundColor": "var(--color-bg-tile)",
+                  "marginTop": "var(--space-2)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "12px 15px 15px 15px",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-5)",
+              "backgroundColor": "var(--color-bg-card)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "borderColor": "var(--color-border-subtle)"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-sort-dropdown": {
       "id": "eneba-sort-dropdown",
       "name": "eneba-sort-dropdown",
@@ -15793,6 +19527,58 @@
           "display": "flex",
           "flexDirection": "column",
           "gap": "var(--space-2)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-spinner": {
+      "id": "eneba-spinner",
+      "name": "eneba-spinner",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Eneba Loading Spinner",
+        "text": "",
+        "children": [
+          {
+            "key": "ring",
+            "slot": "ring",
+            "tag": "div",
+            "name": "Frame",
+            "text": "",
+            "children": [],
+            "styles": {
+              "width": "56px",
+              "height": "56px",
+              "borderRadius": "var(--radius-pill)",
+              "border": "5px solid rgba(255,255,255,0.22)",
+              "borderTopColor": "var(--color-cashback)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "spinner-label",
+            "slot": "spinner-label",
+            "tag": "span",
+            "name": "Loading deals \u0026 live prices...",
+            "text": "Loading deals \u0026 live prices...",
+            "children": [],
+            "styles": {
+              "fontSize": "var(--fs-14)",
+              "fontWeight": "800",
+              "color": "var(--color-text)",
+              "textAlign": "center"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "display": "flex",
+          "flexDirection": "column",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "gap": "var(--space-8)",
+          "padding": "var(--space-12)"
         },
         "attrs": {}
       }

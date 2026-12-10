@@ -1,0 +1,17 @@
+{
+  "id": "ec510ce0",
+  "name": "Skeleton Grid Section",
+  "tag": "div",
+  "parentId": "4f2c81f5",
+  "children": [
+    "a535d1e8",
+    "6001bfb1"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

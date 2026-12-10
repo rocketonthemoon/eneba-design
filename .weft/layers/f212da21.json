@@ -1,0 +1,14 @@
+{
+  "id": "f212da21",
+  "name": "✓ Collect Enebium on each pur…",
+  "tag": "span",
+  "parentId": "e063b300",
+  "children": [],
+  "text": "✓ Collect Enebium on each purchase",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-cashback)",
+    "fontWeight": "600"
+  },
+  "attrs": {}
+}

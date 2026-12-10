@@ -1,0 +1,24 @@
+{
+  "id": "ea2858c2",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "8d0c7d22",
+  "children": [
+    "dd6e3ab0",
+    "070bf767"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k64",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "width": "136px",
+    "backgroundColor": "#0b0b0b",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "6px 10px",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "6px"
+  },
+  "attrs": {}
+}

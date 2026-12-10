@@ -1,0 +1,30 @@
+{
+  "id": "17756338",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "4cd162ce",
+  "children": [
+    "fa8b4b24",
+    "e0f10646"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k43",
+  "componentRootId": "729b209f",
+  "styles": {
+    "width": "fit-content",
+    "height": "44px",
+    "padding": "0 var(--space-8)",
+    "backgroundColor": "transparent",
+    "border": "1px solid var(--color-portal-purple)",
+    "color": "var(--color-portal-purple)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "de663bc3",
+  "name": "Create a ticket",
+  "tag": "a",
+  "parentId": "5161ad27",
+  "children": [],
+  "text": "Create a ticket",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k20",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

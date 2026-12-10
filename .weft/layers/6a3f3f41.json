@@ -1,0 +1,25 @@
+{
+  "id": "6a3f3f41",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "ec0a20ba",
+  "children": [
+    "f08c3fa3",
+    "df2c3e02"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k82",
+  "componentRootId": "513b6bf4",
+  "styles": {
+    "width": "132px",
+    "backgroundColor": "#0b0b0b",
+    "border": "1px solid var(--color-border-subtle)",
+    "padding": "5px 8px",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "6px"
+  },
+  "attrs": {}
+}

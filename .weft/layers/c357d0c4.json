@@ -1,0 +1,20 @@
+{
+  "id": "c357d0c4",
+  "name": "Payment verification failed",
+  "tag": "span",
+  "parentId": "eb16427a",
+  "children": [],
+  "text": "Something went wrong fetching your digital key",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "banner-title",
+  "componentRootId": "9cadce1e",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

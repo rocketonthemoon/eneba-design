@@ -1,0 +1,18 @@
+{
+  "id": "33c87a22",
+  "name": "See our reviews on",
+  "tag": "span",
+  "parentId": "1a8ae6cf",
+  "children": [],
+  "text": "See our reviews on",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k68",
+  "componentRootId": "b617d288",
+  "styles": {
+    "marginBottom": "0"
+  },
+  "attrs": {}
+}

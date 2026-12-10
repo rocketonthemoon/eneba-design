@@ -1,0 +1,17 @@
+{
+  "id": "151145dc",
+  "name": "September 10, 2013",
+  "tag": "span",
+  "parentId": "c9b9a2d5",
+  "children": [],
+  "text": "September 10, 2013",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k23",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

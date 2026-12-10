@@ -1,0 +1,16 @@
+{
+  "id": "448c1d38",
+  "name": "Orders Footer Slot",
+  "tag": "div",
+  "parentId": "e4b3e662",
+  "children": [
+    "729b209f"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

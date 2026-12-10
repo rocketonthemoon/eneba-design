@@ -1,0 +1,19 @@
+{
+  "id": "8e94899b",
+  "name": "Rect",
+  "tag": "rect",
+  "parentId": "df1021d2",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k61",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "x": "2",
+    "y": "6",
+    "width": "20",
+    "height": "12",
+    "rx": "4"
+  }
+}

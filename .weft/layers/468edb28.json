@@ -1,0 +1,28 @@
+{
+  "id": "468edb28",
+  "name": "Menu",
+  "tag": "button",
+  "parentId": "76ae5ff6",
+  "children": [
+    "ae13d67b"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "k2",
+  "componentRootId": "5ae1bf66",
+  "styles": {
+    "width": "44px",
+    "height": "44px",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "padding": "0"
+  },
+  "attrs": {
+    "type": "button",
+    "aria-label": "Menu"
+  }
+}

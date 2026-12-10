@@ -1,0 +1,15 @@
+{
+  "id": "089b1096",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "d22da37f",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "k3",
+  "componentRootId": "85d9b8c3",
+  "styles": {},
+  "attrs": {
+    "d": "m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"
+  }
+}

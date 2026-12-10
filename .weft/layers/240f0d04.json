@@ -1,0 +1,17 @@
+{
+  "id": "240f0d04",
+  "name": "EDITOR’S CHOICE",
+  "tag": "span",
+  "parentId": "408f4185",
+  "children": [],
+  "text": "EDITOR’S CHOICE",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k63",
+  "componentRootId": "b617d288",
+  "styles": {
+    "fontSize": "9px",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

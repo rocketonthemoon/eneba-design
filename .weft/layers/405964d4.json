@@ -1,0 +1,17 @@
+{
+  "id": "405964d4",
+  "name": "You can buy Steam card credit…",
+  "tag": "span",
+  "parentId": "207e9e7e",
+  "children": [],
+  "text": "You can buy Steam card credit here with the Steam Gift Card digital wallet code. It enables instant wallet top-ups for games, DLCs, in-game items, and Valve Store purchases.",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k12",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "20px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

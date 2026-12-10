@@ -1,0 +1,26 @@
+{
+  "id": "d81cc8ab",
+  "name": "EN",
+  "tag": "div",
+  "parentId": "408ee8a0",
+  "children": [],
+  "text": "EN",
+  "componentId": "eneba-portal-topbar",
+  "componentKey": "k14",
+  "componentRootId": "c5f9b25d",
+  "styles": {
+    "width": "36px",
+    "height": "36px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "border": "2px solid var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

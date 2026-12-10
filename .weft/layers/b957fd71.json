@@ -1,0 +1,16 @@
+{
+  "id": "b957fd71",
+  "name": "Create a ticket",
+  "tag": "span",
+  "parentId": "ed780a0f",
+  "children": [],
+  "text": "Create a ticket",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k39",
+  "componentRootId": "a0cca486",
+  "styles": {},
+  "attrs": {}
+}

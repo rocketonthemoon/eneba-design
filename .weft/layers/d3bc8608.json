@@ -1,0 +1,13 @@
+{
+  "id": "d3bc8608",
+  "name": "Fetching live store offers.",
+  "tag": "span",
+  "parentId": "b6341c42",
+  "children": [],
+  "text": "Fetching live store offers.",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

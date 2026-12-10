@@ -1,0 +1,22 @@
+{
+  "id": "906139ae",
+  "name": "Eneba Loading Spinner",
+  "tag": "div",
+  "parentId": "36ed9b85",
+  "children": [
+    "344606cc",
+    "88a4bc93"
+  ],
+  "text": "",
+  "componentId": "eneba-spinner",
+  "componentKey": "root",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "gap": "var(--space-8)",
+    "padding": "var(--space-12)"
+  },
+  "attrs": {}
+}

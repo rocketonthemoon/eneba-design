@@ -1,0 +1,18 @@
+{
+  "id": "0f8b48aa",
+  "name": "How to activate game",
+  "tag": "a",
+  "parentId": "5161ad27",
+  "children": [],
+  "text": "How to activate game",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k19",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

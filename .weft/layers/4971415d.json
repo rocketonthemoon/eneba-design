@@ -1,0 +1,16 @@
+{
+  "id": "4971415d",
+  "name": "Copyright © 2026 Eneba. All R…",
+  "tag": "span",
+  "parentId": "4d1e25e5",
+  "children": [],
+  "text": "Copyright © 2026 Eneba. All Rights Reserved. JSC “Helis play”.",
+  "componentId": "eneba-footer-compact",
+  "componentKey": "k3",
+  "componentRootId": "1c05d67c",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

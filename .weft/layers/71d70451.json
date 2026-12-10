@@ -1,0 +1,30 @@
+{
+  "id": "71d70451",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "57b8c428",
+  "children": [
+    "7325dfeb",
+    "3add68de",
+    "283362ec",
+    "7a2c34a4",
+    "b105079b",
+    "1b7c4371",
+    "df11de93"
+  ],
+  "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k1",
+  "componentRootId": "57b8c428",
+  "styles": {
+    "width": "1240px",
+    "marginLeft": "auto",
+    "marginRight": "auto",
+    "paddingLeft": "var(--space-10)",
+    "paddingRight": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-16)"
+  },
+  "attrs": {}
+}

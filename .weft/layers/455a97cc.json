@@ -1,0 +1,17 @@
+{
+  "id": "455a97cc",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "d138d3da",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k23",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "33%",
+    "height": "7px",
+    "backgroundColor": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,24 @@
+{
+  "id": "f728ae11",
+  "name": "gem-diamond",
+  "tag": "svg",
+  "parentId": "26b9ef70",
+  "children": [
+    "924b4b9a",
+    "f68e6b40"
+  ],
+  "text": "",
+  "styles": {
+    "width": "40px",
+    "height": "40px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

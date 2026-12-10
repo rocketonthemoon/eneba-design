@@ -1,0 +1,18 @@
+{
+  "id": "06d0ee4e",
+  "name": "Collections",
+  "tag": "a",
+  "parentId": "1b4cce4f",
+  "children": [],
+  "text": "Collections",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k13",
+  "componentRootId": "513b6bf4",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

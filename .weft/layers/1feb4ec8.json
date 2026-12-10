@@ -1,0 +1,18 @@
+{
+  "id": "1feb4ec8",
+  "name": "Buy",
+  "tag": "span",
+  "parentId": "f4bf7323",
+  "children": [],
+  "text": "Buy",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k14",
+  "componentRootId": "00cdf1be",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "marginBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

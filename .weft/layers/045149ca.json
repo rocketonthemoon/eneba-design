@@ -1,0 +1,17 @@
+{
+  "id": "045149ca",
+  "name": "Valve Corporation",
+  "tag": "span",
+  "parentId": "f0ddd6ff",
+  "children": [],
+  "text": "Valve Corporation",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k29",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "41bb05e7",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "83c122c3",
+  "children": [
+    "896ad0d7",
+    "d6836658"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k36",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "height": "56px",
+    "padding": "0 var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "600",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#balance"
+  }
+}

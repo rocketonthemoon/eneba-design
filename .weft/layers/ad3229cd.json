@@ -1,0 +1,18 @@
+{
+  "id": "ad3229cd",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "b7bc6b0c",
+  "children": [
+    "2d7afd2f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-platform"
+  ],
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k10",
+  "componentRootId": "e8241f5b",
+  "styles": {},
+  "attrs": {}
+}

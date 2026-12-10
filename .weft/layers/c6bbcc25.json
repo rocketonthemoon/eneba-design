@@ -1,0 +1,22 @@
+{
+  "id": "c6bbcc25",
+  "name": "Key Item Card",
+  "tag": "div",
+  "parentId": "4ff29dfd",
+  "children": [
+    "bb18a325",
+    "970bd0f9"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10) var(--space-12)",
+    "flexDirection": "row",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

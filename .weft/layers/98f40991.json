@@ -1,0 +1,17 @@
+{
+  "id": "98f40991",
+  "name": "4. Paste your 15-character di…",
+  "tag": "span",
+  "parentId": "84833bbc",
+  "children": [],
+  "text": "4. Paste your 15-character digital activation key from Eneba and click Continue.",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k19",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

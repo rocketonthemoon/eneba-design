@@ -1,0 +1,18 @@
+{
+  "id": "3d4da78a",
+  "name": "Careers",
+  "tag": "a",
+  "parentId": "ad40e193",
+  "children": [],
+  "text": "Careers",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k7",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

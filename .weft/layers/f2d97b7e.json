@@ -1,0 +1,14 @@
+{
+  "id": "f2d97b7e",
+  "name": "+20 Enebium as a welcome gift…",
+  "tag": "span",
+  "parentId": "1bd40500",
+  "children": [],
+  "text": "+20 Enebium as a welcome gift when you activate your club profile",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "color": "var(--color-cashback)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

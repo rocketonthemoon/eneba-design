@@ -1,0 +1,23 @@
+{
+  "id": "9e27daf0",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "9147e5b5",
+  "children": [
+    "b1b2b14e"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "componentId": "eneba-mobile-header",
+  "componentKey": "k18",
+  "componentRootId": "a8c54707",
+  "styles": {
+    "width": "44px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

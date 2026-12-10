@@ -1,0 +1,18 @@
+{
+  "id": "5036bf6c",
+  "name": "Banner Slot 1",
+  "tag": "div",
+  "parentId": "a67c18eb",
+  "children": [
+    "7c76af6c",
+    "9cadce1e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)"
+  },
+  "attrs": {}
+}

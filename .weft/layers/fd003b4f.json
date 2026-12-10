@@ -1,0 +1,23 @@
+{
+  "id": "fd003b4f",
+  "name": "Wishlist",
+  "tag": "a",
+  "parentId": "2577011b",
+  "children": [
+    "0f754e73"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-icon-btn"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k22",
+  "componentRootId": "51e645ee",
+  "styles": {
+    "width": "24px",
+    "height": "24px"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

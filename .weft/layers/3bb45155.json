@@ -1,0 +1,22 @@
+{
+  "id": "3bb45155",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "2f56beda",
+  "children": [
+    "b907b9a8",
+    "c5ee9fdf"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k31",
+  "componentRootId": "0dc37522",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

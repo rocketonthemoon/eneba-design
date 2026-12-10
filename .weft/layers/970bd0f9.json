@@ -1,0 +1,19 @@
+{
+  "id": "970bd0f9",
+  "name": "Copy key",
+  "tag": "button",
+  "parentId": "c6bbcc25",
+  "children": [],
+  "text": "Copy key",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "140px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

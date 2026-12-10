@@ -1,0 +1,22 @@
+{
+  "id": "6001bfb1",
+  "name": "Skeleton Cards Row",
+  "tag": "div",
+  "parentId": "ec510ce0",
+  "children": [
+    "b1d309ad",
+    "644701d8",
+    "6129f49c",
+    "cb38dba7",
+    "db2e6031",
+    "7489cc64"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "gap": "var(--space-6)",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

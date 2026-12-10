@@ -1,0 +1,16 @@
+{
+  "id": "f10bb47c",
+  "name": "Spinner Slot",
+  "tag": "div",
+  "parentId": "b976cb68",
+  "children": [
+    "a11445dd"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

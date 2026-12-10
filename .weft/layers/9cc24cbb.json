@@ -1,0 +1,20 @@
+{
+  "id": "9cc24cbb",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "1d40954e",
+  "children": [
+    "e946c447",
+    "a1e4e831"
+  ],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "k6",
+  "componentRootId": "85d9b8c3",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-1)"
+  },
+  "attrs": {}
+}

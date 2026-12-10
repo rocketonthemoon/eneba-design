@@ -1,0 +1,16 @@
+{
+  "id": "2d4d64dc",
+  "name": "FAQ",
+  "tag": "span",
+  "parentId": "fef31ebe",
+  "children": [],
+  "text": "FAQ",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "textAlign": "center",
+    "marginBottom": "var(--space-4)"
+  },
+  "attrs": {}
+}

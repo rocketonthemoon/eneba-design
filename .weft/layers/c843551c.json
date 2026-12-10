@@ -1,0 +1,16 @@
+{
+  "id": "c843551c",
+  "name": "user***@gmail.com",
+  "tag": "span",
+  "parentId": "10cb7b1d",
+  "children": [],
+  "text": "user***@gmail.com",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k18",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

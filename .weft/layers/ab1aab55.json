@@ -1,0 +1,18 @@
+{
+  "id": "ab1aab55",
+  "name": "Portal Body",
+  "tag": "div",
+  "parentId": "d3ee2f91",
+  "children": [
+    "c938854f",
+    "e4b3e662"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "alignItems": "stretch",
+    "backgroundColor": "var(--color-portal-bg)"
+  },
+  "attrs": {}
+}

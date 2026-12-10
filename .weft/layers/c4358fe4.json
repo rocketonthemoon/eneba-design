@@ -1,0 +1,19 @@
+{
+  "id": "c4358fe4",
+  "name": "Join now",
+  "tag": "button",
+  "parentId": "d6dc48e3",
+  "children": [],
+  "text": "Join now",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "width": "100%",
+    "height": "44px",
+    "fontSize": "var(--fs-15)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

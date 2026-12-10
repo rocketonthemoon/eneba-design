@@ -1,0 +1,16 @@
+{
+  "id": "dda8f811",
+  "name": "Contact us",
+  "tag": "span",
+  "parentId": "e6264f92",
+  "children": [],
+  "text": "Contact us",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k10",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

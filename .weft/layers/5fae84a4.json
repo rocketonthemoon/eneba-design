@@ -1,0 +1,17 @@
+{
+  "id": "5fae84a4",
+  "name": "Valve",
+  "tag": "span",
+  "parentId": "00c5f656",
+  "children": [],
+  "text": "Valve",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k26",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

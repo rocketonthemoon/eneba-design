@@ -1,0 +1,29 @@
+{
+  "id": "e875b36f",
+  "name": "Button",
+  "tag": "button",
+  "parentId": "83c122c3",
+  "children": [
+    "7dda15a0",
+    "0736ce43"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k64",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "height": "56px",
+    "padding": "0 var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-8)",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "600"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

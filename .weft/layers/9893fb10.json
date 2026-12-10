@@ -1,0 +1,14 @@
+{
+  "id": "9893fb10",
+  "name": "Earn gems from every purchase…",
+  "tag": "span",
+  "parentId": "7490016a",
+  "children": [],
+  "text": "Earn gems from every purchase and milestone (+100 bonus Enebium).",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "19px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

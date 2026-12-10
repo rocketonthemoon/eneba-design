@@ -1,0 +1,17 @@
+{
+  "id": "21a2aec2",
+  "name": "VISA",
+  "tag": "span",
+  "parentId": "7ae17748",
+  "children": [],
+  "text": "VISA",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k14",
+  "componentRootId": "009043b1",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "#1434cb"
+  },
+  "attrs": {}
+}

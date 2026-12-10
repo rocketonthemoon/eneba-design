@@ -1,0 +1,22 @@
+{
+  "id": "240072c7",
+  "name": "Go to Homepage",
+  "tag": "button",
+  "parentId": "326a7a41",
+  "children": [],
+  "text": "Go to Homepage",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "componentId": "eneba-network-error-card",
+  "componentKey": "secondary-btn",
+  "componentRootId": "71dfc71c",
+  "styles": {
+    "width": "180px",
+    "height": "44px",
+    "fontSize": "var(--fs-13)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cd4f71a1",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "081ad8cb",
+  "children": [
+    "595a72e0",
+    "deec6077"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k3",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "width": "100%",
+    "height": "50px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "alignItems": "stretch",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

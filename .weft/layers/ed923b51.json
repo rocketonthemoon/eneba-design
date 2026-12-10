@@ -1,0 +1,19 @@
+{
+  "id": "ed923b51",
+  "name": "Error Container",
+  "tag": "div",
+  "parentId": "49641df1",
+  "children": [
+    "68989864",
+    "a67c18eb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1200px",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "gap": "var(--space-16)"
+  },
+  "attrs": {}
+}

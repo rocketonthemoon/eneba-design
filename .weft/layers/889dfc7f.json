@@ -1,0 +1,22 @@
+{
+  "id": "889dfc7f",
+  "name": "user",
+  "tag": "svg",
+  "parentId": "d37771fb",
+  "children": [
+    "ecc00725",
+    "7f3ad5fd"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k2",
+  "componentRootId": "1f0e14f7",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

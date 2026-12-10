@@ -1,0 +1,22 @@
+{
+  "id": "e223f241",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "f42dc608",
+  "children": [
+    "188762d1",
+    "9b4bcc4d",
+    "f9c1425c"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-container"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k1",
+  "componentRootId": "f42dc608",
+  "styles": {
+    "gap": "var(--space-16)"
+  },
+  "attrs": {}
+}

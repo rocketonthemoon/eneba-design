@@ -1,0 +1,25 @@
+{
+  "id": "84833bbc",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "f6ac8759",
+  "children": [
+    "09d1d038",
+    "bc9ed947",
+    "c74e996d",
+    "98f40991"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k15",
+  "componentRootId": "51895a04",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)",
+    "padding": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

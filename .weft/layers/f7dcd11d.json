@@ -1,0 +1,25 @@
+{
+  "id": "f7dcd11d",
+  "name": "globe-lang",
+  "tag": "svg",
+  "parentId": "5303a0d6",
+  "children": [
+    "c2de5405",
+    "4def0069",
+    "a9baa0db"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k44",
+  "componentRootId": "00cdf1be",
+  "styles": {
+    "width": "16px",
+    "height": "16px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8"
+  }
+}

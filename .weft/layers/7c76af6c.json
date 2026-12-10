@@ -1,0 +1,25 @@
+{
+  "id": "7c76af6c",
+  "name": "Inline Error Banner",
+  "tag": "div",
+  "parentId": "5036bf6c",
+  "children": [
+    "575bc7a7",
+    "776c6036"
+  ],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "root",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-danger)",
+    "padding": "var(--space-8) var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)",
+    "flexWrap": "wrap"
+  },
+  "attrs": {}
+}

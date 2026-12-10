@@ -1,0 +1,18 @@
+{
+  "id": "d1b9dc65",
+  "name": "Reload portal",
+  "tag": "button",
+  "parentId": "cb857420",
+  "children": [],
+  "text": "Reload portal",
+  "classes": [
+    "eneba-portal-btn-purple"
+  ],
+  "styles": {
+    "width": "140px",
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

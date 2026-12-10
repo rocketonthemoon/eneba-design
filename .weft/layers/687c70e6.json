@@ -1,0 +1,28 @@
+{
+  "id": "687c70e6",
+  "name": "Enebium Club — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "e2b2d3fe",
+  "children": [
+    "0dc37522",
+    "1c7f48a6",
+    "372c9397",
+    "4645163d",
+    "f42dc608"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

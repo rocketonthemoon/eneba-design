@@ -1,0 +1,18 @@
+{
+  "id": "9d59f39a",
+  "name": "About Eneba",
+  "tag": "span",
+  "parentId": "27c7d3c5",
+  "children": [],
+  "text": "About Eneba",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k22",
+  "componentRootId": "a0cca486",
+  "styles": {
+    "marginBottom": "var(--space-3)"
+  },
+  "attrs": {}
+}

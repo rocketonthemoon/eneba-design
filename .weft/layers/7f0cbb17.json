@@ -1,0 +1,16 @@
+{
+  "id": "7f0cbb17",
+  "name": "Gaming news",
+  "tag": "span",
+  "parentId": "8157a4f8",
+  "children": [],
+  "text": "Gaming news",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k44",
+  "componentRootId": "3aa65940",
+  "styles": {},
+  "attrs": {}
+}

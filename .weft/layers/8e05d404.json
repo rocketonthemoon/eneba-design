@@ -1,0 +1,16 @@
+{
+  "id": "8e05d404",
+  "name": "Giveaways",
+  "tag": "span",
+  "parentId": "177dc64b",
+  "children": [],
+  "text": "Giveaways",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k27",
+  "componentRootId": "00cdf1be",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

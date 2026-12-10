@@ -1,0 +1,17 @@
+{
+  "id": "30297c2b",
+  "name": "More convenient with the app!",
+  "tag": "span",
+  "parentId": "b1ec3305",
+  "children": [],
+  "text": "More convenient with the app!",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k2",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

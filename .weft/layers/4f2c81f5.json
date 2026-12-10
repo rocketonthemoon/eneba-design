@@ -1,0 +1,19 @@
+{
+  "id": "4f2c81f5",
+  "name": "Loading Container",
+  "tag": "div",
+  "parentId": "7b6a8f21",
+  "children": [
+    "98818b1c",
+    "b976cb68",
+    "ec510ce0"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1200px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-12)"
+  },
+  "attrs": {}
+}

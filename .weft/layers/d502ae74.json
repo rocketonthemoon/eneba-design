@@ -1,0 +1,16 @@
+{
+  "id": "d502ae74",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "dd747a8c",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k7",
+  "componentRootId": "b617d288",
+  "styles": {},
+  "attrs": {
+    "fill": "#a30011",
+    "d": "M51.32 6.26c-3.44-2-6.18.54-4.02 3.81 3.6 5.49 1.98 13.01-3.41 19.62-4.7 5.76 24.43-10 7.43-23.43z"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "59c03ead",
+  "name": "wifi-off",
+  "tag": "svg",
+  "parentId": "050d469f",
+  "children": [
+    "bc944464",
+    "99df3741",
+    "e1043f49",
+    "56ce2d9c",
+    "4c1bf8f3",
+    "e115ea8f",
+    "16a126d5"
+  ],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "k1",
+  "componentRootId": "a874aa4a",
+  "styles": {
+    "width": "30px",
+    "height": "30px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

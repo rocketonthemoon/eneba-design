@@ -1,0 +1,23 @@
+{
+  "id": "d6dc48e3",
+  "name": "Mobile Enebium Hero",
+  "tag": "section",
+  "parentId": "265662a4",
+  "children": [
+    "26b9ef70",
+    "6877a9c5",
+    "49ebdac7",
+    "e063b300",
+    "c4358fe4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-card)",
+    "padding": "var(--space-12) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

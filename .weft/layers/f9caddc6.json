@@ -1,0 +1,17 @@
+{
+  "id": "f9caddc6",
+  "name": "eneba wallet",
+  "tag": "span",
+  "parentId": "8672e0fc",
+  "children": [],
+  "text": "eneba wallet",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k13",
+  "componentRootId": "009043b1",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

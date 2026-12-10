@@ -1,0 +1,24 @@
+{
+  "id": "b7bc6b0c",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "e8241f5b",
+  "children": [
+    "8f32caac",
+    "7ae1db0c",
+    "7e6bc3e2",
+    "ad3229cd"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k1",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "width": "100%",
+    "height": "190px",
+    "position": "relative",
+    "overflow": "hidden",
+    "backgroundColor": "var(--color-bg-card)"
+  },
+  "attrs": {}
+}

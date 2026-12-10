@@ -1,0 +1,16 @@
+{
+  "id": "c55fa0c3",
+  "name": "Publisher",
+  "tag": "span",
+  "parentId": "7db29c37",
+  "children": [],
+  "text": "Publisher",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k25",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

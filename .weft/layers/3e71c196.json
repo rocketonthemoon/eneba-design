@@ -1,0 +1,16 @@
+{
+  "id": "3e71c196",
+  "name": "Collections",
+  "tag": "span",
+  "parentId": "1e617f2f",
+  "children": [],
+  "text": "Collections",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k32",
+  "componentRootId": "ad15bdd0",
+  "styles": {},
+  "attrs": {}
+}

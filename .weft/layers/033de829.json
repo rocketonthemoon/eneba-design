@@ -1,0 +1,18 @@
+{
+  "id": "033de829",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "a58d57a1",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k46",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "x1": "2",
+    "y1": "9",
+    "x2": "22",
+    "y2": "9"
+  }
+}

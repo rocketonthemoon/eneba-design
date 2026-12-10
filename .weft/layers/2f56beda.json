@@ -1,0 +1,25 @@
+{
+  "id": "2f56beda",
+  "name": "Auth Links",
+  "tag": "div",
+  "parentId": "cb4c9fd4",
+  "children": [
+    "3bb45155",
+    "4dd2152e",
+    "ff76c4ee",
+    "bbfd5007"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k30",
+  "componentRootId": "0dc37522",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

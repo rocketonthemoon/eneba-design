@@ -1,0 +1,29 @@
+{
+  "id": "371cfbb9",
+  "name": "Retry check",
+  "tag": "button",
+  "parentId": "85d9b8c3",
+  "children": [],
+  "text": "Retry check",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "banner-cta",
+  "componentRootId": "85d9b8c3",
+  "componentOverrides": {
+    "styles": [
+      "width"
+    ]
+  },
+  "styles": {
+    "width": "100%",
+    "height": "44px",
+    "fontSize": "var(--fs-12)",
+    "borderColor": "var(--color-danger-bright)",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

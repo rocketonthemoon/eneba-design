@@ -1,0 +1,29 @@
+{
+  "id": "896d1950",
+  "name": "eneba-logo",
+  "tag": "svg",
+  "parentId": "2aaafde7",
+  "children": [
+    "ee7b3455",
+    "2088beff",
+    "42990561",
+    "7575fc5f",
+    "01eacfef",
+    "1a907165",
+    "1d8af5ab",
+    "3424c73d",
+    "c4978890",
+    "3f26db54"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k2",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "100px",
+    "height": "31px"
+  },
+  "attrs": {
+    "viewBox": "0 0 221.97 69"
+  }
+}

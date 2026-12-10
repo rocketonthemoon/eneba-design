@@ -1,0 +1,17 @@
+{
+  "id": "e118f67f",
+  "name": "★★★★★",
+  "tag": "span",
+  "parentId": "cb9582ce",
+  "children": [],
+  "text": "★★★★★",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k9",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

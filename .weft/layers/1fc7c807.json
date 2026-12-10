@@ -1,0 +1,16 @@
+{
+  "id": "1fc7c807",
+  "name": "Advertise with us",
+  "tag": "span",
+  "parentId": "ab0b5062",
+  "children": [],
+  "text": "Advertise with us",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k33",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

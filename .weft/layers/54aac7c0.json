@@ -1,0 +1,18 @@
+{
+  "id": "54aac7c0",
+  "name": "Your connection hiccuped or E…",
+  "tag": "span",
+  "parentId": "025bb665",
+  "children": [],
+  "text": "Your connection hiccuped or Eneba servers took too long to respond. Your cart and wallet balance are safe.",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "error-desc",
+  "componentRootId": "71dfc71c",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "20px",
+    "color": "var(--color-text-secondary)",
+    "maxWidth": "420px"
+  },
+  "attrs": {}
+}

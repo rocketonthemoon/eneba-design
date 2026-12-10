@@ -1,0 +1,22 @@
+{
+  "id": "e8241f5b",
+  "name": "Hovered Product Card",
+  "tag": "div",
+  "parentId": "9873ca7d",
+  "children": [
+    "b7bc6b0c",
+    "7bf4d32a"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card"
+  ],
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "root",
+  "styles": {
+    "width": "222px",
+    "borderColor": "var(--color-yellow)",
+    "boxShadow": "var(--shadow-dropdown)"
+  },
+  "attrs": {}
+}

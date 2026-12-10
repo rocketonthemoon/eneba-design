@@ -1,0 +1,14 @@
+{
+  "id": "70521e93",
+  "name": "Enter Gift Card Spins, Game R…",
+  "tag": "span",
+  "parentId": "94475286",
+  "children": [],
+  "text": "Enter Gift Card Spins, Game Raffles, and daily Enebium Auctions.",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "lineHeight": "19px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

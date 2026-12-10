@@ -1,0 +1,17 @@
+{
+  "id": "83102e04",
+  "name": "★★★★★",
+  "tag": "span",
+  "parentId": "0edaa104",
+  "children": [],
+  "text": "★★★★★",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k73",
+  "componentRootId": "009043b1",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-trustpilot)"
+  },
+  "attrs": {}
+}

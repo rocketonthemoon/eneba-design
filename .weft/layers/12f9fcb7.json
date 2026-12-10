@@ -1,0 +1,21 @@
+{
+  "id": "12f9fcb7",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "d32c0618",
+  "children": [
+    "b2881dc0",
+    "f7e7603d",
+    "86697aec"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k8",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

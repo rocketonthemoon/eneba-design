@@ -1,0 +1,18 @@
+{
+  "id": "1c7f48a6",
+  "name": "Enebium Hero",
+  "tag": "section",
+  "parentId": "687c70e6",
+  "children": [
+    "4c68feb7"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-card)",
+    "padding": "var(--space-20) 0",
+    "display": "flex",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

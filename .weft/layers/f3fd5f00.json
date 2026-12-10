@@ -1,0 +1,26 @@
+{
+  "id": "f3fd5f00",
+  "name": "Orders \u0026 Keys Library — Mobile (390px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "5ae1bf66",
+    "a34cc233",
+    "00cdf1be"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "6680px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

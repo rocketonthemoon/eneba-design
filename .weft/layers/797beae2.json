@@ -1,0 +1,27 @@
+{
+  "id": "797beae2",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "9b4bcc4d",
+  "children": [
+    "2ef0a09e",
+    "b8019596"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k76",
+  "componentRootId": "f42dc608",
+  "styles": {
+    "height": "38px",
+    "paddingLeft": "var(--space-8)",
+    "paddingRight": "var(--space-8)",
+    "border": "1px solid var(--color-border-muted)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

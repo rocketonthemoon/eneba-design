@@ -1,0 +1,14 @@
+{
+  "id": "7bdc1eb5",
+  "name": "#EN-894210",
+  "tag": "span",
+  "parentId": "c165be3e",
+  "children": [],
+  "text": "#EN-894210",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,30 @@
+{
+  "id": "83c122c3",
+  "name": "Mobile Avatar Drawer",
+  "tag": "aside",
+  "parentId": "f1a39682",
+  "children": [
+    "2aaafde7",
+    "e69910eb",
+    "e05f68f6",
+    "0d2e7a41",
+    "fa560a7e",
+    "41bb05e7",
+    "94ceaa1e",
+    "9ec39d3a",
+    "b88b15ec",
+    "716adc91",
+    "e875b36f"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "root",
+  "styles": {
+    "width": "390px",
+    "backgroundColor": "#290e67",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

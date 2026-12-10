@@ -1,0 +1,18 @@
+{
+  "id": "de23455e",
+  "name": "ENERGY",
+  "tag": "span",
+  "parentId": "ba84d401",
+  "children": [],
+  "text": "ENERGY",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k84",
+  "componentRootId": "f42dc608",
+  "styles": {
+    "fontSize": "8px",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "letterSpacing": "0.8px"
+  },
+  "attrs": {}
+}

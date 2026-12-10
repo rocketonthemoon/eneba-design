@@ -1,0 +1,14 @@
+{
+  "id": "9b2037f2",
+  "name": "Unable to load account portal…",
+  "tag": "span",
+  "parentId": "871f12f2",
+  "children": [],
+  "text": "Unable to load account portal data (HTTP 503)",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-dark)"
+  },
+  "attrs": {}
+}

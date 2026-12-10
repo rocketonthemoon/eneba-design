@@ -1,0 +1,16 @@
+{
+  "id": "3201e661",
+  "name": "Release date",
+  "tag": "span",
+  "parentId": "24b910ea",
+  "children": [],
+  "text": "Release date",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k22",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

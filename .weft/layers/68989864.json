@@ -1,0 +1,16 @@
+{
+  "id": "68989864",
+  "name": "Primary Error Slot",
+  "tag": "div",
+  "parentId": "ed923b51",
+  "children": [
+    "71dfc71c"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

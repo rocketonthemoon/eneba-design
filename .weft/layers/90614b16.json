@@ -1,0 +1,16 @@
+{
+  "id": "90614b16",
+  "name": "Return policy",
+  "tag": "span",
+  "parentId": "ed780a0f",
+  "children": [],
+  "text": "Return policy",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k40",
+  "componentRootId": "a0cca486",
+  "styles": {},
+  "attrs": {}
+}

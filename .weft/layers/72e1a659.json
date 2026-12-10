@@ -1,0 +1,16 @@
+{
+  "id": "72e1a659",
+  "name": "Loyalty program",
+  "tag": "span",
+  "parentId": "591a08f2",
+  "children": [],
+  "text": "Loyalty program",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k33",
+  "componentRootId": "009043b1",
+  "styles": {},
+  "attrs": {}
+}

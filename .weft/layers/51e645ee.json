@@ -1,0 +1,18 @@
+{
+  "id": "51e645ee",
+  "name": "Eneba Header",
+  "tag": "header",
+  "parentId": "5efbb7a4",
+  "children": [
+    "77afc859",
+    "104e09e9"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-header"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "root",
+  "styles": {},
+  "attrs": {}
+}

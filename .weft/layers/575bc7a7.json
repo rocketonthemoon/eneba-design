@@ -1,0 +1,22 @@
+{
+  "id": "575bc7a7",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "7c76af6c",
+  "children": [
+    "18890234",
+    "db071674"
+  ],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "k1",
+  "componentRootId": "7c76af6c",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "minWidth": "0",
+    "flex": "1"
+  },
+  "attrs": {}
+}

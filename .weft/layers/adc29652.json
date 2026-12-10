@@ -1,0 +1,18 @@
+{
+  "id": "adc29652",
+  "name": "Help",
+  "tag": "span",
+  "parentId": "d78a2f92",
+  "children": [],
+  "text": "Help",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k19",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-portal-text)",
+    "marginBottom": "var(--space-2)"
+  },
+  "attrs": {}
+}

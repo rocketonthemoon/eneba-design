@@ -1,0 +1,25 @@
+{
+  "id": "d3ee2f91",
+  "name": "Orders \u0026 Keys Library — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "fcaf00b7",
+  "children": [
+    "c5f9b25d",
+    "ab1aab55"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "6680px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-portal-bg)",
+    "overflow": "hidden",
+    "color": "var(--color-portal-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

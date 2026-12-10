@@ -1,0 +1,14 @@
+{
+  "id": "114194d7",
+  "name": "✓ Earn more by completing ach…",
+  "tag": "span",
+  "parentId": "e063b300",
+  "children": [],
+  "text": "✓ Earn more by completing achievements",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-cashback)",
+    "fontWeight": "600"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "081ad8cb",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "4a7b019e",
+  "children": [
+    "cd4f71a1",
+    "207e9e7e"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k2",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

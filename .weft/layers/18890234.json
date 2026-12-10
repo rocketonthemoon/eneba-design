@@ -1,0 +1,29 @@
+{
+  "id": "18890234",
+  "name": "alert-triangle",
+  "tag": "svg",
+  "parentId": "575bc7a7",
+  "children": [
+    "0b1c652c",
+    "9906a0ad",
+    "28840d13"
+  ],
+  "text": "",
+  "componentId": "eneba-inline-error-banner",
+  "componentKey": "k2",
+  "componentRootId": "7c76af6c",
+  "styles": {
+    "width": "20px",
+    "height": "20px",
+    "color": "var(--color-danger-bright)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

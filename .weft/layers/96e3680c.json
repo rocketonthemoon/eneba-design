@@ -1,0 +1,18 @@
+{
+  "id": "96e3680c",
+  "name": "Help",
+  "tag": "span",
+  "parentId": "591b0f7c",
+  "children": [],
+  "text": "Help",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k36",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "marginBottom": "var(--space-3)"
+  },
+  "attrs": {}
+}

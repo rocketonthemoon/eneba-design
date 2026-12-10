@@ -1,0 +1,17 @@
+{
+  "id": "bc9ed947",
+  "name": "2. Click your profile name in…",
+  "tag": "span",
+  "parentId": "84833bbc",
+  "children": [],
+  "text": "2. Click your profile name in the top-right corner and select View my wallet.",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k17",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "lineHeight": "18px",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

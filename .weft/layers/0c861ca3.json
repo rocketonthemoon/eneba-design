@@ -1,0 +1,26 @@
+{
+  "id": "0c861ca3",
+  "name": "Loading \u0026 Skeleton Storefront — Mobile (390px)",
+  "tag": "div",
+  "parentId": "84dac2be",
+  "children": [
+    "02b54f58",
+    "8997dd9d",
+    "531eee52"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

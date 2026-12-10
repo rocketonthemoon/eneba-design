@@ -1,0 +1,22 @@
+{
+  "id": "e69910eb",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "83c122c3",
+  "children": [
+    "6ced9c65",
+    "10cb7b1d"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k14",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-6)",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

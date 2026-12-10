@@ -1,0 +1,17 @@
+{
+  "id": "807d4327",
+  "name": "PayPal",
+  "tag": "span",
+  "parentId": "e6df3d51",
+  "children": [],
+  "text": "PayPal",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k18",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "#003087"
+  },
+  "attrs": {}
+}

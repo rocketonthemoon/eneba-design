@@ -1,0 +1,19 @@
+{
+  "id": "456338ee",
+  "name": "Mobile Error Main",
+  "tag": "section",
+  "parentId": "2a6f7131",
+  "children": [
+    "c8c24ba5"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-10) var(--space-8) var(--space-16) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

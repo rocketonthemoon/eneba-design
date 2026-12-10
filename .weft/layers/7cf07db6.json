@@ -1,0 +1,22 @@
+{
+  "id": "7cf07db6",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "a874aa4a",
+  "children": [
+    "c3ad0475",
+    "02428a78",
+    "e9e51ef9"
+  ],
+  "text": "",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "k9",
+  "componentRootId": "a874aa4a",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

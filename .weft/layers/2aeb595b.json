@@ -1,0 +1,18 @@
+{
+  "id": "2aeb595b",
+  "name": "Snakzy: Play and Earn",
+  "tag": "a",
+  "parentId": "9f25048b",
+  "children": [],
+  "text": "Snakzy: Play and Earn",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k28",
+  "componentRootId": "513b6bf4",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

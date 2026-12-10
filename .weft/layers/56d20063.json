@@ -1,0 +1,14 @@
+{
+  "id": "56d20063",
+  "name": "Collect Enebium \u0026 Achievements",
+  "tag": "span",
+  "parentId": "7490016a",
+  "children": [],
+  "text": "Collect Enebium \u0026 Achievements",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

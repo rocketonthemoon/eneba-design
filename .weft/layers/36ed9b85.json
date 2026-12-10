@@ -1,0 +1,16 @@
+{
+  "id": "36ed9b85",
+  "name": "Mobile Spinner Slot",
+  "tag": "div",
+  "parentId": "bc1eaac9",
+  "children": [
+    "906139ae"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

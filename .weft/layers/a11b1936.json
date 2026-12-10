@@ -1,0 +1,24 @@
+{
+  "id": "a11b1936",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "1f0e14f7",
+  "children": [
+    "2fb71446"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-nav-item",
+    "eneba-portal-nav-item--active"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "nav-orders",
+  "componentRootId": "1f0e14f7",
+  "componentOverrides": {
+    "classes": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#orders"
+  }
+}

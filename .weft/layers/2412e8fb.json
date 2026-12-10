@@ -1,0 +1,15 @@
+{
+  "id": "2412e8fb",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "c54df605",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "k14",
+  "componentRootId": "1f0e14f7",
+  "styles": {},
+  "attrs": {
+    "d": "M4 6l4 4 4-4"
+  }
+}

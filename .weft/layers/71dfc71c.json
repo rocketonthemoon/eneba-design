@@ -1,0 +1,27 @@
+{
+  "id": "71dfc71c",
+  "name": "Network Error Card",
+  "tag": "div",
+  "parentId": "68989864",
+  "children": [
+    "d5bffd34",
+    "025bb665",
+    "326a7a41"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-panel"
+  ],
+  "componentId": "eneba-network-error-card",
+  "componentKey": "root",
+  "styles": {
+    "maxWidth": "560px",
+    "width": "100%",
+    "alignItems": "center",
+    "textAlign": "center",
+    "padding": "var(--space-20) var(--space-16)",
+    "gap": "var(--space-8)",
+    "borderColor": "var(--color-danger)"
+  },
+  "attrs": {}
+}

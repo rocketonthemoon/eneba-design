@@ -1,0 +1,17 @@
+{
+  "id": "f3af63f9",
+  "name": "Search by title / Order ID",
+  "tag": "div",
+  "parentId": "a34cc233",
+  "children": [],
+  "text": "Search by title / Order ID",
+  "classes": [
+    "eneba-portal-field"
+  ],
+  "styles": {
+    "width": "100%",
+    "height": "44px",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

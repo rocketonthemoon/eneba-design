@@ -1,0 +1,21 @@
+{
+  "id": "43f6aded",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "7bf4d32a",
+  "children": [
+    "866238d4",
+    "8f21e3bc"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k20",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "paddingTop": "var(--space-2)"
+  },
+  "attrs": {}
+}

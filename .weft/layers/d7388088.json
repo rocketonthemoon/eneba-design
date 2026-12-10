@@ -1,0 +1,24 @@
+{
+  "id": "d7388088",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "644701d8",
+  "children": [
+    "f6bb233d",
+    "bc1bbf31",
+    "2a478fa1",
+    "449fa2c7"
+  ],
+  "text": "",
+  "componentId": "eneba-skeleton-card",
+  "componentKey": "k3",
+  "componentRootId": "644701d8",
+  "styles": {
+    "padding": "12px 15px 15px 15px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "backgroundColor": "var(--color-bg-card)"
+  },
+  "attrs": {}
+}

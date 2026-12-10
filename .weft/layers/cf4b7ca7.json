@@ -1,0 +1,14 @@
+{
+  "id": "cf4b7ca7",
+  "name": "✓ Try your luck in daily events",
+  "tag": "span",
+  "parentId": "e063b300",
+  "children": [],
+  "text": "✓ Try your luck in daily events",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-cashback)",
+    "fontWeight": "600"
+  },
+  "attrs": {}
+}

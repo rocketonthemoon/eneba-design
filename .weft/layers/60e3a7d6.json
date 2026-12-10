@@ -1,0 +1,18 @@
+{
+  "id": "60e3a7d6",
+  "name": "Steam Wallet Gift Card 20 EUR…",
+  "tag": "span",
+  "parentId": "90e3a1fd",
+  "children": [],
+  "text": "Steam Wallet Gift Card 20 EUR Steam Key LITHUANIA",
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "title",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800",
+    "lineHeight": "17px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

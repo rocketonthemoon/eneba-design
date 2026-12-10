@@ -1,0 +1,22 @@
+{
+  "id": "8f21e3bc",
+  "name": "View offers",
+  "tag": "a",
+  "parentId": "43f6aded",
+  "children": [],
+  "text": "View offers",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k22",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "height": "35px",
+    "fontSize": "var(--fs-14)"
+  },
+  "attrs": {
+    "href": "#offers"
+  }
+}

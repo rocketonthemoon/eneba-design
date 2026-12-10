@@ -1,0 +1,23 @@
+{
+  "id": "445b72ab",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "5f5ada8b",
+  "children": [
+    "d3f93c98",
+    "33b76701",
+    "408f4185",
+    "f7b7cc65"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k53",
+  "componentRootId": "b617d288",
+  "styles": {
+    "flex": "1",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

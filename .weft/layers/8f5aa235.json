@@ -1,0 +1,16 @@
+{
+  "id": "8f5aa235",
+  "name": "Business",
+  "tag": "span",
+  "parentId": "dc0728e7",
+  "children": [],
+  "text": "Business",
+  "classes": [
+    "eneba-footer-heading"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k30",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {}
+}

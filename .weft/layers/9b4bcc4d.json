@@ -1,0 +1,22 @@
+{
+  "id": "9b4bcc4d",
+  "name": "Newsletter \u0026 Locale Row",
+  "tag": "div",
+  "parentId": "e223f241",
+  "children": [
+    "018cc7e7",
+    "797beae2"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k69",
+  "componentRootId": "f42dc608",
+  "styles": {
+    "display": "flex",
+    "alignItems": "flex-end",
+    "justifyContent": "space-between",
+    "width": "1200px",
+    "paddingTop": "var(--space-8)"
+  },
+  "attrs": {}
+}

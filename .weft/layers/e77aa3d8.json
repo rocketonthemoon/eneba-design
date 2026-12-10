@@ -1,0 +1,17 @@
+{
+  "id": "e77aa3d8",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "31ef958f",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-skeleton-card",
+  "componentKey": "k5",
+  "componentRootId": "cb38dba7",
+  "styles": {
+    "width": "72%",
+    "height": "14px",
+    "backgroundColor": "var(--color-bg-tile)"
+  },
+  "attrs": {}
+}

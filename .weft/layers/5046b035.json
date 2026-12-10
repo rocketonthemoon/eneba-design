@@ -1,0 +1,16 @@
+{
+  "id": "5046b035",
+  "name": "Become affiliate",
+  "tag": "span",
+  "parentId": "8a6c7d5b",
+  "children": [],
+  "text": "Become affiliate",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k28",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

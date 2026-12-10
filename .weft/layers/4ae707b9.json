@@ -1,0 +1,15 @@
+{
+  "id": "4ae707b9",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "aaad9f4b",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k40",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "d": "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"
+  }
+}

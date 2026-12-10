@@ -1,0 +1,21 @@
+{
+  "id": "98818b1c",
+  "name": "Slow Network Bar",
+  "tag": "div",
+  "parentId": "4f2c81f5",
+  "children": [
+    "7501a3ce",
+    "579e13a2"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-cashback)",
+    "padding": "var(--space-6) var(--space-10)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

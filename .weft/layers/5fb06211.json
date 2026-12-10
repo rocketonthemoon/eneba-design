@@ -1,0 +1,22 @@
+{
+  "id": "5fb06211",
+  "name": "chevron-right",
+  "tag": "svg",
+  "parentId": "e05f68f6",
+  "children": [
+    "f19f6cd9"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k25",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

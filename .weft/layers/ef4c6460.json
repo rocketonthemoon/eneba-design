@@ -1,0 +1,17 @@
+{
+  "id": "ef4c6460",
+  "name": "Crypto",
+  "tag": "span",
+  "parentId": "e6df3d51",
+  "children": [],
+  "text": "Crypto",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k19",
+  "componentRootId": "3aa65940",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "49641df1",
+  "name": "Error States Main",
+  "tag": "section",
+  "parentId": "5efbb7a4",
+  "children": [
+    "ed923b51"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-16) 0 var(--space-20) 0",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

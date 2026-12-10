@@ -1,0 +1,21 @@
+{
+  "id": "a49ea97c",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "7cb16200",
+  "children": [
+    "e244264b",
+    "dbc9d773",
+    "14a1626c"
+  ],
+  "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k15",
+  "componentRootId": "4645163d",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-2)"
+  },
+  "attrs": {}
+}

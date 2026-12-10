@@ -1,0 +1,18 @@
+{
+  "id": "8f7a473a",
+  "name": "Contact us",
+  "tag": "a",
+  "parentId": "ad40e193",
+  "children": [],
+  "text": "Contact us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k6",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

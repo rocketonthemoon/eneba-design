@@ -1,0 +1,24 @@
+{
+  "id": "1024930f",
+  "name": "Link",
+  "tag": "a",
+  "parentId": "1f0e14f7",
+  "children": [
+    "61fde2f1",
+    "c54df605"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-nav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "nav-balance",
+  "componentRootId": "1f0e14f7",
+  "componentOverrides": {
+    "classes": true
+  },
+  "styles": {},
+  "attrs": {
+    "href": "#balance"
+  }
+}

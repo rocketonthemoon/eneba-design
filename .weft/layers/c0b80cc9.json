@@ -1,0 +1,16 @@
+{
+  "id": "c0b80cc9",
+  "name": "FAQ",
+  "tag": "span",
+  "parentId": "591b0f7c",
+  "children": [],
+  "text": "FAQ",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k37",
+  "componentRootId": "3aa65940",
+  "styles": {},
+  "attrs": {}
+}

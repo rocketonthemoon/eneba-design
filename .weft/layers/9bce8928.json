@@ -1,0 +1,18 @@
+{
+  "id": "9bce8928",
+  "name": "FAQ",
+  "tag": "a",
+  "parentId": "5161ad27",
+  "children": [],
+  "text": "FAQ",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k18",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

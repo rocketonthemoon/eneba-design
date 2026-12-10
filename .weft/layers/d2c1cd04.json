@@ -1,0 +1,18 @@
+{
+  "id": "d2c1cd04",
+  "name": "Return policy",
+  "tag": "a",
+  "parentId": "9d9c980d",
+  "children": [],
+  "text": "Return policy",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k21",
+  "componentRootId": "513b6bf4",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cc0285f5",
+  "name": "mastercard",
+  "tag": "span",
+  "parentId": "38afa51c",
+  "children": [],
+  "text": "mastercard",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k15",
+  "componentRootId": "ad15bdd0",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "#eb001b"
+  },
+  "attrs": {}
+}

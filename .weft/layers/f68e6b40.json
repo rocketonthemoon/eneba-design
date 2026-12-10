@@ -1,0 +1,15 @@
+{
+  "id": "f68e6b40",
+  "name": "Line",
+  "tag": "line",
+  "parentId": "f728ae11",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "x1": "2",
+    "y1": "9",
+    "x2": "22",
+    "y2": "9"
+  }
+}

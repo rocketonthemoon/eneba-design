@@ -1,0 +1,15 @@
+{
+  "id": "72b0e928",
+  "name": "|",
+  "tag": "span",
+  "parentId": "cc7f4aa5",
+  "children": [],
+  "text": "|",
+  "componentId": "eneba-header",
+  "componentKey": "k35",
+  "componentRootId": "6fa6b297",
+  "styles": {
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

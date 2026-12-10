@@ -1,0 +1,18 @@
+{
+  "id": "bc094264",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "ae13d67b",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-portal-mobile-header",
+  "componentKey": "k4",
+  "componentRootId": "5ae1bf66",
+  "styles": {},
+  "attrs": {
+    "d": "M4 7h16M4 12h16M4 17h16",
+    "stroke": "currentColor",
+    "stroke-width": "2",
+    "stroke-linecap": "round"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "6baff7af",
+  "name": "Engineering",
+  "tag": "a",
+  "parentId": "ad40e193",
+  "children": [],
+  "text": "Engineering",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k9",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

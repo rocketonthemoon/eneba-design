@@ -1,0 +1,18 @@
+{
+  "id": "d8ac0214",
+  "name": "Bonus",
+  "tag": "a",
+  "parentId": "14da15ef",
+  "children": [],
+  "text": "Bonus",
+  "classes": [
+    "eneba-portal-subnav-item"
+  ],
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "sub-bonus",
+  "componentRootId": "1f0e14f7",
+  "styles": {},
+  "attrs": {
+    "href": "#bonus"
+  }
+}

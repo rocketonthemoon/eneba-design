@@ -1,0 +1,15 @@
+{
+  "id": "7b3e983e",
+  "name": "Polygon",
+  "tag": "polygon",
+  "parentId": "a58d57a1",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k45",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "points": "6 3 18 3 22 9 12 22 2 9"
+  }
+}

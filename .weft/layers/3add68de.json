@@ -1,0 +1,18 @@
+{
+  "id": "3add68de",
+  "name": "VISA",
+  "tag": "span",
+  "parentId": "71d70451",
+  "children": [],
+  "text": "VISA",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k14",
+  "componentRootId": "57b8c428",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "#1a1f71",
+    "letterSpacing": "0.5px"
+  },
+  "attrs": {}
+}

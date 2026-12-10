@@ -1,0 +1,17 @@
+{
+  "id": "fe004177",
+  "name": "Steam Wallet Gift Card 20 EUR",
+  "tag": "span",
+  "parentId": "44c0b1ca",
+  "children": [],
+  "text": "Steam Wallet Gift Card 20 EUR",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "desc-heading",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

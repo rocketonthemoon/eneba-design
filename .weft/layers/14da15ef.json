@@ -1,0 +1,30 @@
+{
+  "id": "14da15ef",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "1f0e14f7",
+  "children": [
+    "4c620971",
+    "d6b39d93",
+    "df217d07",
+    "d8ac0214",
+    "d95c8d33",
+    "9d6323cd"
+  ],
+  "text": "",
+  "componentId": "eneba-portal-sidebar",
+  "componentKey": "balance-subnav",
+  "componentRootId": "1f0e14f7",
+  "componentOverrides": {
+    "styles": [
+      "display"
+    ]
+  },
+  "styles": {
+    "display": "none",
+    "flexDirection": "column",
+    "backgroundColor": "var(--color-portal-sidebar-active)",
+    "paddingBottom": "var(--space-4)"
+  },
+  "attrs": {}
+}

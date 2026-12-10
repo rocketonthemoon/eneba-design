@@ -1,0 +1,16 @@
+{
+  "id": "b3a1fabb",
+  "name": "Content reporting",
+  "tag": "span",
+  "parentId": "d689a58c",
+  "children": [],
+  "text": "Content reporting",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k41",
+  "componentRootId": "b617d288",
+  "styles": {},
+  "attrs": {}
+}

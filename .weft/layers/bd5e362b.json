@@ -1,0 +1,29 @@
+{
+  "id": "bd5e362b",
+  "name": "eneba-logo",
+  "tag": "svg",
+  "parentId": "6d34c8d4",
+  "children": [
+    "015aaac9",
+    "d99846ef",
+    "8e455f5b",
+    "caea1b1d",
+    "2a5e6951",
+    "fc7190db",
+    "bb1cea3d",
+    "baface2d",
+    "53582b43",
+    "b8000bf5"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k4",
+  "componentRootId": "6fa6b297",
+  "styles": {
+    "width": "155px",
+    "height": "48px"
+  },
+  "attrs": {
+    "viewBox": "0 0 221.97 69"
+  }
+}

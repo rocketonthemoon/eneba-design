@@ -1,0 +1,18 @@
+{
+  "id": "e6c9a72d",
+  "name": "NETWORK HICCUP · ERR_CONNECTI…",
+  "tag": "span",
+  "parentId": "025bb665",
+  "children": [],
+  "text": "NETWORK HICCUP · ERR_CONNECTION_TIMED_OUT",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "error-code",
+  "componentRootId": "71dfc71c",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "letterSpacing": "0.6px",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

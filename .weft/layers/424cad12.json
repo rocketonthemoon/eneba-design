@@ -1,0 +1,17 @@
+{
+  "id": "424cad12",
+  "name": "eneba wallet",
+  "tag": "span",
+  "parentId": "7325dfeb",
+  "children": [],
+  "text": "eneba wallet",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k13",
+  "componentRootId": "57b8c428",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

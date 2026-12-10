@@ -1,0 +1,16 @@
+{
+  "id": "c729c293",
+  "name": "LITHUANIA",
+  "tag": "span",
+  "parentId": "90e3a1fd",
+  "children": [],
+  "text": "LITHUANIA",
+  "classes": [
+    "eneba-card-region"
+  ],
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "region",
+  "componentRootId": "e8241f5b",
+  "styles": {},
+  "attrs": {}
+}

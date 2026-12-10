@@ -1,0 +1,24 @@
+{
+  "id": "a8c54707",
+  "name": "Mobile Header",
+  "tag": "header",
+  "parentId": "2a6f7131",
+  "children": [
+    "ac701de1",
+    "9147e5b5"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-header",
+  "componentKey": "root",
+  "styles": {
+    "width": "390px",
+    "height": "60px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "paddingLeft": "var(--space-6)",
+    "paddingRight": "var(--space-6)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

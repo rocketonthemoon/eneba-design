@@ -1,0 +1,17 @@
+{
+  "id": "e4e1acde",
+  "name": "enebian_user",
+  "tag": "span",
+  "parentId": "10cb7b1d",
+  "children": [],
+  "text": "enebian_user",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k17",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

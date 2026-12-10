@@ -1,0 +1,26 @@
+{
+  "id": "5efbb7a4",
+  "name": "Network Hiccup \u0026 Error States — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "84dac2be",
+  "children": [
+    "51e645ee",
+    "49641df1",
+    "1c05d67c"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "1260px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

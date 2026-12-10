@@ -1,0 +1,13 @@
+{
+  "id": "2c7ed206",
+  "name": "1 minute ago (Lithuania)",
+  "tag": "span",
+  "parentId": "deac435c",
+  "children": [],
+  "text": "1 minute ago (Lithuania)",
+  "styles": {
+    "fontSize": "var(--fs-10)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

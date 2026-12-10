@@ -1,0 +1,22 @@
+{
+  "id": "cb857420",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a67c18eb",
+  "children": [
+    "cf5bd7e8",
+    "d1b9dc65"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-portal-card)",
+    "border": "1px solid var(--color-danger-dark)",
+    "padding": "var(--space-10) var(--space-12)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

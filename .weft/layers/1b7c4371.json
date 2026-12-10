@@ -1,0 +1,17 @@
+{
+  "id": "1b7c4371",
+  "name": "PayPal",
+  "tag": "span",
+  "parentId": "71d70451",
+  "children": [],
+  "text": "PayPal",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "k21",
+  "componentRootId": "57b8c428",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "#003087"
+  },
+  "attrs": {}
+}

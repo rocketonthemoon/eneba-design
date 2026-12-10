@@ -1,0 +1,28 @@
+{
+  "id": "29dd55d6",
+  "name": "Region Selector",
+  "tag": "button",
+  "parentId": "cb4c9fd4",
+  "children": [
+    "dc1a2d91",
+    "fad8a183"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k20",
+  "componentRootId": "0dc37522",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-4)",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "600",
+    "backgroundColor": "transparent",
+    "border": "none",
+    "padding": "0"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

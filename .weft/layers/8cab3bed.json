@@ -1,0 +1,23 @@
+{
+  "id": "8cab3bed",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "b73bab25",
+  "children": [
+    "c9b9a2d5",
+    "00c5f656",
+    "f0ddd6ff"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k20",
+  "componentRootId": "51895a04",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-16)",
+    "flexWrap": "wrap",
+    "paddingTop": "var(--space-6)",
+    "borderTop": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

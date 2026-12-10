@@ -1,0 +1,19 @@
+{
+  "id": "fcf0b165",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "a11445dd",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-spinner",
+  "componentKey": "ring",
+  "componentRootId": "a11445dd",
+  "styles": {
+    "width": "56px",
+    "height": "56px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "5px solid rgba(255,255,255,0.22)",
+    "borderTopColor": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7104ee0a",
+  "name": "Loading \u0026 Skeleton Storefront — Desktop (1440px)",
+  "tag": "div",
+  "parentId": "84dac2be",
+  "children": [
+    "6fa6b297",
+    "7b6a8f21",
+    "45cc6472"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0px",
+    "top": "0px",
+    "width": "1440px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

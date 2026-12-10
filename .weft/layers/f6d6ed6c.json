@@ -1,0 +1,14 @@
+{
+  "id": "f6d6ed6c",
+  "name": "Enebium Games \u0026 Auctions",
+  "tag": "span",
+  "parentId": "94475286",
+  "children": [],
+  "text": "Enebium Games \u0026 Auctions",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e1ae72a1",
+  "name": "Mobile Enebium Cards",
+  "tag": "section",
+  "parentId": "265662a4",
+  "children": [
+    "7490016a",
+    "94475286"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "padding": "var(--space-12) var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

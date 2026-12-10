@@ -1,0 +1,13 @@
+{
+  "id": "b4f903b7",
+  "name": "Your Eneba Wallet \u0026 Keys Libr…",
+  "tag": "span",
+  "parentId": "871f12f2",
+  "children": [],
+  "text": "Your Eneba Wallet \u0026 Keys Library encountered a temporary server error.",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

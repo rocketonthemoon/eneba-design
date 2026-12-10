@@ -1,0 +1,28 @@
+{
+  "id": "9e0986e5",
+  "name": "eneba-mark",
+  "tag": "svg",
+  "parentId": "8672e0fc",
+  "children": [
+    "19b2ab75",
+    "f9556bb2",
+    "d4128270",
+    "2108e4f5",
+    "25ec023c",
+    "894b3baf",
+    "7305558b",
+    "458bbb42",
+    "3f3edcd1"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k3",
+  "componentRootId": "009043b1",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "viewBox": "0 0 69 69"
+  }
+}

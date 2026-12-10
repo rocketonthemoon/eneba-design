@@ -1,0 +1,16 @@
+{
+  "id": "f9064dfe",
+  "name": "How to activate game",
+  "tag": "span",
+  "parentId": "b8fc488c",
+  "children": [],
+  "text": "How to activate game",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k21",
+  "componentRootId": "00cdf1be",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

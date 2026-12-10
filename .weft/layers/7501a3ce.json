@@ -1,0 +1,14 @@
+{
+  "id": "7501a3ce",
+  "name": "Slow connection detected — fe…",
+  "tag": "span",
+  "parentId": "98818b1c",
+  "children": [],
+  "text": "Slow connection detected — fetching live marketplace prices...",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "2241eb1c",
+  "name": "Try again",
+  "tag": "button",
+  "parentId": "326a7a41",
+  "children": [],
+  "text": "Try again",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-network-error-card",
+  "componentKey": "retry-btn",
+  "componentRootId": "71dfc71c",
+  "styles": {
+    "width": "180px",
+    "height": "44px",
+    "fontSize": "var(--fs-14)"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

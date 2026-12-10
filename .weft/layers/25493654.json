@@ -1,0 +1,16 @@
+{
+  "id": "25493654",
+  "name": "Engineering",
+  "tag": "span",
+  "parentId": "16b52217",
+  "children": [],
+  "text": "Engineering",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k27",
+  "componentRootId": "ad15bdd0",
+  "styles": {},
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e4b3e662",
+  "name": "Orders Right Shell",
+  "tag": "div",
+  "parentId": "ab1aab55",
+  "children": [
+    "4ff29dfd",
+    "448c1d38"
+  ],
+  "text": "",
+  "styles": {
+    "flex": "1",
+    "minWidth": "0",
+    "display": "flex",
+    "flexDirection": "column",
+    "justifyContent": "space-between"
+  },
+  "attrs": {}
+}

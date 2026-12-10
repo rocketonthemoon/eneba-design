@@ -1,0 +1,23 @@
+{
+  "id": "595a72e0",
+  "name": "Description",
+  "tag": "button",
+  "parentId": "cd4f71a1",
+  "children": [],
+  "text": "Description",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k4",
+  "componentRootId": "4a7b019e",
+  "styles": {
+    "padding": "0 var(--space-12)",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "none",
+    "color": "var(--color-text)",
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "height": "50px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

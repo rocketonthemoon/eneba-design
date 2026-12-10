@@ -1,0 +1,16 @@
+{
+  "id": "e59a510a",
+  "name": "About us",
+  "tag": "span",
+  "parentId": "16b52217",
+  "children": [],
+  "text": "About us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k23",
+  "componentRootId": "ad15bdd0",
+  "styles": {},
+  "attrs": {}
+}

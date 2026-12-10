@@ -1,0 +1,17 @@
+{
+  "id": "d6836658",
+  "name": "€0.00",
+  "tag": "span",
+  "parentId": "41bb05e7",
+  "children": [],
+  "text": "€0.00",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k42",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

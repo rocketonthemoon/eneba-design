@@ -1,0 +1,27 @@
+{
+  "id": "e657f77e",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "f4a1db9b",
+  "children": [
+    "4a631930",
+    "4c81849b",
+    "80fc2725",
+    "bc1d49f1",
+    "161ab863",
+    "8a3130f7",
+    "ba1baa82",
+    "f2fdc1dc",
+    "82e6908d",
+    "eaaace12"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-nav-inner"
+  ],
+  "componentId": "eneba-header",
+  "componentKey": "k38",
+  "componentRootId": "0dc37522",
+  "styles": {},
+  "attrs": {}
+}

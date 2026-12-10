@@ -1,0 +1,17 @@
+{
+  "id": "fc12ade2",
+  "name": "Complete your profile (33%)",
+  "tag": "span",
+  "parentId": "69475d5a",
+  "children": [],
+  "text": "Complete your profile (33%)",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k21",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

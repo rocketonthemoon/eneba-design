@@ -1,0 +1,21 @@
+{
+  "id": "6f52051a",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "a34cc233",
+  "children": [
+    "c165be3e",
+    "d139fc51",
+    "d8d16c30",
+    "88f38413"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-portal-card"
+  ],
+  "styles": {
+    "padding": "var(--space-10)",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

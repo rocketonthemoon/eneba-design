@@ -1,0 +1,18 @@
+{
+  "id": "4dd2152e",
+  "name": "Log in",
+  "tag": "a",
+  "parentId": "2f56beda",
+  "children": [],
+  "text": "Log in",
+  "componentId": "eneba-header",
+  "componentKey": "k34",
+  "componentRootId": "0dc37522",
+  "styles": {
+    "color": "var(--color-text)",
+    "textDecoration": "none"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

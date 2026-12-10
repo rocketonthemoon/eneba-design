@@ -1,0 +1,16 @@
+{
+  "id": "a6cead7a",
+  "name": "You can unsubscribe at any ti…",
+  "tag": "span",
+  "parentId": "018cc7e7",
+  "children": [],
+  "text": "You can unsubscribe at any time. Visit Privacy notice for more information",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k75",
+  "componentRootId": "f42dc608",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

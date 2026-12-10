@@ -1,0 +1,16 @@
+{
+  "id": "fdb7756d",
+  "name": "Sell on Eneba",
+  "tag": "span",
+  "parentId": "43d05f31",
+  "children": [],
+  "text": "Sell on Eneba",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k51",
+  "componentRootId": "3aa65940",
+  "styles": {},
+  "attrs": {}
+}

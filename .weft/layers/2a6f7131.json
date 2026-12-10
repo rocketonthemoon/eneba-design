@@ -1,0 +1,26 @@
+{
+  "id": "2a6f7131",
+  "name": "Network Hiccup \u0026 Error States — Mobile (390px)",
+  "tag": "div",
+  "parentId": "84dac2be",
+  "children": [
+    "a8c54707",
+    "456338ee",
+    "bce5b3eb"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1520px",
+    "top": "1260px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

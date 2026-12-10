@@ -1,0 +1,16 @@
+{
+  "id": "5dcbcbf7",
+  "name": "Contact us",
+  "tag": "span",
+  "parentId": "04bb3bcb",
+  "children": [],
+  "text": "Contact us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k24",
+  "componentRootId": "3aa65940",
+  "styles": {},
+  "attrs": {}
+}

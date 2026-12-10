@@ -1,0 +1,20 @@
+{
+  "id": "7489cc64",
+  "name": "Skeleton Product Card",
+  "tag": "div",
+  "parentId": "6001bfb1",
+  "children": [
+    "05a9106b",
+    "2ec1487f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card"
+  ],
+  "componentId": "eneba-skeleton-card",
+  "componentKey": "root",
+  "styles": {
+    "borderColor": "var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

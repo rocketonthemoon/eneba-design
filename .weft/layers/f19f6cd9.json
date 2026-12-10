@@ -1,0 +1,19 @@
+{
+  "id": "f19f6cd9",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "5fb06211",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k26",
+  "componentRootId": "83c122c3",
+  "styles": {},
+  "attrs": {
+    "d": "M5.5 3.5L10.5 8l-5 4.5",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

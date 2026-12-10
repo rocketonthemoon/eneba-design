@@ -1,0 +1,19 @@
+{
+  "id": "62055e9b",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "52fddcbd",
+  "children": [
+    "ebcf4b21",
+    "fb71d392"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-footer-full",
+  "componentKey": "k77",
+  "componentRootId": "b617d288",
+  "styles": {
+    "display": "flex",
+    "width": "100%"
+  },
+  "attrs": {}
+}

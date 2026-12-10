@@ -1,0 +1,16 @@
+{
+  "id": "2485dff7",
+  "name": "Engineering",
+  "tag": "span",
+  "parentId": "e6264f92",
+  "children": [],
+  "text": "Engineering",
+  "componentId": "eneba-portal-footer",
+  "componentKey": "k12",
+  "componentRootId": "729b209f",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

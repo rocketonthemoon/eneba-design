@@ -1,0 +1,21 @@
+{
+  "id": "d8603e5a",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "854e7876",
+  "children": [
+    "02ff1556"
+  ],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k23",
+  "componentRootId": "0dc37522",
+  "styles": {
+    "width": "22px",
+    "height": "22px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "0e43eaea",
+  "name": "Gaming news",
+  "tag": "a",
+  "parentId": "8749b1ed",
+  "children": [],
+  "text": "Gaming news",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k25",
+  "componentRootId": "f42dc608",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

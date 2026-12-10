@@ -1,0 +1,14 @@
+{
+  "id": "cf107d23",
+  "name": "Join Enebium Club!",
+  "tag": "span",
+  "parentId": "1bd40500",
+  "children": [],
+  "text": "Join Enebium Club!",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

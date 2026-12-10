@@ -1,0 +1,27 @@
+{
+  "id": "7dda15a0",
+  "name": "logout-exit",
+  "tag": "svg",
+  "parentId": "e875b36f",
+  "children": [
+    "35504bef",
+    "218de0d5",
+    "23ced400"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-avatar-drawer",
+  "componentKey": "k65",
+  "componentRootId": "83c122c3",
+  "styles": {
+    "width": "20px",
+    "height": "20px"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24",
+    "fill": "none",
+    "stroke": "currentColor",
+    "stroke-width": "1.8",
+    "stroke-linecap": "round",
+    "stroke-linejoin": "round"
+  }
+}

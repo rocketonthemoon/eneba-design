@@ -1,0 +1,26 @@
+{
+  "id": "7ae1db0c",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "b7bc6b0c",
+  "children": [
+    "075e4a2c"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "wishlist-corner",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "position": "absolute",
+    "top": "0",
+    "right": "0",
+    "width": "44px",
+    "height": "44px",
+    "backgroundColor": "rgba(255,255,255,0.82)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

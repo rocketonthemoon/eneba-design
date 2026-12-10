@@ -1,0 +1,20 @@
+{
+  "id": "4645163d",
+  "name": "Payment Methods Strip",
+  "tag": "section",
+  "parentId": "687c70e6",
+  "children": [
+    "7cb16200"
+  ],
+  "text": "",
+  "componentId": "eneba-payment-strip",
+  "componentKey": "root",
+  "styles": {
+    "width": "1440px",
+    "height": "58px",
+    "backgroundColor": "var(--color-bg-white)",
+    "display": "flex",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

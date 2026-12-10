@@ -1,0 +1,14 @@
+{
+  "id": "579e13a2",
+  "name": "Auto-retrying (1/3)",
+  "tag": "span",
+  "parentId": "98818b1c",
+  "children": [],
+  "text": "Auto-retrying (1/3)",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "600",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

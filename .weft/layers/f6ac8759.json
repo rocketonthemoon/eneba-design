@@ -1,0 +1,20 @@
+{
+  "id": "f6ac8759",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "b73bab25",
+  "children": [
+    "a783452c",
+    "84833bbc"
+  ],
+  "text": "",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k13",
+  "componentRootId": "51895a04",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-3)"
+  },
+  "attrs": {}
+}

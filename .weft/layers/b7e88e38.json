@@ -1,0 +1,18 @@
+{
+  "id": "b7e88e38",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "09cb3be0",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-header",
+  "componentKey": "k29",
+  "componentRootId": "51e645ee",
+  "styles": {},
+  "attrs": {
+    "cx": "17.5",
+    "cy": "19.5",
+    "r": "1.5",
+    "fill": "currentColor"
+  }
+}

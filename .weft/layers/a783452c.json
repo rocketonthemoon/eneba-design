@@ -1,0 +1,17 @@
+{
+  "id": "a783452c",
+  "name": "How to activate (Activation G…",
+  "tag": "span",
+  "parentId": "f6ac8759",
+  "children": [],
+  "text": "How to activate (Activation Guide Preview)",
+  "componentId": "eneba-pdp-details-tabs",
+  "componentKey": "k14",
+  "componentRootId": "51895a04",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

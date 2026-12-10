@@ -1,0 +1,19 @@
+{
+  "id": "a67c18eb",
+  "name": "Inline Banners Column",
+  "tag": "div",
+  "parentId": "ed923b51",
+  "children": [
+    "83535c39",
+    "5036bf6c",
+    "cb857420"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)"
+  },
+  "attrs": {}
+}

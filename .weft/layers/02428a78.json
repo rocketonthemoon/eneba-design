@@ -1,0 +1,19 @@
+{
+  "id": "02428a78",
+  "name": "Something went wrong while lo…",
+  "tag": "h2",
+  "parentId": "7cf07db6",
+  "children": [],
+  "text": "Something went wrong while loading",
+  "componentId": "eneba-network-error-card",
+  "componentKey": "error-title",
+  "componentRootId": "a874aa4a",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "lineHeight": "28px",
+    "color": "var(--color-text)",
+    "margin": "0"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a7e8c2a3",
+  "name": "Eneba Trust \u0026 Transparency",
+  "tag": "a",
+  "parentId": "0c2b5704",
+  "children": [],
+  "text": "Eneba Trust \u0026 Transparency",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k8",
+  "componentRootId": "513b6bf4",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

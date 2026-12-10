@@ -1,0 +1,21 @@
+{
+  "id": "075e4a2c",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "7ae1db0c",
+  "children": [
+    "50b3e553"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card-hover",
+  "componentKey": "k3",
+  "componentRootId": "e8241f5b",
+  "styles": {
+    "width": "18px",
+    "height": "18px"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}
