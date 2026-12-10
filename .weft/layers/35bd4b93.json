@@ -1,0 +1,26 @@
+{
+  "id": "35bd4b93",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "b6880b0e",
+  "children": [
+    "954a1671",
+    "cda282df",
+    "ec3ae6d0",
+    "afb26a11",
+    "0f25ef96",
+    "6792aa1a"
+  ],
+  "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k20",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

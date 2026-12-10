@@ -1,0 +1,19 @@
+{
+  "id": "70554fab",
+  "name": "DS Sort Column",
+  "tag": "div",
+  "parentId": "50fcaefb",
+  "children": [
+    "b4e6d056",
+    "cf34a378"
+  ],
+  "text": "",
+  "styles": {
+    "width": "300px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "d0973e4e",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "d43cf6bd",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-sort-dropdown",
+  "componentKey": "k20",
+  "componentRootId": "cf34a378",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "2px solid var(--color-border-muted)"
+  },
+  "attrs": {}
+}

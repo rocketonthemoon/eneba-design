@@ -1,0 +1,14 @@
+{
+  "id": "a4c44700",
+  "name": "ACTIVE FILTER CHIPS + SIDEBAR",
+  "tag": "span",
+  "parentId": "509963ac",
+  "children": [],
+  "text": "ACTIVE FILTER CHIPS + SIDEBAR",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

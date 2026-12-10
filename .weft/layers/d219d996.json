@@ -1,0 +1,18 @@
+{
+  "id": "d219d996",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "2eeff9ac",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k10",
+  "componentRootId": "11585d37",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "borderRadius": "var(--radius-pill)",
+    "border": "2px solid var(--color-border-muted)"
+  },
+  "attrs": {}
+}

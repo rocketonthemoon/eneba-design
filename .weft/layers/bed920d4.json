@@ -1,0 +1,17 @@
+{
+  "id": "bed920d4",
+  "name": "✕",
+  "tag": "span",
+  "parentId": "b8e7807d",
+  "children": [],
+  "text": "✕",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k3",
+  "componentRootId": "11585d37",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

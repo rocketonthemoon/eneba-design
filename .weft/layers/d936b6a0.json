@@ -1,0 +1,23 @@
+{
+  "id": "d936b6a0",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "b65e517b",
+  "children": [
+    "60bfefea",
+    "d0117874",
+    "125dc1b2"
+  ],
+  "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k51",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

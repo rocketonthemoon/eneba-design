@@ -1,0 +1,23 @@
+{
+  "id": "d4b071c3",
+  "name": "Dimmed Catalog Strip",
+  "tag": "div",
+  "parentId": "c6b9026d",
+  "children": [
+    "2bfab4a4",
+    "2bef9941",
+    "0d689acf",
+    "e1c6714e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "94px",
+    "backgroundColor": "var(--color-bg-overlay)",
+    "padding": "var(--space-8)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

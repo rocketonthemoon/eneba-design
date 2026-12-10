@@ -1,0 +1,27 @@
+{
+  "id": "16c370a6",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "cf34a378",
+  "children": [
+    "29aafac2",
+    "3a0c4369",
+    "9696a316",
+    "3eaf8e68",
+    "e2fe0fe2",
+    "d43cf6bd",
+    "ed89d5d5"
+  ],
+  "text": "",
+  "componentId": "eneba-sort-dropdown",
+  "componentKey": "k3",
+  "componentRootId": "cf34a378",
+  "styles": {
+    "backgroundColor": "var(--color-bg-tile)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "padding": "var(--space-4) 0",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

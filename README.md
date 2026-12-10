@@ -1,4 +1,4 @@
-# Untitled
+# eneba marketplace
 
 Design files saved by weft. Every checkpoint is a commit, and this folder is kept up to date with the latest one; see the commit history for when each was saved.
 
@@ -43,6 +43,7 @@ Open any screen's HTML file in a browser to see it.
 | --- | --- | --- |
 | Store Catalog — Desktop (1440px) | 1440px × fit-content | [store-catalog-search/store-catalog-desktop-1440px.html](store-catalog-search/store-catalog-desktop-1440px.html) |
 | Store Catalog — Mobile (390px) | 390px × fit-content | [store-catalog-search/store-catalog-mobile-390px.html](store-catalog-search/store-catalog-mobile-390px.html) |
+| Store Catalog — Sort & Filter Open (Mobile 390px) | 390px × fit-content | [store-catalog-search/store-catalog-sort-filter-open-mobile-390px.html](store-catalog-search/store-catalog-sort-filter-open-mobile-390px.html) |
 
 ### Auth (Log in & Register)
 

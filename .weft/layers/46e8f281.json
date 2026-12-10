@@ -1,0 +1,26 @@
+{
+  "id": "46e8f281",
+  "name": "DS Filter Sidebar Instance",
+  "tag": "aside",
+  "parentId": "509963ac",
+  "children": [
+    "a1969f5d",
+    "7e291db9",
+    "b6880b0e",
+    "b65e517b"
+  ],
+  "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "220px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

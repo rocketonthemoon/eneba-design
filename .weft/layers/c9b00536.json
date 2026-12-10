@@ -1,0 +1,22 @@
+{
+  "id": "c9b00536",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "11585d37",
+  "children": [
+    "59d80dfd",
+    "157003e6"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k30",
+  "componentRootId": "11585d37",
+  "styles": {
+    "padding": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-border-subtle)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,28 @@
+{
+  "id": "11585d37",
+  "name": "DS Mobile Drawer Instance",
+  "tag": "aside",
+  "parentId": "bae8cafa",
+  "children": [
+    "b8e7807d",
+    "846a1b76",
+    "c9b00536",
+    "6ed186cd",
+    "b68baf01",
+    "cdd7b1ec"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {
+    "width": "296px",
+    "backgroundColor": "var(--color-bg-primary)",
+    "boxShadow": "var(--shadow-dropdown)",
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a1969f5d",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "46e8f281",
+  "children": [
+    "b7534572",
+    "005cebcf"
+  ],
+  "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k1",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "padding": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-border-subtle)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

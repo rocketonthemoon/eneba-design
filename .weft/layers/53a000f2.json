@@ -1,0 +1,20 @@
+{
+  "id": "53a000f2",
+  "name": "Show results (1000+)",
+  "tag": "button",
+  "parentId": "cdd7b1ec",
+  "children": [],
+  "text": "Show results (1000+)",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "apply-btn",
+  "componentRootId": "11585d37",
+  "styles": {
+    "height": "44px"
+  },
+  "attrs": {
+    "type": "button"
+  }
+}

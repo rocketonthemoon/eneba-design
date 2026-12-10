@@ -1,0 +1,23 @@
+{
+  "id": "7d8eaadc",
+  "name": "70",
+  "tag": "div",
+  "parentId": "005cebcf",
+  "children": [],
+  "text": "70",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k8",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "flex": "1",
+    "height": "36px",
+    "backgroundColor": "var(--color-bg-card)",
+    "border": "1px solid var(--color-border-subtle)",
+    "paddingLeft": "var(--space-4)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

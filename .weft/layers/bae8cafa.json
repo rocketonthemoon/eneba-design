@@ -1,0 +1,19 @@
+{
+  "id": "bae8cafa",
+  "name": "DS Mobile Filter Column",
+  "tag": "div",
+  "parentId": "50fcaefb",
+  "children": [
+    "2df783f5",
+    "11585d37"
+  ],
+  "text": "",
+  "styles": {
+    "width": "320px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

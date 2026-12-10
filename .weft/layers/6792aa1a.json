@@ -1,0 +1,16 @@
+{
+  "id": "6792aa1a",
+  "name": "4 more ▼",
+  "tag": "span",
+  "parentId": "35bd4b93",
+  "children": [],
+  "text": "4 more ▼",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k46",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "color": "var(--color-yellow)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "37f58b1a",
+  "name": "Drawer Slot",
+  "tag": "div",
+  "parentId": "c6b9026d",
+  "children": [
+    "7872c13b"
+  ],
+  "text": "",
+  "styles": {
+    "width": "296px",
+    "display": "flex",
+    "flexDirection": "column",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

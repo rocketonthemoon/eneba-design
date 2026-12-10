@@ -1,0 +1,21 @@
+{
+  "id": "b7534572",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "a1969f5d",
+  "children": [
+    "9df3ab22",
+    "fdf2d2c0"
+  ],
+  "text": "",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k2",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

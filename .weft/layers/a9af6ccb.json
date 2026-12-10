@@ -1,0 +1,23 @@
+{
+  "id": "a9af6ccb",
+  "name": "5",
+  "tag": "div",
+  "parentId": "157003e6",
+  "children": [],
+  "text": "5",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k35",
+  "componentRootId": "11585d37",
+  "styles": {
+    "flex": "1",
+    "height": "38px",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-subtle)",
+    "paddingLeft": "var(--space-5)",
+    "display": "flex",
+    "alignItems": "center",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

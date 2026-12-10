@@ -1,0 +1,20 @@
+{
+  "id": "830e08dd",
+  "name": "DS Sort \u0026 Filter States",
+  "tag": "section",
+  "parentId": "b7c6655a",
+  "children": [
+    "7875464a",
+    "50fcaefb"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1440px",
+    "padding": "var(--space-20)",
+    "backgroundColor": "var(--color-bg-primary)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

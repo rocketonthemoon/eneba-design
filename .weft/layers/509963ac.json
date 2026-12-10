@@ -1,0 +1,20 @@
+{
+  "id": "509963ac",
+  "name": "DS Filter Column",
+  "tag": "div",
+  "parentId": "50fcaefb",
+  "children": [
+    "a4c44700",
+    "4f92f0ff",
+    "46e8f281"
+  ],
+  "text": "",
+  "styles": {
+    "width": "360px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-6)",
+    "flexShrink": "0"
+  },
+  "attrs": {}
+}

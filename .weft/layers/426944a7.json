@@ -1,0 +1,15 @@
+{
+  "id": "426944a7",
+  "name": "Game",
+  "tag": "span",
+  "parentId": "390b8c62",
+  "children": [],
+  "text": "Game",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k52",
+  "componentRootId": "7872c13b",
+  "styles": {
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

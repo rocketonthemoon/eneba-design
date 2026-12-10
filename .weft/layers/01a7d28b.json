@@ -14,8 +14,15 @@
   "componentId": "eneba-header",
   "componentKey": "root",
   "componentOverrides": {
-    "name": true
+    "name": true,
+    "styles": [
+      "flexShrink",
+      "height"
+    ]
   },
-  "styles": {},
+  "styles": {
+    "height": "147px",
+    "flexShrink": "0"
+  },
   "attrs": {}
 }

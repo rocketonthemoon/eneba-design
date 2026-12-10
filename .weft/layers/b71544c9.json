@@ -1,0 +1,13 @@
+{
+  "id": "b71544c9",
+  "name": "Desktop Sort Dropdown, Active…",
+  "tag": "span",
+  "parentId": "7875464a",
+  "children": [],
+  "text": "Desktop Sort Dropdown, Active Filter Pills, Expanded Filter Sidebar, and Mobile Sort \u0026 Filter Drawer",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

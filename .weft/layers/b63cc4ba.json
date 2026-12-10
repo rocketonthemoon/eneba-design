@@ -1,0 +1,17 @@
+{
+  "id": "b63cc4ba",
+  "name": "EUR 5–70 ✕",
+  "tag": "span",
+  "parentId": "4f92f0ff",
+  "children": [],
+  "text": "EUR 5–70 ✕",
+  "styles": {
+    "padding": "var(--space-2) var(--space-5)",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "border": "1px solid var(--color-border-white)",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

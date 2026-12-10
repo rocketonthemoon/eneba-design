@@ -1,0 +1,18 @@
+{
+  "id": "c6b9026d",
+  "name": "Mobile Drawer Overlay",
+  "tag": "div",
+  "parentId": "3ccb42e1",
+  "children": [
+    "37f58b1a",
+    "d4b071c3"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "display": "flex",
+    "backgroundColor": "var(--color-bg-card)",
+    "alignItems": "stretch"
+  },
+  "attrs": {}
+}

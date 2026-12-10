@@ -1,0 +1,17 @@
+{
+  "id": "586bfe10",
+  "name": "Sort and filter",
+  "tag": "span",
+  "parentId": "eccfa131",
+  "children": [],
+  "text": "Sort and filter",
+  "componentId": "eneba-mobile-sort-filter-drawer",
+  "componentKey": "k2",
+  "componentRootId": "7872c13b",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

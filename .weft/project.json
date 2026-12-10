@@ -1,7 +1,7 @@
 {
   "format": 2,
   "id": "235380db",
-  "name": "Untitled",
+  "name": "eneba marketplace",
   "pages": [
     "14f53dfd",
     "c18452fe",
@@ -12,7 +12,7 @@
     "fcaf00b7",
     "e6f4ff6c"
   ],
-  "rootId": "e6f4ff6c",
+  "rootId": "fcaf00b7",
   "rootCss": {
     "rules": [
       {
@@ -7870,6 +7870,803 @@
         "attrs": {}
       }
     },
+    "eneba-mobile-sort-filter-drawer": {
+      "id": "eneba-mobile-sort-filter-drawer",
+      "name": "eneba-mobile-sort-filter-drawer",
+      "tree": {
+        "key": "root",
+        "tag": "aside",
+        "name": "Mobile Sort Filter Drawer",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "k2",
+                "tag": "span",
+                "name": "Sort and filter",
+                "text": "Sort and filter",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-15)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k3",
+                "tag": "span",
+                "name": "✕",
+                "text": "✕",
+                "children": [],
+                "styles": {
+                  "fontSize": "var(--fs-18)",
+                  "fontWeight": "800",
+                  "color": "var(--color-text)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "54px",
+              "padding": "0 var(--space-8)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k4",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k5",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k6",
+                    "tag": "span",
+                    "name": "Sort items",
+                    "text": "Sort items",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k7",
+                    "tag": "span",
+                    "name": "▲",
+                    "text": "▲",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k8",
+                "tag": "div",
+                "name": "Column",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k9",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k10",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k11",
+                        "tag": "span",
+                        "name": "Price: Low to High",
+                        "text": "Price: Low to High",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k12",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k13",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k14",
+                        "tag": "span",
+                        "name": "Price: High to Low",
+                        "text": "Price: High to Low",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k15",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k16",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k17",
+                        "tag": "span",
+                        "name": "Date: Newest First",
+                        "text": "Date: Newest First",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k18",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k19",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k20",
+                        "tag": "span",
+                        "name": "Date: Oldest First",
+                        "text": "Date: Oldest First",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k21",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k22",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "5px solid var(--color-yellow)",
+                          "backgroundColor": "var(--color-bg-card)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k23",
+                        "tag": "span",
+                        "name": "Popularity: Most popular",
+                        "text": "Popularity: Most popular",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)",
+                      "fontWeight": "800",
+                      "color": "var(--color-yellow)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k24",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k25",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k26",
+                        "tag": "span",
+                        "name": "Alphabet: A-Z",
+                        "text": "Alphabet: A-Z",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k27",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k28",
+                        "tag": "div",
+                        "name": "Frame",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "18px",
+                          "height": "18px",
+                          "borderRadius": "var(--radius-pill)",
+                          "border": "2px solid var(--color-border-muted)"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k29",
+                        "tag": "span",
+                        "name": "Alphabet: Z-A",
+                        "text": "Alphabet: Z-A",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-5)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "gap": "var(--space-4)",
+                  "fontSize": "var(--fs-13)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-8)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-5)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k30",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k31",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k32",
+                    "tag": "span",
+                    "name": "Price range (EUR)",
+                    "text": "Price range (EUR)",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k33",
+                    "tag": "span",
+                    "name": "▲",
+                    "text": "▲",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k34",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k35",
+                    "tag": "div",
+                    "name": "5",
+                    "text": "5",
+                    "children": [],
+                    "styles": {
+                      "flex": "1",
+                      "height": "38px",
+                      "backgroundColor": "var(--color-bg-section-alt)",
+                      "border": "1px solid var(--color-border-subtle)",
+                      "paddingLeft": "var(--space-5)",
+                      "display": "flex",
+                      "alignItems": "center",
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k36",
+                    "tag": "span",
+                    "name": "-",
+                    "text": "-",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k37",
+                    "tag": "div",
+                    "name": "70",
+                    "text": "70",
+                    "children": [],
+                    "styles": {
+                      "flex": "1",
+                      "height": "38px",
+                      "backgroundColor": "var(--color-bg-section-alt)",
+                      "border": "1px solid var(--color-border-subtle)",
+                      "paddingLeft": "var(--space-5)",
+                      "display": "flex",
+                      "alignItems": "center",
+                      "fontSize": "var(--fs-12)",
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-4)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-8)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-4)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k38",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k39",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k40",
+                    "tag": "span",
+                    "name": "Country",
+                    "text": "Country",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k41",
+                    "tag": "span",
+                    "name": "▲",
+                    "text": "▲",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k42",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k43",
+                    "tag": "span",
+                    "name": "All countries",
+                    "text": "All countries",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k44",
+                    "tag": "span",
+                    "name": "▼",
+                    "text": "▼",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "height": "38px",
+                  "backgroundColor": "var(--color-bg-section-alt)",
+                  "border": "1px solid var(--color-border-subtle)",
+                  "padding": "0 var(--space-5)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "justifyContent": "space-between",
+                  "fontSize": "var(--fs-12)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-8)",
+              "borderBottom": "1px solid var(--color-border-subtle)",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-4)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k45",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k46",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k47",
+                    "tag": "span",
+                    "name": "Product type",
+                    "text": "Product type",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k48",
+                    "tag": "span",
+                    "name": "▲",
+                    "text": "▲",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "fontSize": "var(--fs-14)",
+                  "fontWeight": "800"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k49",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k50",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k51",
+                        "tag": "span",
+                        "name": "✓",
+                        "text": "✓",
+                        "children": [],
+                        "styles": {
+                          "width": "16px",
+                          "height": "16px",
+                          "backgroundColor": "var(--color-yellow)",
+                          "color": "var(--color-text-black)",
+                          "fontWeight": "800",
+                          "fontSize": "var(--fs-10)",
+                          "display": "flex",
+                          "alignItems": "center",
+                          "justifyContent": "center"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k52",
+                        "tag": "span",
+                        "name": "Game",
+                        "text": "Game",
+                        "children": [],
+                        "styles": {
+                          "fontWeight": "800"
+                        },
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k53",
+                    "tag": "span",
+                    "name": "107728",
+                    "text": "107728",
+                    "children": [],
+                    "styles": {
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "alignItems": "center",
+                  "fontSize": "var(--fs-12)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k54",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k55",
+                    "tag": "div",
+                    "name": "Row",
+                    "text": "",
+                    "children": [
+                      {
+                        "key": "k56",
+                        "tag": "span",
+                        "name": "Row",
+                        "text": "",
+                        "children": [],
+                        "styles": {
+                          "width": "16px",
+                          "height": "16px",
+                          "border": "1px solid var(--color-border-muted)",
+                          "display": "flex"
+                        },
+                        "attrs": {}
+                      },
+                      {
+                        "key": "k57",
+                        "tag": "span",
+                        "name": "DLC",
+                        "text": "DLC",
+                        "children": [],
+                        "styles": {},
+                        "attrs": {}
+                      }
+                    ],
+                    "styles": {
+                      "display": "flex",
+                      "alignItems": "center",
+                      "gap": "var(--space-4)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k58",
+                    "tag": "span",
+                    "name": "44806",
+                    "text": "44806",
+                    "children": [],
+                    "styles": {
+                      "color": "var(--color-text-muted)"
+                    },
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "display": "flex",
+                  "justifyContent": "space-between",
+                  "alignItems": "center",
+                  "fontSize": "var(--fs-12)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-8)",
+              "display": "flex",
+              "flexDirection": "column",
+              "gap": "var(--space-4)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k59",
+            "tag": "div",
+            "name": "Frame",
+            "text": "",
+            "children": [
+              {
+                "key": "apply-btn",
+                "slot": "apply-btn",
+                "tag": "button",
+                "name": "Show results (1000+)",
+                "text": "Show results (1000+)",
+                "classes": [
+                  "eneba-btn-primary"
+                ],
+                "children": [],
+                "styles": {
+                  "height": "44px"
+                },
+                "attrs": {
+                  "type": "button"
+                }
+              }
+            ],
+            "styles": {
+              "padding": "var(--space-8)",
+              "borderTop": "1px solid var(--color-border-subtle)",
+              "backgroundColor": "var(--color-bg-section-alt)"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "296px",
+          "backgroundColor": "var(--color-bg-primary)",
+          "boxShadow": "var(--shadow-dropdown)",
+          "display": "flex",
+          "flexDirection": "column"
+        },
+        "attrs": {}
+      }
+    },
     "eneba-offer-row": {
       "id": "eneba-offer-row",
       "name": "eneba-offer-row",
@@ -9997,6 +10794,364 @@
           "display": "flex",
           "flexDirection": "column",
           "gap": "var(--space-8)"
+        },
+        "attrs": {}
+      }
+    },
+    "eneba-sort-dropdown": {
+      "id": "eneba-sort-dropdown",
+      "name": "eneba-sort-dropdown",
+      "tree": {
+        "key": "root",
+        "tag": "div",
+        "name": "Desktop Sort Dropdown",
+        "text": "",
+        "children": [
+          {
+            "key": "k1",
+            "tag": "div",
+            "name": "Row",
+            "text": "",
+            "children": [
+              {
+                "key": "active-sort",
+                "slot": "active-sort",
+                "tag": "span",
+                "name": "Popularity: Most popular",
+                "text": "Popularity: Most popular",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              },
+              {
+                "key": "k2",
+                "tag": "span",
+                "name": "▲",
+                "text": "▲",
+                "children": [],
+                "styles": {},
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "height": "38px",
+              "padding": "0 var(--space-6)",
+              "backgroundColor": "var(--color-bg-section-alt)",
+              "border": "1px solid var(--color-yellow)",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "fontSize": "var(--fs-13)",
+              "fontWeight": "800",
+              "color": "var(--color-text)"
+            },
+            "attrs": {}
+          },
+          {
+            "key": "k3",
+            "tag": "div",
+            "name": "Column",
+            "text": "",
+            "children": [
+              {
+                "key": "k4",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k5",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k6",
+                    "tag": "span",
+                    "name": "Price: Low to High",
+                    "text": "Price: Low to High",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k7",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k8",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k9",
+                    "tag": "span",
+                    "name": "Price: High to Low",
+                    "text": "Price: High to Low",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k10",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k11",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k12",
+                    "tag": "span",
+                    "name": "Date: Newest First",
+                    "text": "Date: Newest First",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k13",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k14",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k15",
+                    "tag": "span",
+                    "name": "Date: Oldest First",
+                    "text": "Date: Oldest First",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k16",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k17",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "4px solid var(--color-yellow)",
+                      "backgroundColor": "var(--color-bg-card)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k18",
+                    "tag": "span",
+                    "name": "Popularity: Most popular",
+                    "text": "Popularity: Most popular",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "backgroundColor": "var(--color-bg-section-alt)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "fontWeight": "800",
+                  "color": "var(--color-yellow)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k19",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k20",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k21",
+                    "tag": "span",
+                    "name": "Alphabet: A-Z",
+                    "text": "Alphabet: A-Z",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              },
+              {
+                "key": "k22",
+                "tag": "div",
+                "name": "Row",
+                "text": "",
+                "children": [
+                  {
+                    "key": "k23",
+                    "tag": "div",
+                    "name": "Frame",
+                    "text": "",
+                    "children": [],
+                    "styles": {
+                      "width": "16px",
+                      "height": "16px",
+                      "borderRadius": "var(--radius-pill)",
+                      "border": "2px solid var(--color-border-muted)"
+                    },
+                    "attrs": {}
+                  },
+                  {
+                    "key": "k24",
+                    "tag": "span",
+                    "name": "Alphabet: Z-A",
+                    "text": "Alphabet: Z-A",
+                    "children": [],
+                    "styles": {},
+                    "attrs": {}
+                  }
+                ],
+                "styles": {
+                  "padding": "var(--space-4) var(--space-8)",
+                  "display": "flex",
+                  "alignItems": "center",
+                  "gap": "var(--space-5)",
+                  "fontSize": "var(--fs-13)",
+                  "color": "var(--color-text-secondary)"
+                },
+                "attrs": {}
+              }
+            ],
+            "styles": {
+              "backgroundColor": "var(--color-bg-tile)",
+              "boxShadow": "var(--shadow-dropdown)",
+              "padding": "var(--space-4) 0",
+              "display": "flex",
+              "flexDirection": "column"
+            },
+            "attrs": {}
+          }
+        ],
+        "styles": {
+          "width": "260px",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "var(--space-2)"
         },
         "attrs": {}
       }

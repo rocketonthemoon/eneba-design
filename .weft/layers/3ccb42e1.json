@@ -1,0 +1,24 @@
+{
+  "id": "3ccb42e1",
+  "name": "Store Catalog — Sort \u0026 Filter Open (Mobile 390px)",
+  "tag": "div",
+  "parentId": "a67a916e",
+  "children": [
+    "c6b9026d"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "1980px",
+    "top": "0px",
+    "width": "390px",
+    "height": "fit-content",
+    "backgroundColor": "var(--color-bg-primary)",
+    "overflow": "hidden",
+    "color": "var(--color-text)",
+    "display": "flex",
+    "flexDirection": "column",
+    "fontFamily": "var(--font-sans)"
+  },
+  "attrs": {}
+}

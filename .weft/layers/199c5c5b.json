@@ -1,0 +1,15 @@
+{
+  "id": "199c5c5b",
+  "name": "Clear all",
+  "tag": "span",
+  "parentId": "4f92f0ff",
+  "children": [],
+  "text": "Clear all",
+  "styles": {
+    "padding": "var(--space-2) var(--space-4)",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-danger-bright)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ee66f265",
+  "name": "Game",
+  "tag": "span",
+  "parentId": "0e854a93",
+  "children": [],
+  "text": "Game",
+  "componentId": "eneba-filter-sidebar",
+  "componentKey": "k24",
+  "componentRootId": "46e8f281",
+  "styles": {
+    "color": "var(--color-text)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

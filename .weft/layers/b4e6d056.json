@@ -1,0 +1,14 @@
+{
+  "id": "b4e6d056",
+  "name": "DESKTOP SORT DROPDOWN OPEN",
+  "tag": "span",
+  "parentId": "70554fab",
+  "children": [],
+  "text": "DESKTOP SORT DROPDOWN OPEN",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-yellow)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2bef9941",
+  "name": "Ups \u0026",
+  "tag": "span",
+  "parentId": "d4b071c3",
+  "children": [],
+  "text": "Ups \u0026",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text-muted)",
+    "opacity": "0.45"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "3a0c4369",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "16c370a6",
+  "children": [
+    "51bdcadd",
+    "8cee17f3"
+  ],
+  "text": "",
+  "componentId": "eneba-sort-dropdown",
+  "componentKey": "k7",
+  "componentRootId": "cf34a378",
+  "styles": {
+    "padding": "var(--space-4) var(--space-8)",
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "var(--space-5)",
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

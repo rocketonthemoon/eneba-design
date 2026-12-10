@@ -1,0 +1,18 @@
+{
+  "id": "50fcaefb",
+  "name": "Sort Filter Showcase Row",
+  "tag": "div",
+  "parentId": "830e08dd",
+  "children": [
+    "70554fab",
+    "509963ac",
+    "bae8cafa"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-16)",
+    "alignItems": "flex-start"
+  },
+  "attrs": {}
+}
