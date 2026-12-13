@@ -22,6 +22,12 @@
 }
 
 /* Root CSS variables */
+@property --ring-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
 :root {
   --font-sans: 'Metropolis', system-ui, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
@@ -83,7 +89,7 @@
   --space-20: 40px;
   --radius-0: 0px;
   --radius-sm: 4px;
-  --radius-md: 6px;
+  --radius-md: 14px;
   --radius-pill: 999px;
   --color-danger-bright: #ff8aad;
   --color-gta-vi: #ff79c6;
@@ -106,4 +112,21 @@
   --color-portal-amber-text: #593b00;
   --color-portal-popover: #4b19ad;
   --shadow-portal-card: 0px 2px 8px rgba(31, 10, 77, 0.08);
+  --bg: #0b0e14;
+  --surface: #131823;
+  --surface-2: #1a2130;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #f3f6fc;
+  --muted: #94a3b8;
+  --accent: #6366f1;
+  --accent-2: #22d3ee;
+  --accent-3: #f43f5e;
+  --emerald: #10b981;
+  --radius-lg: 20px;
+  --dur-fast: 180ms;
+  --dur-base: 460ms;
+  --dur-slow: 1800ms;
+  --dur-orbit: 5000ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
