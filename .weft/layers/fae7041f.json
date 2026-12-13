@@ -1,0 +1,19 @@
+{
+  "id": "fae7041f",
+  "name": "Hover Actions",
+  "tag": "div",
+  "parentId": "5aa478a3",
+  "children": [
+    "d747dc1c",
+    "5d5a8ad6"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-actions"
+  ],
+  "componentId": "eneba-product-card-lg",
+  "componentKey": "k27",
+  "componentRootId": "5aa478a3",
+  "styles": {},
+  "attrs": {}
+}

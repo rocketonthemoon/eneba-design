@@ -5,6 +5,9 @@
   "parentId": "6bd83c1f",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-skeleton-bar"
+  ],
   "componentId": "eneba-skeleton-card",
   "componentKey": "k7",
   "componentRootId": "db2e6031",
@@ -12,7 +15,8 @@
     "width": "58%",
     "height": "24px",
     "backgroundColor": "var(--color-bg-tile)",
-    "marginTop": "var(--space-2)"
+    "marginTop": "var(--space-2)",
+    "animationDelay": "360ms"
   },
   "attrs": {}
 }

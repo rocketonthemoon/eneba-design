@@ -5,6 +5,9 @@
   "parentId": "8db47c76",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-card-cover-img"
+  ],
   "componentId": "eneba-product-card",
   "componentKey": "cover",
   "componentRootId": "891338bc",

@@ -5,6 +5,9 @@
   "parentId": "6bd83c1f",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-skeleton-bar"
+  ],
   "componentId": "eneba-skeleton-card",
   "componentKey": "k4",
   "componentRootId": "db2e6031",

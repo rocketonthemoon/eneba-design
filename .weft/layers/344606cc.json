@@ -5,6 +5,9 @@
   "parentId": "906139ae",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-spinner-ring"
+  ],
   "componentId": "eneba-spinner",
   "componentKey": "ring",
   "componentRootId": "906139ae",

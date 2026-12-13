@@ -1,0 +1,18 @@
+{
+  "id": "30775faf",
+  "name": "Add to cart",
+  "tag": "button",
+  "parentId": "a2aaba1d",
+  "children": [],
+  "text": "Add to cart",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k28",
+  "componentRootId": "ef83aee4",
+  "styles": {},
+  "attrs": {
+    "type": "button"
+  }
+}

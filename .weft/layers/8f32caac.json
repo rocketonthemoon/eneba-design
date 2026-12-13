@@ -5,6 +5,9 @@
   "parentId": "b7bc6b0c",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-card-cover-img"
+  ],
   "componentId": "eneba-product-card-hover",
   "componentKey": "k2",
   "componentRootId": "e8241f5b",

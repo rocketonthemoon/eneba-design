@@ -1,0 +1,17 @@
+{
+  "id": "6c7e1764",
+  "name": "View offers",
+  "tag": "a",
+  "parentId": "0023cc66",
+  "children": [],
+  "text": "View offers",
+  "classes": [
+    "eneba-btn-outline",
+    "eneba-btn-outline--full"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "k29",
+  "componentRootId": "26621c14",
+  "styles": {},
+  "attrs": {}
+}

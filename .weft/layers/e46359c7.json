@@ -5,13 +5,17 @@
   "parentId": "6bd83c1f",
   "children": [],
   "text": "",
+  "classes": [
+    "eneba-skeleton-bar"
+  ],
   "componentId": "eneba-skeleton-card",
   "componentKey": "k6",
   "componentRootId": "db2e6031",
   "styles": {
     "width": "45%",
     "height": "12px",
-    "backgroundColor": "var(--color-bg-section-alt)"
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "animationDelay": "240ms"
   },
   "attrs": {}
 }

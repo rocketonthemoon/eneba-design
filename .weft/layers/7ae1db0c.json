@@ -7,6 +7,9 @@
     "075e4a2c"
   ],
   "text": "",
+  "classes": [
+    "eneba-hover-wishlist"
+  ],
   "componentId": "eneba-product-card-hover",
   "componentKey": "wishlist-corner",
   "componentRootId": "e8241f5b",
