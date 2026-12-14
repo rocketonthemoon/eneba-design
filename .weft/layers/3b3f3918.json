@@ -1,0 +1,18 @@
+{
+  "id": "3b3f3918",
+  "name": "About us",
+  "tag": "a",
+  "parentId": "c4ce64bd",
+  "children": [],
+  "text": "About us",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k5",
+  "componentRootId": "8878a03e",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

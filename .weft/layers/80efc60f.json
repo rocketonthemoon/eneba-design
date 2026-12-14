@@ -1,0 +1,13 @@
+{
+  "id": "80efc60f",
+  "name": "OS: Windows 11 (64-bit)",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "OS: Windows 11 (64-bit)",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

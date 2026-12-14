@@ -1,0 +1,13 @@
+{
+  "id": "b1e66979",
+  "name": "Gameplay",
+  "tag": "span",
+  "parentId": "ff7018dd",
+  "children": [],
+  "text": "Gameplay",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

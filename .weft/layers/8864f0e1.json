@@ -1,0 +1,17 @@
+{
+  "id": "8864f0e1",
+  "name": "Indie",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "06a929a0",
+    "9c9901de"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

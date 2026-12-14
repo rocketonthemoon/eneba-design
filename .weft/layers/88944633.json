@@ -1,0 +1,16 @@
+{
+  "id": "88944633",
+  "name": "TrustScore 4.4 · 339,309 reviews",
+  "tag": "span",
+  "parentId": "f929eebd",
+  "children": [],
+  "text": "TrustScore 4.4 · 339,309 reviews",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k68",
+  "componentRootId": "8878a03e",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,19 @@
+{
+  "id": "41554985",
+  "name": "Other Details",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "054c82ec",
+    "1da725e6"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-tile)"
+  },
+  "attrs": {}
+}

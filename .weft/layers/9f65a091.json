@@ -1,0 +1,19 @@
+{
+  "id": "9f65a091",
+  "name": "Minecraft: Java \u0026 Bedrock Edi…",
+  "tag": "span",
+  "parentId": "e19f3ddb",
+  "children": [],
+  "text": "[DLC] Fortnite - Bunny Mummy Pack",
+  "classes": [
+    "eneba-card-title"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "title",
+  "componentRootId": "f21108c5",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

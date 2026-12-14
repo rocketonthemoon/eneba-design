@@ -1,0 +1,13 @@
+{
+  "id": "81dac8d6",
+  "name": "Graphics: Intel HD 4000 / AMD…",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "Graphics: Intel HD 4000 / AMD Radeon R5",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

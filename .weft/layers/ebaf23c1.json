@@ -1,0 +1,20 @@
+{
+  "id": "ebaf23c1",
+  "name": "System Requirements",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "912eef46",
+    "5b2520c0",
+    "ecc54fec"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-tile)"
+  },
+  "attrs": {}
+}

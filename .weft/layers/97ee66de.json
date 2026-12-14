@@ -1,13 +1,17 @@
 {
   "id": "97ee66de",
-  "name": "Dawn of War IV",
+  "name": "Warhammer 40K",
   "tag": "span",
   "parentId": "23a67177",
   "children": [],
-  "text": "Dawn of War IV",
+  "text": "Warhammer 40K",
   "componentId": "eneba-header",
   "componentKey": "k53",
   "componentRootId": "48207c94",
+  "componentOverrides": {
+    "text": true,
+    "name": true
+  },
   "styles": {},
   "attrs": {}
 }

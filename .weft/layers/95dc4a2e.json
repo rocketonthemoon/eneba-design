@@ -1,0 +1,20 @@
+{
+  "id": "95dc4a2e",
+  "name": "Reviews Section",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "d25a50af",
+    "f3cac2fe",
+    "a9ec3c7c"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-tile)"
+  },
+  "attrs": {}
+}

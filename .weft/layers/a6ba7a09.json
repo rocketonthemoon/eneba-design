@@ -1,0 +1,21 @@
+{
+  "id": "a6ba7a09",
+  "name": "Genre Tags",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "778b2064",
+    "a96bc47d",
+    "fe3f472d",
+    "68cedc4d",
+    "b979fb9c",
+    "5d3b9d77"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-3)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "693d3fce",
+  "name": "PEGI 7",
+  "tag": "span",
+  "parentId": "2b4650d8",
+  "children": [],
+  "text": "PEGI 7",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-primary)"
+  },
+  "attrs": {}
+}

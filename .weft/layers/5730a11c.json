@@ -1,0 +1,13 @@
+{
+  "id": "5730a11c",
+  "name": "Subscribe and get personalise…",
+  "tag": "span",
+  "parentId": "15aae53b",
+  "children": [],
+  "text": "Subscribe and get personalised game deals straight to your inbox.",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

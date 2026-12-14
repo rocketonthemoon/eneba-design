@@ -1,0 +1,13 @@
+{
+  "id": "f054d214",
+  "name": "Graphics: GeForce 700 / Radeo…",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "Graphics: GeForce 700 / Radeon Rx 200 series",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

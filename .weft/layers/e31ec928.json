@@ -1,0 +1,20 @@
+{
+  "id": "e31ec928",
+  "name": "Genres Filter",
+  "tag": "div",
+  "parentId": "c1f62cb3",
+  "children": [
+    "3895b315",
+    "a2e68ba9",
+    "0d24475a"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

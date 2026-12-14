@@ -1,0 +1,13 @@
+{
+  "id": "e7c26a9f",
+  "name": "English, German, French, Span…",
+  "tag": "span",
+  "parentId": "bc7b4e54",
+  "children": [],
+  "text": "English, German, French, Spanish, +20 more",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-primary)"
+  },
+  "attrs": {}
+}

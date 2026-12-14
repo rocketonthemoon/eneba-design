@@ -1,0 +1,17 @@
+{
+  "id": "ecc54fec",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "ebaf23c1",
+  "children": [
+    "f61f44a9",
+    "045e9b4b"
+  ],
+  "text": "",
+  "styles": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1fr",
+    "gap": "var(--space-10)"
+  },
+  "attrs": {}
+}

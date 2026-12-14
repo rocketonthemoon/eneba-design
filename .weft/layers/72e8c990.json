@@ -1,0 +1,14 @@
+{
+  "id": "72e8c990",
+  "name": "Reviews: 0",
+  "tag": "span",
+  "parentId": "d25a50af",
+  "children": [],
+  "text": "Reviews: 0",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "700",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

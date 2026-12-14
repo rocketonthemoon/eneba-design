@@ -1,0 +1,19 @@
+{
+  "id": "f3cac2fe",
+  "name": "Rating Bars",
+  "tag": "div",
+  "parentId": "95dc4a2e",
+  "children": [
+    "ff7018dd",
+    "012d734b",
+    "5930826d",
+    "d84c4e41"
+  ],
+  "text": "",
+  "styles": {
+    "display": "grid",
+    "gridTemplateColumns": "1fr 1fr",
+    "gap": "var(--space-4) var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "12331e52",
+  "name": "Nintendo",
+  "tag": "div",
+  "parentId": "5a8654e9",
+  "children": [
+    "d9b94e21",
+    "9c582c98"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ab194efa",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "087759fc",
+  "children": [],
+  "text": "Windows Store",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "5cb44d83",
+  "styles": {},
+  "attrs": {}
+}

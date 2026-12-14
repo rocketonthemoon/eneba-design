@@ -1,0 +1,19 @@
+{
+  "id": "eed9acf8",
+  "name": "Regions Filter",
+  "tag": "div",
+  "parentId": "c1f62cb3",
+  "children": [
+    "879a3c3e",
+    "a50b1741",
+    "9f4fe64e"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)"
+  },
+  "attrs": {}
+}

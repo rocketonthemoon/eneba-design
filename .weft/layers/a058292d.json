@@ -1,0 +1,17 @@
+{
+  "id": "a058292d",
+  "name": "Europe",
+  "tag": "div",
+  "parentId": "9f4fe64e",
+  "children": [
+    "a0f9ea81",
+    "a86687ef"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

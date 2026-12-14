@@ -1,0 +1,16 @@
+{
+  "id": "47f8e626",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "30b7c331",
+  "children": [],
+  "text": "Rockstar Games Launcher",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "cc016c37",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

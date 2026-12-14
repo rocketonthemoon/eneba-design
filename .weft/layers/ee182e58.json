@@ -8,6 +8,9 @@
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k14",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-14)",
     "fontWeight": "800",

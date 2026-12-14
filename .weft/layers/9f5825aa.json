@@ -1,0 +1,17 @@
+{
+  "id": "9f5825aa",
+  "name": "Epic Games",
+  "tag": "div",
+  "parentId": "5a8654e9",
+  "children": [
+    "864b45e1",
+    "99bee479"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

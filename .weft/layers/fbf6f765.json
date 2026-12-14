@@ -1,0 +1,18 @@
+{
+  "id": "fbf6f765",
+  "name": "Loyalty program",
+  "tag": "a",
+  "parentId": "42c6c91c",
+  "children": [],
+  "text": "Loyalty program",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k14",
+  "componentRootId": "8878a03e",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

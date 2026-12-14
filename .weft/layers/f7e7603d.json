@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "12f9fcb7",
   "children": [],
-  "text": "5.00",
+  "text": "4.83",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k10",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

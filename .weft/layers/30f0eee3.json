@@ -1,0 +1,13 @@
+{
+  "id": "30f0eee3",
+  "name": "Activation",
+  "tag": "span",
+  "parentId": "fd9a84de",
+  "children": [],
+  "text": "Activation",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

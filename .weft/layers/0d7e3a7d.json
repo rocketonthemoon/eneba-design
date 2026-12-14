@@ -1,0 +1,18 @@
+{
+  "id": "0d7e3a7d",
+  "name": "How to buy",
+  "tag": "a",
+  "parentId": "42c6c91c",
+  "children": [],
+  "text": "How to buy",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k12",
+  "componentRootId": "8878a03e",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

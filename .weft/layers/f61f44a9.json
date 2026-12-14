@@ -1,0 +1,21 @@
+{
+  "id": "f61f44a9",
+  "name": "Minimum",
+  "tag": "div",
+  "parentId": "ecc54fec",
+  "children": [
+    "e17c578e",
+    "2fda16ab",
+    "accb4652",
+    "681a8541",
+    "81dac8d6",
+    "9a1a4082"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-3)"
+  },
+  "attrs": {}
+}

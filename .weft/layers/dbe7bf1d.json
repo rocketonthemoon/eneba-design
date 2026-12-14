@@ -1,0 +1,16 @@
+{
+  "id": "dbe7bf1d",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "c8026a4c",
+  "children": [],
+  "text": "PSN",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "b4e686d3",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

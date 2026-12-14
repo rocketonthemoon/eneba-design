@@ -1,0 +1,19 @@
+{
+  "id": "c3153c6e",
+  "name": "Media Gallery Strip",
+  "tag": "div",
+  "parentId": "d542813e",
+  "children": [
+    "ce2670f8",
+    "1a311f54",
+    "cb2b9f8d",
+    "5a075372"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-4)",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

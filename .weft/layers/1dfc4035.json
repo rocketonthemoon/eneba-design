@@ -1,0 +1,13 @@
+{
+  "id": "1dfc4035",
+  "name": "Graphics",
+  "tag": "span",
+  "parentId": "5930826d",
+  "children": [],
+  "text": "Graphics",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

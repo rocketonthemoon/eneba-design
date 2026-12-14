@@ -1,0 +1,17 @@
+{
+  "id": "89fedafb",
+  "name": "Ellipsis",
+  "tag": "span",
+  "parentId": "14a10cb5",
+  "children": [],
+  "text": "…",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "24px",
+    "height": "36px",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

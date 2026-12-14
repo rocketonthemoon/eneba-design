@@ -1,0 +1,20 @@
+{
+  "id": "8878a03e",
+  "name": "Store Footer",
+  "tag": "footer",
+  "parentId": "f27ea585",
+  "children": [
+    "42fbc2ad"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-footer"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

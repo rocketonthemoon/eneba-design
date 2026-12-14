@@ -1,0 +1,13 @@
+{
+  "id": "19c6fdb9",
+  "name": "Game Points",
+  "tag": "span",
+  "parentId": "64433cf9",
+  "children": [],
+  "text": "Game Points",
+  "classes": [
+    "eneba-chip-btn"
+  ],
+  "styles": {},
+  "attrs": {}
+}

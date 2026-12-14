@@ -1,0 +1,17 @@
+{
+  "id": "c982a8e1",
+  "name": "Action",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "ae19a106",
+    "c6a7c85b"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

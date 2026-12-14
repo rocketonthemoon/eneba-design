@@ -1,0 +1,13 @@
+{
+  "id": "7717d14c",
+  "name": "More",
+  "tag": "span",
+  "parentId": "5a8654e9",
+  "children": [],
+  "text": "292 more ▼",
+  "styles": {
+    "color": "var(--color-yellow)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

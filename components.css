@@ -3241,6 +3241,56 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text-secondary);
 }
 
+.media-gallery-strip {
+  display: flex;
+  gap: var(--space-4);
+  overflow: hidden;
+}
+
+.trailer {
+  position: relative;
+  flex-shrink: 0;
+  width: 192px;
+  height: 108px;
+  background: linear-gradient(135deg,#3a7d2c,#7cc243);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.layer-8 {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+  font-size: var(--fs-16);
+}
+
+.screenshot-1 {
+  flex-shrink: 0;
+  width: 192px;
+  height: 108px;
+  background: linear-gradient(160deg,#6fb3e0,#3f8a3a);
+}
+
+.screenshot-2 {
+  flex-shrink: 0;
+  width: 192px;
+  height: 108px;
+  background: linear-gradient(160deg,#2b1d0e,#8a5a2b);
+}
+
+.screenshot-3 {
+  flex-shrink: 0;
+  width: 192px;
+  height: 108px;
+  background: linear-gradient(160deg,#1a2c4f,#5c7fb8);
+}
+
 .important-notice {
   border: 1px solid var(--color-yellow);
   background-color: var(--color-bg-section-alt);
@@ -3274,7 +3324,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.layer-8 {
+.layer-9 {
   width: 14px;
   height: 14px;
   border-radius: var(--radius-pill);
@@ -3387,7 +3437,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.layer-9 {
+.layer-10 {
   font-size: var(--fs-15);
   font-weight: 800;
   color: var(--color-yellow);
@@ -3420,6 +3470,64 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
   font-weight: 600;
   color: var(--color-text);
+}
+
+.reviews-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  background-color: var(--color-bg-tile);
+}
+
+.reviews-0 {
+  font-size: var(--fs-22);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.review-now {
+  padding: 0 var(--space-6);
+  height: 40px;
+}
+
+.rating-bars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4) var(--space-10);
+}
+
+.frame-25 {
+  height: 6px;
+  background-color: var(--color-border-muted);
+}
+
+.windows {
+  background-color: var(--color-yellow);
+  color: var(--color-text-dark);
+}
+
+.frame-26 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+}
+
+.minimum {
+  font-size: var(--fs-14);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.frame-27 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.english-german-french-span {
+  font-size: var(--fs-13);
+  color: var(--color-text-primary);
 }
 
 .pdp-right-sidebar {
@@ -3586,6 +3694,27 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   display: flex;
   flex-direction: column;
   gap: var(--space-2);
+}
+
+.looking-for-good-deals {
+  font-size: var(--fs-16);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.email-input {
+  height: 40px;
+  padding: 0 var(--space-6);
+  background-color: var(--color-bg-input);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-muted);
+  font-size: var(--fs-13);
+  display: flex;
+  align-items: center;
+}
+
+.subscribe-3 {
+  height: 40px;
 }
 
 .product-detail-mobile-390px {
@@ -3843,7 +3972,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   height: 42px;
 }
 
-.frame-25 {
+.frame-28 {
   width: 110px;
   height: 1px;
   background-color: var(--color-border-subtle);
@@ -3917,7 +4046,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   height: 34px;
 }
 
-.layer-10 {
+.layer-11 {
   width: 30px;
   height: 32px;
   background-color: transparent;
@@ -4027,7 +4156,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-weight: 800;
 }
 
-.frame-26 {
+.frame-29 {
   gap: var(--space-6);
   align-items: center;
 }
@@ -4290,7 +4419,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 1200px;
 }
 
-.layer-11 {
+.layer-12 {
   width: 48px;
   height: 48px;
   border-radius: var(--radius-pill);
@@ -4367,7 +4496,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: space-between;
 }
 
-.layer-12 {
+.layer-13 {
   font-family: var(--font-mono);
   font-size: var(--fs-16);
   font-weight: 800;
@@ -4386,10 +4515,6 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
   line-height: 20px;
   color: var(--color-text-secondary);
-}
-
-.go-to-my-library {
-  height: 40px;
 }
 
 .column-50 {
@@ -4455,7 +4580,45 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-direction: column;
 }
 
+.operating-system-filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
 .row-96 {
+  display: flex;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--color-border-muted);
+}
+
+.search-4 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 32px;
+  padding: 0 var(--space-4);
+  background-color: var(--color-bg-input);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.search-5 {
+  width: 14px;
+  height: 14px;
+  color: var(--color-text-secondary);
+}
+
+.regions-filter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+}
+
+.row-97 {
   display: flex;
   align-items: center;
   gap: var(--space-3);
@@ -4464,7 +4627,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.row-97 {
+.row-98 {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -4472,12 +4635,30 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   padding-top: var(--space-8);
 }
 
-.layer-13 {
+.layer-14 {
   width: 40px;
   height: 36px;
 }
 
-.row-98 {
+.ellipsis {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 36px;
+  font-weight: 800;
+}
+
+.related-links-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-8);
+  background-color: var(--color-bg-tile);
+  width: 1200px;
+}
+
+.row-99 {
   width: 350px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
@@ -4525,7 +4706,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   overflow: hidden;
 }
 
-.row-99 {
+.row-100 {
   display: flex;
   justify-content: flex-end;
   gap: var(--space-4);
@@ -4539,7 +4720,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   opacity: 0.45;
 }
 
-.frame-27 {
+.frame-30 {
   height: 120px;
   border: 1px solid var(--color-border-card);
   opacity: 0.35;
@@ -4588,7 +4769,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.frame-28 {
+.frame-31 {
   font-size: 56px;
   font-weight: 800;
   line-height: 64px;
@@ -4648,7 +4829,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-color: var(--color-border-subtle);
 }
 
-.frame-29 {
+.frame-32 {
   flex: 1;
   height: 1px;
   background-color: var(--color-border-subtle);
@@ -4768,11 +4949,11 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text-muted);
 }
 
-.frame-30 {
+.frame-33 {
   gap: var(--space-12);
 }
 
-.row-100 {
+.row-101 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -4803,7 +4984,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
 }
 
-.row-101 {
+.row-102 {
   background-color: var(--color-bg-tile);
   padding: var(--space-5) var(--space-10);
   box-shadow: var(--shadow-tile);
@@ -4844,7 +5025,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 1200px;
 }
 
-.row-102 {
+.row-103 {
   background-color: var(--color-bg-section-alt);
   border: 1px solid var(--color-border-subtle);
   padding: var(--space-10);
@@ -4890,7 +5071,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
 }
 
-.row-103 {
+.row-104 {
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
   padding: var(--space-6);
@@ -4997,7 +5178,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-10);
 }
 
-.row-104 {
+.row-105 {
   padding: var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5041,7 +5222,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   white-space: nowrap;
 }
 
-.row-105 {
+.row-106 {
   padding: var(--space-10) var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5057,7 +5238,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-106 {
+.row-107 {
   display: flex;
   align-items: center;
   gap: var(--space-8);
@@ -5070,7 +5251,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-107 {
+.row-108 {
   padding: var(--space-10) var(--space-12);
   display: flex;
   align-items: center;
@@ -5120,13 +5301,13 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-108 {
+.row-109 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
 }
 
-.frame-31 {
+.frame-34 {
   flex: 1;
   min-width: 220px;
 }
@@ -5151,7 +5332,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-weight: 600;
 }
 
-.row-109 {
+.row-110 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -5163,7 +5344,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-muted);
 }
 
-.layer-14 {
+.layer-15 {
   color: var(--color-portal-muted);
 }
 
@@ -5185,7 +5366,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-purple);
 }
 
-.row-110 {
+.row-111 {
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -5256,7 +5437,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-111 {
+.row-112 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -5277,7 +5458,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   text-decoration: none;
 }
 
-.row-112 {
+.row-113 {
   display: flex;
   justify-content: space-between;
   gap: var(--space-10);
@@ -5319,7 +5500,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   min-width: 120px;
 }
 
-.row-113 {
+.row-114 {
   display: flex;
   gap: var(--space-4);
   font-size: var(--fs-13);
@@ -5526,7 +5707,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-muted);
 }
 
-.row-114 {
+.row-115 {
   display: flex;
   align-items: flex-start;
   gap: var(--space-20);
@@ -5552,18 +5733,18 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-muted);
 }
 
-.layer-15 {
+.layer-16 {
   font-size: var(--fs-13);
   color: var(--color-portal-muted);
 }
 
-.row-115 {
+.row-116 {
   display: flex;
   gap: var(--space-20);
   flex-wrap: wrap;
 }
 
-.layer-16 {
+.layer-17 {
   font-size: var(--fs-13);
   color: var(--color-portal-muted);
   min-width: 220px;
@@ -5588,7 +5769,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.row-116 {
+.row-117 {
   display: flex;
   align-items: center;
   gap: var(--space-8);
@@ -5618,7 +5799,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   height: 44px;
 }
 
-.row-117 {
+.row-118 {
   padding: var(--space-8) var(--space-12);
   display: flex;
   align-items: center;
@@ -5757,7 +5938,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-10);
 }
 
-.frame-32 {
+.frame-35 {
   padding: var(--space-8) var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
 }
@@ -5769,7 +5950,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   letter-spacing: 0.3px;
 }
 
-.row-118 {
+.row-119 {
   padding: var(--space-10) var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5791,7 +5972,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.row-119 {
+.row-120 {
   padding: var(--space-10) var(--space-12);
   display: flex;
   align-items: center;
@@ -5806,14 +5987,14 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex: 1;
 }
 
-.row-120 {
+.row-121 {
   width: 100%;
   height: 8px;
   background-color: var(--color-portal-divider);
   display: flex;
 }
 
-.frame-33 {
+.frame-36 {
   width: 33%;
   height: 8px;
   background-color: var(--color-yellow);
@@ -5848,7 +6029,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-10);
 }
 
-.frame-34 {
+.frame-37 {
   padding: var(--space-10) var(--space-12);
 }
 
@@ -5938,14 +6119,14 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.row-121 {
+.row-122 {
   width: 100%;
   height: 7px;
   background-color: rgba(255,255,255,0.2);
   display: flex;
 }
 
-.frame-35 {
+.frame-38 {
   width: 33%;
   height: 7px;
   background-color: var(--color-yellow);
@@ -6038,7 +6219,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-6);
 }
 
-.row-122 {
+.row-123 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -6052,7 +6233,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-balance);
 }
 
-.row-123 {
+.row-124 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -6110,7 +6291,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-direction: column;
 }
 
-.row-124 {
+.row-125 {
   height: 60px;
   padding: 0 var(--space-10);
   display: flex;
@@ -6119,7 +6300,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
-.layer-17 {
+.layer-18 {
   width: 44px;
   height: 44px;
   background-color: transparent;
@@ -6132,7 +6313,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: center;
 }
 
-.row-125 {
+.row-126 {
   padding: var(--space-10);
   display: flex;
   align-items: center;
@@ -6222,7 +6403,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-weight: 600;
 }
 
-.row-126 {
+.row-127 {
   display: flex;
   align-items: center;
   width: 1200px;
@@ -6245,7 +6426,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-127 {
+.row-128 {
   height: 38px;
   background-color: var(--color-bg-primary);
   border: 1px solid var(--color-border-subtle);
@@ -6255,7 +6436,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: space-between;
 }
 
-.row-128 {
+.row-129 {
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -6294,11 +6475,11 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-direction: column;
 }
 
-.frame-36 {
+.frame-39 {
   gap: 20px;
 }
 
-.row-129 {
+.row-130 {
   display: flex;
   align-items: flex-start;
   gap: 24px;
@@ -6315,7 +6496,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-130 {
+.row-131 {
   height: 38px;
   background-color: var(--color-bg-primary);
   border: 1px solid rgba(255,255,255,0.28);
@@ -6342,7 +6523,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: 18px;
 }
 
-.row-131 {
+.row-132 {
   width: 66px;
   height: 86px;
   background-color: var(--color-bg-tile);
@@ -6389,7 +6570,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-4);
 }
 
-.row-132 {
+.row-133 {
   width: 350px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
@@ -6489,7 +6670,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   padding: var(--space-12);
 }
 
-.frame-37 {
+.frame-40 {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-pill);
@@ -6510,7 +6691,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.frame-38 {
+.frame-41 {
   width: 240px;
   height: 24px;
   background-color: var(--color-bg-tile);
@@ -6527,7 +6708,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-color: var(--color-border-subtle);
 }
 
-.row-133 {
+.row-134 {
   width: 100%;
   height: 252px;
   background-color: var(--color-bg-section-alt);
@@ -6537,33 +6718,33 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   padding: var(--space-6);
 }
 
-.frame-39 {
+.frame-42 {
   width: 100px;
   height: 14px;
   background-color: var(--color-bg-tile);
 }
 
-.frame-40 {
+.frame-43 {
   width: 100%;
   height: 14px;
   background-color: var(--color-bg-tile);
 }
 
-.frame-41 {
+.frame-44 {
   width: 72%;
   height: 14px;
   background-color: var(--color-bg-tile);
   animation-delay: 120ms;
 }
 
-.frame-42 {
+.frame-45 {
   width: 45%;
   height: 12px;
   background-color: var(--color-bg-section-alt);
   animation-delay: 240ms;
 }
 
-.frame-43 {
+.frame-46 {
   width: 58%;
   height: 24px;
   background-color: var(--color-bg-tile);
@@ -6600,13 +6781,13 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: center;
 }
 
-.frame-44 {
+.frame-47 {
   width: 180px;
   height: 20px;
   background-color: var(--color-bg-tile);
 }
 
-.row-134 {
+.row-135 {
   width: 100%;
   height: 108px;
   background-color: var(--color-bg-card);
@@ -6617,38 +6798,38 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   align-items: center;
 }
 
-.frame-45 {
+.frame-48 {
   width: 68px;
   height: 84px;
   background-color: var(--color-bg-tile);
   flex-shrink: 0;
 }
 
-.frame-46 {
+.frame-49 {
   width: 85%;
   height: 14px;
   background-color: var(--color-bg-tile);
 }
 
-.frame-47 {
+.frame-50 {
   width: 55%;
   height: 12px;
   background-color: var(--color-bg-section-alt);
 }
 
-.frame-48 {
+.frame-51 {
   width: 40%;
   height: 20px;
   background-color: var(--color-bg-tile);
 }
 
-.frame-49 {
+.frame-52 {
   width: 75%;
   height: 14px;
   background-color: var(--color-bg-tile);
 }
 
-.frame-50 {
+.frame-53 {
   width: 50%;
   height: 12px;
   background-color: var(--color-bg-section-alt);
@@ -6687,7 +6868,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-color: var(--color-danger);
 }
 
-.row-135 {
+.row-136 {
   width: 64px;
   height: 64px;
   background-color: var(--color-bg-section-alt);
@@ -6727,7 +6908,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   max-width: 420px;
 }
 
-.row-136 {
+.row-137 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -6754,7 +6935,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-wrap: wrap;
 }
 
-.row-137 {
+.row-138 {
   display: flex;
   align-items: center;
   gap: var(--space-6);
@@ -6783,7 +6964,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-danger-bright);
 }
 
-.row-138 {
+.row-139 {
   width: 100%;
   background-color: var(--color-portal-card);
   border: 1px solid var(--color-danger-dark);
@@ -6837,7 +7018,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: center;
 }
 
-.row-139 {
+.row-140 {
   width: 1200px;
   display: flex;
   align-items: center;
@@ -6886,7 +7067,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-6);
 }
 
-.row-140 {
+.row-141 {
   width: 88px;
   height: 88px;
   border-radius: var(--radius-pill);
@@ -6908,7 +7089,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   background-color: var(--color-bg-primary);
 }
 
-.row-141 {
+.row-142 {
   width: 1200px;
   display: flex;
   justify-content: space-between;
@@ -6927,7 +7108,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-5);
 }
 
-.row-142 {
+.row-143 {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-pill);
@@ -6949,7 +7130,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text-secondary);
 }
 
-.row-143 {
+.row-144 {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-pill);
@@ -6975,7 +7156,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   margin-bottom: var(--space-4);
 }
 
-.row-144 {
+.row-145 {
   height: 56px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-subtle);
@@ -6985,7 +7166,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: space-between;
 }
 
-.row-145 {
+.row-146 {
   width: 1200px;
   background-color: var(--color-bg-tile);
   padding: var(--space-16);
@@ -7231,4 +7412,31 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
     animation: none;
     transition: none;
   }
+}
+
+.eneba-card--store .eneba-card-actions {
+  position: static;
+  display: flex;
+  opacity: 1;
+  height: auto;
+  pointer-events: auto;
+  padding: 0 15px 14px 15px;
+  background-color: transparent;
+}
+
+.eneba-card--store:hover .eneba-card-body {
+  transform: none;
+}
+
+.eneba-card--store:hover .eneba-cashback-pill {
+  transform: none;
+}
+
+.eneba-card--store:hover .eneba-card-actions {
+  animation: none;
+  padding: 0 15px 14px 15px;
+}
+
+.eneba-card--store .eneba-btn-outline {
+  width: 100%;
 }

@@ -1,0 +1,17 @@
+{
+  "id": "bc3ec3ba",
+  "name": "Other",
+  "tag": "div",
+  "parentId": "5a8654e9",
+  "children": [
+    "aa13ed99",
+    "ee268719"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

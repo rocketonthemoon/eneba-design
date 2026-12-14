@@ -1,0 +1,17 @@
+{
+  "id": "c2bf58fd",
+  "name": "Windows",
+  "tag": "div",
+  "parentId": "5fccb385",
+  "children": [
+    "6995402b",
+    "27a43482"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

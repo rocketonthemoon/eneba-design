@@ -1,0 +1,24 @@
+{
+  "id": "0d24475a",
+  "name": "Options",
+  "tag": "div",
+  "parentId": "e31ec928",
+  "children": [
+    "c982a8e1",
+    "dbdda260",
+    "39757445",
+    "8864f0e1",
+    "2b23d525",
+    "9e6681dc",
+    "e280277e"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-4)",
+    "fontSize": "var(--fs-12)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

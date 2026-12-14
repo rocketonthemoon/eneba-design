@@ -1,0 +1,19 @@
+{
+  "id": "0cf0a89f",
+  "name": "Operating system Filter",
+  "tag": "div",
+  "parentId": "c1f62cb3",
+  "children": [
+    "b5e2013f",
+    "5fccb385"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

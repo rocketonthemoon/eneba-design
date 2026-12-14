@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "96c57d72",
   "children": [],
-  "text": "1. Install and launch the Steam desktop application, then sign into your account.",
+  "text": "1. Go to minecraft.net/redeem and sign in with your Microsoft account.",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k16",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-12)",
     "lineHeight": "18px",

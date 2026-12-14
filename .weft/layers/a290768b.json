@@ -1,0 +1,16 @@
+{
+  "id": "a290768b",
+  "name": "Windows",
+  "tag": "button",
+  "parentId": "5b2520c0",
+  "children": [],
+  "text": "Windows",
+  "classes": [
+    "eneba-chip-btn"
+  ],
+  "styles": {
+    "backgroundColor": "var(--color-yellow)",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {}
+}

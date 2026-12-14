@@ -1,0 +1,21 @@
+{
+  "id": "ce2670f8",
+  "name": "Trailer",
+  "tag": "div",
+  "parentId": "c3153c6e",
+  "children": [
+    "2926a062"
+  ],
+  "text": "",
+  "styles": {
+    "position": "relative",
+    "flexShrink": "0",
+    "width": "192px",
+    "height": "108px",
+    "background": "linear-gradient(135deg,#3a7d2c,#7cc243)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

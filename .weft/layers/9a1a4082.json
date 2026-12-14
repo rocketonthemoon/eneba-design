@@ -1,0 +1,13 @@
+{
+  "id": "9a1a4082",
+  "name": "Storage: 1 GB available space",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "Storage: 1 GB available space",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

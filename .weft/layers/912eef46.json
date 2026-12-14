@@ -1,0 +1,14 @@
+{
+  "id": "912eef46",
+  "name": "System requirements",
+  "tag": "span",
+  "parentId": "ebaf23c1",
+  "children": [],
+  "text": "System requirements",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "700",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

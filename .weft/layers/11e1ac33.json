@@ -1,0 +1,16 @@
+{
+  "id": "11e1ac33",
+  "name": "Cashback: €1.68",
+  "tag": "span",
+  "parentId": "0a4fde38",
+  "children": [],
+  "text": "Cashback: €1.68",
+  "classes": [
+    "eneba-card-cashback-text"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "cashback-amt",
+  "componentRootId": "5cb44d83",
+  "styles": {},
+  "attrs": {}
+}

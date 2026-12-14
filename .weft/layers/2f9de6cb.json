@@ -1,0 +1,17 @@
+{
+  "id": "2f9de6cb",
+  "name": "Steam",
+  "tag": "div",
+  "parentId": "5a8654e9",
+  "children": [
+    "91d9fcd7",
+    "dd1dbcfe"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

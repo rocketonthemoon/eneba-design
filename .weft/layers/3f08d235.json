@@ -1,0 +1,18 @@
+{
+  "id": "3f08d235",
+  "name": "Become affiliate",
+  "tag": "a",
+  "parentId": "e5de816e",
+  "children": [],
+  "text": "Become affiliate",
+  "classes": [
+    "eneba-footer-link"
+  ],
+  "componentId": "eneba-footer-full",
+  "componentKey": "k27",
+  "componentRootId": "8878a03e",
+  "styles": {},
+  "attrs": {
+    "href": "#"
+  }
+}

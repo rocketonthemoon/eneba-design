@@ -1,0 +1,20 @@
+{
+  "id": "f3710c19",
+  "name": "Platforms Filter",
+  "tag": "div",
+  "parentId": "c1f62cb3",
+  "children": [
+    "1b689df4",
+    "57521c73",
+    "5a8654e9"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

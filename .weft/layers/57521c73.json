@@ -1,0 +1,20 @@
+{
+  "id": "57521c73",
+  "name": "Search",
+  "tag": "div",
+  "parentId": "f3710c19",
+  "children": [
+    "5db01a54"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "flex-end",
+    "height": "32px",
+    "padding": "0 var(--space-4)",
+    "backgroundColor": "var(--color-bg-input)",
+    "border": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

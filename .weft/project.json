@@ -14,7 +14,7 @@
     "84dac2be",
     "e2b2d3fe"
   ],
-  "rootId": "84dac2be",
+  "rootId": "14f53dfd",
   "rootCss": {
     "rules": [
       {
@@ -1220,6 +1220,43 @@
           "animation": "none",
           "transition": "none"
         }
+      },
+      {
+        "selector": ".eneba-card--store .eneba-card-actions",
+        "styles": {
+          "position": "static",
+          "display": "flex",
+          "opacity": "1",
+          "height": "auto",
+          "pointerEvents": "auto",
+          "padding": "0 15px 14px 15px",
+          "backgroundColor": "transparent"
+        }
+      },
+      {
+        "selector": ".eneba-card--store:hover .eneba-card-body",
+        "styles": {
+          "transform": "none"
+        }
+      },
+      {
+        "selector": ".eneba-card--store:hover .eneba-cashback-pill",
+        "styles": {
+          "transform": "none"
+        }
+      },
+      {
+        "selector": ".eneba-card--store:hover .eneba-card-actions",
+        "styles": {
+          "animation": "none",
+          "padding": "0 15px 14px 15px"
+        }
+      },
+      {
+        "selector": ".eneba-card--store .eneba-btn-outline",
+        "styles": {
+          "width": "100%"
+        }
       }
     ],
     "vars": {
@@ -1312,7 +1349,8 @@
       "--dur-spin": "900ms",
       "--dur-pulse": "1600ms",
       "--ease-eneba": "cubic-bezier(0.22, 1, 0.36, 1)",
-      "--ease-pop": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+      "--ease-pop": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "--color-text-primary": "var(--color-text)"
     }
   },
   "icons": {

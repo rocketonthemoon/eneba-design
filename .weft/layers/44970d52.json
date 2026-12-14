@@ -1,0 +1,17 @@
+{
+  "id": "44970d52",
+  "name": "Linux",
+  "tag": "div",
+  "parentId": "5fccb385",
+  "children": [
+    "07b29f8a",
+    "e526e31d"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "b9d540e0",
+  "name": "Related Links Box",
+  "tag": "div",
+  "parentId": "fdf73fa1",
+  "children": [
+    "e85c5824",
+    "64433cf9"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "padding": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

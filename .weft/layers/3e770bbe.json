@@ -1,0 +1,13 @@
+{
+  "id": "3e770bbe",
+  "name": "Story",
+  "tag": "span",
+  "parentId": "012d734b",
+  "children": [],
+  "text": "Story",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

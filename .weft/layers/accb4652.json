@@ -1,0 +1,13 @@
+{
+  "id": "accb4652",
+  "name": "Processor: Intel Core i3-3210…",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "Processor: Intel Core i3-3210 / AMD A8-7600",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

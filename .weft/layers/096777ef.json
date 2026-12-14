@@ -1,0 +1,17 @@
+{
+  "id": "096777ef",
+  "name": "Global",
+  "tag": "div",
+  "parentId": "9f4fe64e",
+  "children": [
+    "b61bad5a",
+    "5e555401"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,31 @@
+{
+  "id": "64433cf9",
+  "name": "Tags",
+  "tag": "div",
+  "parentId": "b9d540e0",
+  "children": [
+    "8e739bc9",
+    "a4fe306b",
+    "2fffcc61",
+    "893ec6c0",
+    "215d9572",
+    "86e66cb7",
+    "c1139f3a",
+    "19c6fdb9",
+    "2e00aa45",
+    "222b81b3",
+    "c5738167",
+    "d796911e",
+    "ea6a22e6",
+    "f69dc78d",
+    "40eddc9c",
+    "b11c8783"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexWrap": "wrap",
+    "gap": "var(--space-3)"
+  },
+  "attrs": {}
+}

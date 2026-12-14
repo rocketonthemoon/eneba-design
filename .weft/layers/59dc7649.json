@@ -8,7 +8,8 @@
   ],
   "text": "",
   "classes": [
-    "eneba-section"
+    "eneba-section",
+    "eneba-section--alt"
   ],
   "styles": {},
   "attrs": {}

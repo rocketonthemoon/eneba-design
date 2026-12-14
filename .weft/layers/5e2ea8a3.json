@@ -1,0 +1,13 @@
+{
+  "id": "5e2ea8a3",
+  "name": "Processor: Intel Core i5-4690…",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "Processor: Intel Core i5-4690 / AMD A10-7800",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

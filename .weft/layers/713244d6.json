@@ -1,13 +1,17 @@
 {
   "id": "713244d6",
-  "name": "Day 10",
+  "name": "Day 14",
   "tag": "span",
   "parentId": "8663bc9f",
   "children": [],
-  "text": "Day 10",
+  "text": "Day 14",
   "componentId": "eneba-header",
   "componentKey": "k57",
   "componentRootId": "51e645ee",
+  "componentOverrides": {
+    "text": true,
+    "name": true
+  },
   "styles": {},
   "attrs": {}
 }

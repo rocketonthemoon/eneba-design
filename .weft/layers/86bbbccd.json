@@ -1,0 +1,16 @@
+{
+  "id": "86bbbccd",
+  "name": "Review now",
+  "tag": "button",
+  "parentId": "d25a50af",
+  "children": [],
+  "text": "Review now",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "padding": "0 var(--space-6)",
+    "height": "40px"
+  },
+  "attrs": {}
+}

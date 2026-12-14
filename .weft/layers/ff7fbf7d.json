@@ -1,0 +1,21 @@
+{
+  "id": "ff7fbf7d",
+  "name": "trustpilot-star",
+  "tag": "svg",
+  "parentId": "c4248472",
+  "children": [
+    "d4815fb8"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k49",
+  "componentRootId": "8878a03e",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-trustpilot)"
+  },
+  "attrs": {
+    "viewBox": "0 0 24 24"
+  }
+}

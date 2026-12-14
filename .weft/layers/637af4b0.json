@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "24b910ea",
   "children": [],
-  "text": "September 10, 2013",
+  "text": "June 7, 2022",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k23",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "600",

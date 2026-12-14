@@ -1,0 +1,13 @@
+{
+  "id": "2fda16ab",
+  "name": "OS: Windows 10 (64-bit)",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "OS: Windows 10 (64-bit)",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

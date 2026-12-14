@@ -1,0 +1,17 @@
+{
+  "id": "d25a50af",
+  "name": "Reviews Header",
+  "tag": "div",
+  "parentId": "95dc4a2e",
+  "children": [
+    "72e8c990",
+    "86bbbccd"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

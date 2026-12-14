@@ -1,0 +1,17 @@
+{
+  "id": "5ce60e59",
+  "name": "iOS",
+  "tag": "div",
+  "parentId": "5fccb385",
+  "children": [
+    "2be8672a",
+    "b119ba58"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

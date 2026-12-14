@@ -1,0 +1,13 @@
+{
+  "id": "a9ec3c7c",
+  "name": "No reviews yet. Be the first …",
+  "tag": "span",
+  "parentId": "95dc4a2e",
+  "children": [],
+  "text": "No reviews yet. Be the first to share your thoughts about this game.",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

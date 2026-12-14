@@ -1,0 +1,26 @@
+{
+  "id": "ffa0185e",
+  "name": "Footer Columns",
+  "tag": "div",
+  "parentId": "42fbc2ad",
+  "children": [
+    "c4ce64bd",
+    "42c6c91c",
+    "022e2c41",
+    "e5de816e",
+    "f01ab13d",
+    "62ff1e44",
+    "f929eebd"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k2",
+  "componentRootId": "8878a03e",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "gap": "var(--space-10)",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

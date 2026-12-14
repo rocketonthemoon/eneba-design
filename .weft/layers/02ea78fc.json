@@ -1,0 +1,16 @@
+{
+  "id": "02ea78fc",
+  "name": "Windows Store",
+  "tag": "span",
+  "parentId": "faf6fe01",
+  "children": [],
+  "text": "Xbox Live",
+  "componentId": "eneba-product-card",
+  "componentKey": "platform-name",
+  "componentRootId": "f21108c5",
+  "componentOverrides": {
+    "text": true
+  },
+  "styles": {},
+  "attrs": {}
+}

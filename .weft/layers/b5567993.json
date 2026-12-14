@@ -1,0 +1,24 @@
+{
+  "id": "b5567993",
+  "name": "info-circle",
+  "tag": "svg",
+  "parentId": "e452fba6",
+  "children": [
+    "3b12f93b",
+    "d7723c46"
+  ],
+  "text": "",
+  "componentId": "eneba-product-card",
+  "componentKey": "k12",
+  "componentRootId": "f21108c5",
+  "styles": {
+    "width": "13px",
+    "height": "13px",
+    "color": "var(--color-text-muted)",
+    "flexShrink": "0"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

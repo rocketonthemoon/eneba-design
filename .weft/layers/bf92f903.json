@@ -1,0 +1,14 @@
+{
+  "id": "bf92f903",
+  "name": "Recommended",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "Recommended",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "700",
+    "color": "var(--color-text-primary)"
+  },
+  "attrs": {}
+}

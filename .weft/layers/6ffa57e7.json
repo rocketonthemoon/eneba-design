@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "b8774db7",
   "children": [],
-  "text": "Valve Corporation",
+  "text": "Mojang Studios",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k29",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "600",

@@ -1,0 +1,13 @@
+{
+  "id": "8deffb73",
+  "name": "Memory: 8 GB RAM",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "Memory: 8 GB RAM",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

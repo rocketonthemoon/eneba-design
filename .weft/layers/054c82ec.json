@@ -1,0 +1,14 @@
+{
+  "id": "054c82ec",
+  "name": "Other details",
+  "tag": "span",
+  "parentId": "41554985",
+  "children": [],
+  "text": "Other details",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "700",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

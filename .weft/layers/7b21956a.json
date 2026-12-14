@@ -1,0 +1,15 @@
+{
+  "id": "7b21956a",
+  "name": "Row",
+  "tag": "span",
+  "parentId": "b3ca708f",
+  "children": [],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "width": "16px",
+    "height": "16px",
+    "border": "1px solid var(--color-border-muted)"
+  },
+  "attrs": {}
+}

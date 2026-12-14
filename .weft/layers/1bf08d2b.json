@@ -1,0 +1,17 @@
+{
+  "id": "1bf08d2b",
+  "name": "Lithuania",
+  "tag": "div",
+  "parentId": "9f4fe64e",
+  "children": [
+    "e9f9d1a5",
+    "763070e2"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

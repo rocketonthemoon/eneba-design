@@ -1,0 +1,22 @@
+{
+  "id": "02fa1bd1",
+  "name": "Upcoming Games Row",
+  "tag": "div",
+  "parentId": "c1378245",
+  "children": [
+    "5cb44d83",
+    "f213e9c6",
+    "dde9cb41",
+    "b4e686d3",
+    "f21108c5",
+    "cc016c37"
+  ],
+  "text": " ",
+  "styles": {
+    "display": "flex",
+    "gap": "14px",
+    "overflow": "hidden",
+    "width": "1200px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "e368edee",
+  "name": "Mac",
+  "tag": "div",
+  "parentId": "5fccb385",
+  "children": [
+    "5a4423f2",
+    "691890d2"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

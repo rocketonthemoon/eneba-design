@@ -1,0 +1,17 @@
+{
+  "id": "2b23d525",
+  "name": "Strategy",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "f2078a4a",
+    "a0f75ce9"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

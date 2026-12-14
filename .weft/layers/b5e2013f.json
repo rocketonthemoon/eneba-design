@@ -1,0 +1,18 @@
+{
+  "id": "b5e2013f",
+  "name": "Heading",
+  "tag": "div",
+  "parentId": "0cf0a89f",
+  "children": [
+    "c7e7645e",
+    "cdcf2c45"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

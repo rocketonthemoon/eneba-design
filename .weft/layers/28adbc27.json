@@ -1,0 +1,13 @@
+{
+  "id": "28adbc27",
+  "name": "Soundtrack",
+  "tag": "span",
+  "parentId": "d84c4e41",
+  "children": [],
+  "text": "Soundtrack",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

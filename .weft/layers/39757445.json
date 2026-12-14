@@ -1,0 +1,17 @@
+{
+  "id": "39757445",
+  "name": "Simulation",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "02810305",
+    "e2825819"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

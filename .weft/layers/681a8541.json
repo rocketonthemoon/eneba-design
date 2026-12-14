@@ -1,0 +1,13 @@
+{
+  "id": "681a8541",
+  "name": "Memory: 4 GB RAM",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "Memory: 4 GB RAM",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

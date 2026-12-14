@@ -1,0 +1,14 @@
+{
+  "id": "e17c578e",
+  "name": "Minimum",
+  "tag": "span",
+  "parentId": "f61f44a9",
+  "children": [],
+  "text": "Minimum",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "fontWeight": "700",
+    "color": "var(--color-text-primary)"
+  },
+  "attrs": {}
+}

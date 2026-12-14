@@ -1,0 +1,17 @@
+{
+  "id": "9e6681dc",
+  "name": "RPG",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "faeaf88a",
+    "d9086f19"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

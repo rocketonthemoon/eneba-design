@@ -1,0 +1,13 @@
+{
+  "id": "7a4ffcc6",
+  "name": "Microsoft account",
+  "tag": "span",
+  "parentId": "fd9a84de",
+  "children": [],
+  "text": "Microsoft account",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-primary)"
+  },
+  "attrs": {}
+}

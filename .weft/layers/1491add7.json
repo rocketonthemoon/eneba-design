@@ -1,0 +1,13 @@
+{
+  "id": "1491add7",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "d84c4e41",
+  "children": [],
+  "text": "",
+  "styles": {
+    "height": "6px",
+    "backgroundColor": "var(--color-border-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "cc016c37",
+  "name": "GTA V Rockstar Card",
+  "tag": "div",
+  "parentId": "02fa1bd1",
+  "children": [
+    "4d2786da",
+    "3a68e4ae",
+    "2163ca94"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}

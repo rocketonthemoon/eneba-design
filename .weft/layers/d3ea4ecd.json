@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "96c57d72",
   "children": [],
-  "text": "2. Click your profile name in the top-right corner and select View my wallet.",
+  "text": "2. Enter the 25-character code you received from Eneba.",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k17",
   "componentRootId": "4a7b019e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-12)",
     "lineHeight": "18px",

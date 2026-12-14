@@ -1,0 +1,18 @@
+{
+  "id": "1b689df4",
+  "name": "Heading",
+  "tag": "div",
+  "parentId": "f3710c19",
+  "children": [
+    "4648df44",
+    "abf04750"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

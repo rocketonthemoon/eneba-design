@@ -1,0 +1,17 @@
+{
+  "id": "dbdda260",
+  "name": "Adventure",
+  "tag": "div",
+  "parentId": "0d24475a",
+  "children": [
+    "21ba2e51",
+    "4eb1ab45"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

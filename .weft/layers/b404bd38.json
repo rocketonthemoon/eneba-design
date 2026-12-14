@@ -1,0 +1,22 @@
+{
+  "id": "b404bd38",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "93b468b8",
+  "children": [
+    "23824382",
+    "6c3152ca",
+    "5756e25b"
+  ],
+  "text": "",
+  "componentId": "eneba-footer-full",
+  "componentKey": "k42",
+  "componentRootId": "8878a03e",
+  "styles": {
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "lineHeight": "13px"
+  },
+  "attrs": {}
+}

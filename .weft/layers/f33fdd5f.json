@@ -1,0 +1,13 @@
+{
+  "id": "f33fdd5f",
+  "name": "Storage: 4 GB available space…",
+  "tag": "span",
+  "parentId": "045e9b4b",
+  "children": [],
+  "text": "Storage: 4 GB available space (SSD)",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

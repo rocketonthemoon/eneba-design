@@ -1,0 +1,17 @@
+{
+  "id": "e741ec88",
+  "name": "PSN",
+  "tag": "div",
+  "parentId": "5a8654e9",
+  "children": [
+    "c0b1a9f8",
+    "1bff71f6"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "justifyContent": "space-between",
+    "alignItems": "center"
+  },
+  "attrs": {}
+}

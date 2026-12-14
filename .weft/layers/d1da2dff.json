@@ -1,0 +1,15 @@
+{
+  "id": "d1da2dff",
+  "name": "Subscribe",
+  "tag": "button",
+  "parentId": "b776379c",
+  "children": [],
+  "text": "Subscribe",
+  "classes": [
+    "eneba-btn-primary"
+  ],
+  "styles": {
+    "height": "40px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "f213e9c6",
+  "name": "GTA V Enhanced Card",
+  "tag": "div",
+  "parentId": "02fa1bd1",
+  "children": [
+    "82eff41b",
+    "bef2a821",
+    "42650b6f"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card",
+    "eneba-card--cashback"
+  ],
+  "componentId": "eneba-product-card",
+  "componentKey": "root",
+  "componentOverrides": {
+    "name": true
+  },
+  "styles": {},
+  "attrs": {}
+}
