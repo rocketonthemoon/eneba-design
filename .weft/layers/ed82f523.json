@@ -1,0 +1,18 @@
+{
+  "id": "ed82f523",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "46d128db",
+  "children": [
+    "66fdfdd4"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-card-platform"
+  ],
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k3",
+  "componentRootId": "eb263a4b",
+  "styles": {},
+  "attrs": {}
+}

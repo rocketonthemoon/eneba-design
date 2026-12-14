@@ -1,0 +1,18 @@
+{
+  "id": "0313acc3",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "d2b117f6",
+  "children": [
+    "accb76ff",
+    "2cef9f25",
+    "c131bbe1"
+  ],
+  "text": "",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "lineHeight": "24px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

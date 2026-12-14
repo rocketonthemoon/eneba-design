@@ -1,0 +1,16 @@
+{
+  "id": "c7c934fd",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "5fbaa0d5",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "280px",
+    "height": "120px",
+    "background": "linear-gradient(180deg,#8b6be8,#5f3fc4)",
+    "borderRadius": "var(--radius-md) var(--radius-md) 0 0",
+    "border": "4px solid #3d2690"
+  },
+  "attrs": {}
+}

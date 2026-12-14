@@ -1,0 +1,19 @@
+{
+  "id": "8150b4d8",
+  "name": "Mobile Categories",
+  "tag": "section",
+  "parentId": "5df49243",
+  "children": [
+    "69438304",
+    "31c4d536",
+    "ec4cc536"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "padding": "var(--space-20) var(--space-10)"
+  },
+  "attrs": {}
+}

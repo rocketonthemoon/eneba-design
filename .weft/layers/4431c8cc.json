@@ -1,0 +1,14 @@
+{
+  "id": "4431c8cc",
+  "name": "Achievements",
+  "tag": "span",
+  "parentId": "8f33a15d",
+  "children": [],
+  "text": "Achievements",
+  "styles": {
+    "fontSize": "52px",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

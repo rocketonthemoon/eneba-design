@@ -1,0 +1,14 @@
+{
+  "id": "e5e9ea8e",
+  "name": "Looking for good deals?",
+  "tag": "span",
+  "parentId": "1becaff2",
+  "children": [],
+  "text": "Looking for good deals?",
+  "styles": {
+    "fontSize": "var(--fs-15)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "c28f66cc",
+  "name": "🎖",
+  "tag": "div",
+  "parentId": "0d1f6436",
+  "children": [],
+  "text": "🎖",
+  "styles": {
+    "width": "100px",
+    "height": "100px",
+    "borderRadius": "var(--radius-pill)",
+    "backgroundColor": "var(--color-bg-card)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "40px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

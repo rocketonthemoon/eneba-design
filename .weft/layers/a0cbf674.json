@@ -1,0 +1,16 @@
+{
+  "id": "a0cbf674",
+  "name": "+1500",
+  "tag": "span",
+  "parentId": "5fbaa0d5",
+  "children": [],
+  "text": "+1500",
+  "styles": {
+    "position": "absolute",
+    "top": "84px",
+    "fontSize": "var(--fs-22)",
+    "fontStyle": "italic",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "b36ef036",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "c95b07d4",
+  "children": [
+    "a563e145",
+    "110a56e6"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k6",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-2)"
+  },
+  "attrs": {}
+}

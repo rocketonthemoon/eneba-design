@@ -1,0 +1,24 @@
+{
+  "id": "d2a8a928",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "7430d69a",
+  "children": [
+    "de5c61be",
+    "4ad5e927",
+    "6b86e704"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k21",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

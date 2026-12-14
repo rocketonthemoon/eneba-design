@@ -1,0 +1,13 @@
+{
+  "id": "4a7f18df",
+  "name": "Start collecting Enebium now!",
+  "tag": "span",
+  "parentId": "6bdceebf",
+  "children": [],
+  "text": "Start collecting Enebium now!",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

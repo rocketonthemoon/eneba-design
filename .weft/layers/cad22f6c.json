@@ -1,0 +1,17 @@
+{
+  "id": "cad22f6c",
+  "name": "+100",
+  "tag": "span",
+  "parentId": "4300a8a4",
+  "children": [],
+  "text": "+100",
+  "styles": {
+    "position": "absolute",
+    "left": "650px",
+    "top": "105px",
+    "fontSize": "var(--fs-13)",
+    "fontStyle": "italic",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

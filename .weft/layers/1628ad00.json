@@ -1,0 +1,21 @@
+{
+  "id": "1628ad00",
+  "name": "Enebium Perks \u0026 Games",
+  "tag": "section",
+  "parentId": "687c70e6",
+  "children": [
+    "cb8cc4b8",
+    "61a0fb20",
+    "0a5db787",
+    "913ef413"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-bg-primary)"
+  },
+  "attrs": {}
+}

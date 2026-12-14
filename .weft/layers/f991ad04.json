@@ -14,7 +14,9 @@
     "eneba-featured-box"
   ],
   "styles": {
-    "width": "350px"
+    "width": "390px",
+    "marginLeft": "-20px",
+    "marginRight": "-20px"
   },
   "attrs": {}
 }

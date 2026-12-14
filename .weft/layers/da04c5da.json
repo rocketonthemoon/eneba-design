@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "42df6b12",
   "children": [],
-  "text": "Approximate balance calculated using the latest exchange rate.",
+  "text": "Total amount from all balances estimated based on the most recent conversion rate.",
   "componentId": "eneba-portal-balance-card",
   "componentKey": "k4",
   "componentRootId": "205a550e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-12)",
     "lineHeight": "17px",

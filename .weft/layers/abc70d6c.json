@@ -1,0 +1,20 @@
+{
+  "id": "abc70d6c",
+  "name": "Frame",
+  "tag": "span",
+  "parentId": "913ef413",
+  "children": [
+    "1cbed913",
+    "1b140489",
+    "52b90792"
+  ],
+  "text": "",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "lineHeight": "28px",
+    "color": "var(--color-text-secondary)",
+    "textAlign": "center",
+    "width": "620px"
+  },
+  "attrs": {}
+}

@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "7ccb26da",
   "children": [],
-  "text": "Can be spent on the Eneba marketplace when transferred to top-up balance.",
+  "text": "Available to spend on Eneba if it’s transferred to Gift Card Balance.",
   "componentId": "eneba-portal-balance-card",
   "componentKey": "k16",
   "componentRootId": "ef239285",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-12)",
     "color": "var(--color-portal-muted)"

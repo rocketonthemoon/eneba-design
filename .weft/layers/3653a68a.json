@@ -1,0 +1,20 @@
+{
+  "id": "3653a68a",
+  "name": "Hero Copy",
+  "tag": "div",
+  "parentId": "ae7a32f9",
+  "children": [
+    "43dd004d",
+    "67094e12",
+    "bcde52c1",
+    "ccea9d3a"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "width": "480px"
+  },
+  "attrs": {}
+}

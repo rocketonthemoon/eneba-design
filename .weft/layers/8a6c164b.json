@@ -1,0 +1,14 @@
+{
+  "id": "8a6c164b",
+  "name": "Soon you're gonna have a chan…",
+  "tag": "span",
+  "parentId": "b1ff1b65",
+  "children": [],
+  "text": "Soon you're gonna have a chance to spend earned Enebium on Eneba Games",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "color": "var(--color-text-muted)",
+    "width": "560px"
+  },
+  "attrs": {}
+}

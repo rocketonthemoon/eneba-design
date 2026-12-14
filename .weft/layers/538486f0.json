@@ -1,0 +1,15 @@
+{
+  "id": "538486f0",
+  "name": "Recommended for you",
+  "tag": "h2",
+  "parentId": "d02a52fe",
+  "children": [],
+  "text": "Top games",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "800",
+    "lineHeight": "26px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

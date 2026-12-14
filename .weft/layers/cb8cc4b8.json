@@ -1,0 +1,18 @@
+{
+  "id": "cb8cc4b8",
+  "name": "Perks Row",
+  "tag": "div",
+  "parentId": "1628ad00",
+  "children": [
+    "c730dcf0"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "justifyContent": "center",
+    "padding": "50px 0"
+  },
+  "attrs": {}
+}

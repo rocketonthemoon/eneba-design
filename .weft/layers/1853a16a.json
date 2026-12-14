@@ -1,0 +1,22 @@
+{
+  "id": "1853a16a",
+  "name": "Row",
+  "tag": "div",
+  "parentId": "23dbc211",
+  "children": [
+    "402b9930"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k16",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "width": "24px",
+    "height": "24px",
+    "backgroundColor": "var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

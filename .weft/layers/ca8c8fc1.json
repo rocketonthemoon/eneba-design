@@ -1,0 +1,15 @@
+{
+  "id": "ca8c8fc1",
+  "name": "Collect Enebium",
+  "tag": "span",
+  "parentId": "d2b117f6",
+  "children": [],
+  "text": "Collect Enebium",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "marginTop": "var(--space-10)"
+  },
+  "attrs": {}
+}

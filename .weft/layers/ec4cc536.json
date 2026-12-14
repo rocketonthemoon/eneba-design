@@ -1,0 +1,17 @@
+{
+  "id": "ec4cc536",
+  "name": "Load more",
+  "tag": "a",
+  "parentId": "8150b4d8",
+  "children": [],
+  "text": "Load more",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "194px",
+    "height": "35px",
+    "alignSelf": "center"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "d1f000ad",
+  "name": "Earn Enebium Panel",
+  "tag": "div",
+  "parentId": "61a0fb20",
+  "children": [
+    "6bdceebf",
+    "f3680c54"
+  ],
+  "text": "",
+  "styles": {
+    "height": "427px",
+    "backgroundColor": "var(--color-bg-card)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "padding": "0 100px",
+    "overflow": "hidden"
+  },
+  "attrs": {}
+}

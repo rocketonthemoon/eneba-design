@@ -1,0 +1,15 @@
+{
+  "id": "55918cca",
+  "name": "Screenshot",
+  "tag": "div",
+  "parentId": "81b16f63",
+  "children": [],
+  "text": "",
+  "styles": {
+    "flexShrink": "0",
+    "width": "178px",
+    "height": "100px",
+    "background": "linear-gradient(160deg,#6fb3e0,#3f8a3a)"
+  },
+  "attrs": {}
+}

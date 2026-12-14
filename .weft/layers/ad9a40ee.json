@@ -1,0 +1,22 @@
+{
+  "id": "ad9a40ee",
+  "name": "heart",
+  "tag": "svg",
+  "parentId": "23dbc211",
+  "children": [
+    "b6a7601a"
+  ],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k14",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "width": "18px",
+    "height": "18px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

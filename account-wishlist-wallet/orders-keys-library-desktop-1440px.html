@@ -59,7 +59,7 @@
           <svg class="image-13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#icon-1"/></svg>
         </a>
         <div class="column-66">
-          <a class="eneba-portal-subnav-item eneba-portal-subnav-item--active" href="#overview">Account overview</a>
+          <a class="eneba-portal-subnav-item eneba-portal-subnav-item--active" href="#overview">Wallet overview</a>
           <a class="eneba-portal-subnav-item" href="#transactions">Transactions</a>
           <a class="eneba-portal-subnav-item" href="#cashback">Cashback</a>
           <a class="eneba-portal-subnav-item" href="#bonus">Bonus</a>
@@ -90,7 +90,7 @@
             <svg class="menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
               <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path>
             </svg>
-            <span>Support tickets</span>
+            <span>Tickets</span>
           </div>
         </a>
         <a class="eneba-portal-nav-item" href="#settings">
@@ -109,25 +109,44 @@
       <main class="settings-content-area">
         <h1 class="eneba-portal-h1">ORDERS</h1>
         <div class="row-18">
-          <div class="eneba-portal-field search-by-order-id">Search by Order ID</div>
-          <span class="clear-filters">Clear filters</span>
+          <div class="eneba-portal-field search-by-order-id">Search by order ID</div>
+          <span class="clear-filters">Reset filters</span>
         </div>
-        <div class="eneba-portal-card order-sample-card">
-          <div class="row-122">
-            <span class="more-convenient-with-the-app">Order #EN-894210 · Dec 10, 2026</span>
-            <span class="completed-16-81">Completed · €16.81</span>
+        <div class="orders-table">
+          <div class="table-head">
+            <span>DATE</span>
+            <span>STATUS</span>
+            <span>ORDER TITLE</span>
+            <span>ORDER ID</span>
+            <span>PAYMENT METHOD</span>
+            <span class="total-amount">TOTAL AMOUNT</span>
+            <span></span>
           </div>
-          <div class="row-123">
-            <span class="minecraft-java-bedrock-edi-6">Minecraft: Java &amp; Bedrock Edition (PC) Official Key GLOBAL</span>
-            <button class="eneba-portal-btn-purple view-key" type="button">View key</button>
+          <div class="order-row-1">
+            <span>12/10/2026, 2:14 PM</span>
+            <span class="order-fulfilled">ORDER FULFILLED</span>
+            <span>Minecraft: Java &amp; Bedrock Edition (PC)</span>
+            <span>o-en894210</span>
+            <span>Eneba Wallet</span>
+            <span class="layer-15-27-4">€15.27</span>
+            <span class="details">Details</span>
+          </div>
+          <div class="order-row-1">
+            <span>12/02/2026, 9:41 AM</span>
+            <span class="order-fulfilled">ORDER FULFILLED</span>
+            <span>Steam Wallet Gift Card 20 EUR</span>
+            <span>o-en881903</span>
+            <span>Visa</span>
+            <span class="layer-15-27-4">€20.90</span>
+            <span class="details">Details</span>
           </div>
         </div>
-        <h2 class="eneba-portal-h1 cashback-2">MY GAMES (KEYS LIBRARY)</h2>
-        <div class="eneba-portal-field search-by-order-id">Search by title / Order ID</div>
+        <h2 class="eneba-portal-h1 cashback-2">MY LIBRARY</h2>
+        <div class="eneba-portal-field search-by-order-id">Search by product name / order id</div>
         <div class="eneba-portal-card key-item-card">
           <div class="column-7">
             <span class="facebook">Minecraft: Java &amp; Bedrock Edition (PC)</span>
-            <span class="layer-5">Windows Store · GLOBAL · Code: MC7K9-P2W4X-8QRTN-4F92J</span>
+            <span class="layer-6">Windows Store · GLOBAL · Code: MC7K9-P2W4X-8QRTN-4F92J</span>
           </div>
           <button class="eneba-btn-primary copy-key-2" type="button">Copy key</button>
         </div>
@@ -137,13 +156,13 @@
             <line x1="12" y1="8" x2="12" y2="12"></line>
             <line x1="12" y1="16" x2="12.01" y2="16"></line>
           </svg>
-          <span>Empty filter fallback: Nothing found</span>
+          <span>No results found</span>
         </div>
       </main>
       <div class="mobile-full-footer">
         <footer class="eneba-portal-footer">
           <div class="column-59">
-            <span class="more-convenient-with-the-app">More convenient with the app!</span>
+            <span class="more-convenient-with-the-app">For the best experience, download the Eneba App</span>
             <div class="row-111">
               <a class="get-it-on-google-play" href="#google-play">GET IT ON Google Play</a>
               <a class="get-it-on-google-play" href="#app-store">Download on the App Store</a>
@@ -152,35 +171,35 @@
           <div class="row-112">
             <div class="column-60">
               <span class="about-eneba-2">About Eneba</span>
-              <span class="layer-5">About ENEBA</span>
-              <span class="layer-5">Contact us</span>
-              <span class="layer-5">Careers</span>
-              <span class="layer-5">Engineering</span>
+              <span class="layer-6">About ENEBA</span>
+              <span class="layer-6">Contact us</span>
+              <span class="layer-6">Careers</span>
+              <span class="layer-6">Engineering</span>
             </div>
             <div class="column-61">
               <span class="about-eneba-2">Buy</span>
-              <span class="layer-5">How to buy</span>
-              <span class="layer-5">Collections</span>
-              <span class="layer-5">Discounts</span>
+              <span class="layer-6">How to buy</span>
+              <span class="layer-6">Collections</span>
+              <span class="layer-6">Discounts</span>
             </div>
             <div class="column-60">
               <span class="about-eneba-2">Help</span>
-              <span class="layer-5">FAQ</span>
-              <span class="layer-5">How to activate game</span>
-              <span class="layer-5">Create a ticket</span>
-              <span class="layer-5">Return policy</span>
+              <span class="layer-6">FAQ</span>
+              <span class="layer-6">How to activate game</span>
+              <span class="layer-6">Create a ticket</span>
+              <span class="layer-6">Return policy</span>
             </div>
             <div class="column-60">
               <span class="about-eneba-2">Community</span>
-              <span class="layer-5">Gaming news</span>
-              <span class="layer-5">Giveaways</span>
-              <span class="layer-5">Become affiliate</span>
-              <span class="layer-5">Snakzy: Play &amp; Earn</span>
+              <span class="layer-6">Gaming news</span>
+              <span class="layer-6">Giveaways</span>
+              <span class="layer-6">Become affiliate</span>
+              <span class="layer-6">Snakzy: Play &amp; Earn</span>
             </div>
             <div class="column-62">
               <span class="about-eneba-2">Business</span>
-              <span class="layer-5">Sell on Eneba</span>
-              <span class="layer-5">Advertise with us</span>
+              <span class="layer-6">Sell on Eneba</span>
+              <span class="layer-6">Advertise with us</span>
             </div>
             <div class="column-63">
               <span class="more-convenient-with-the-app">Follow us</span>

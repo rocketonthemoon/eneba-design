@@ -1,0 +1,15 @@
+{
+  "id": "c23e5f02",
+  "name": "Try your luck",
+  "tag": "span",
+  "parentId": "0bcefd33",
+  "children": [],
+  "text": "Try your luck",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "marginTop": "var(--space-10)"
+  },
+  "attrs": {}
+}

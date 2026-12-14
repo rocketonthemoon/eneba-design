@@ -1,0 +1,12 @@
+{
+  "id": "524f1d88",
+  "name": "ORDER FULFILLED",
+  "tag": "span",
+  "parentId": "f13e1b0d",
+  "children": [],
+  "text": "ORDER FULFILLED",
+  "styles": {
+    "color": "var(--color-portal-balance)"
+  },
+  "attrs": {}
+}

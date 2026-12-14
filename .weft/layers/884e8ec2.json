@@ -12,7 +12,7 @@
     "flex": "1",
     "height": "66px",
     "backgroundColor": "#1b2838",
-    "borderRadius": "var(--radius-md)",
+    "borderRadius": "var(--radius-sm)",
     "display": "flex",
     "flexDirection": "column",
     "alignItems": "center",

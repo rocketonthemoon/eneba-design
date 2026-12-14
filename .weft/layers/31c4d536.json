@@ -1,0 +1,21 @@
+{
+  "id": "31c4d536",
+  "name": "Category Grid",
+  "tag": "div",
+  "parentId": "8150b4d8",
+  "children": [
+    "3849383b",
+    "40dad170",
+    "5f55181a",
+    "2f944839",
+    "6151b9dd",
+    "d3ed6ac1"
+  ],
+  "text": "",
+  "styles": {
+    "display": "grid",
+    "gridTemplateColumns": "repeat(3,1fr)",
+    "gap": "var(--space-5)"
+  },
+  "attrs": {}
+}

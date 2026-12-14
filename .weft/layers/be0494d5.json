@@ -1,0 +1,15 @@
+{
+  "id": "be0494d5",
+  "name": "€20.90",
+  "tag": "span",
+  "parentId": "f13e1b0d",
+  "children": [],
+  "text": "€20.90",
+  "styles": {
+    "textAlign": "right",
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "700",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

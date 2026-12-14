@@ -1,0 +1,22 @@
+{
+  "id": "9b44da68",
+  "name": "Orders Table",
+  "tag": "div",
+  "parentId": "4ff29dfd",
+  "children": [
+    "7d03c215",
+    "79d0c8b3",
+    "f13e1b0d"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "3px",
+    "width": "100%",
+    "fontFamily": "var(--font-sans)",
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-portal-text)"
+  },
+  "attrs": {}
+}

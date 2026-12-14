@@ -1,0 +1,20 @@
+{
+  "id": "3849383b",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "31c4d536",
+  "children": [
+    "dab553e4",
+    "9376a2f6",
+    "31c6bff4"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-genre-tile"
+  ],
+  "styles": {
+    "width": "auto",
+    "height": "110px"
+  },
+  "attrs": {}
+}

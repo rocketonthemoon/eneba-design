@@ -1,0 +1,18 @@
+{
+  "id": "6b86e704",
+  "name": "Circle",
+  "tag": "circle",
+  "parentId": "d2a8a928",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k24",
+  "componentRootId": "eb263a4b",
+  "styles": {},
+  "attrs": {
+    "cx": "17.5",
+    "cy": "19.5",
+    "r": "1.5",
+    "fill": "currentColor"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "8af96100",
+  "name": "Cashback: €1.10",
+  "tag": "span",
+  "parentId": "87393e10",
+  "children": [],
+  "text": "Cashback: €1.10",
+  "classes": [
+    "eneba-card-cashback-text"
+  ],
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k12",
+  "componentRootId": "eb263a4b",
+  "styles": {},
+  "attrs": {}
+}

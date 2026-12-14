@@ -1,0 +1,13 @@
+{
+  "id": "0ae52530",
+  "name": "Get the best discounts and pr…",
+  "tag": "span",
+  "parentId": "1becaff2",
+  "children": [],
+  "text": "Get the best discounts and promotions — subscribe now!",
+  "styles": {
+    "fontSize": "var(--fs-13)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "8d315933",
+  "name": "Trailer",
+  "tag": "div",
+  "parentId": "81b16f63",
+  "children": [
+    "ef5d8c74"
+  ],
+  "text": "",
+  "styles": {
+    "flexShrink": "0",
+    "width": "171px",
+    "height": "100px",
+    "background": "linear-gradient(135deg,#3a7d2c,#7cc243)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center"
+  },
+  "attrs": {}
+}

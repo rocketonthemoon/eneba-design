@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "eee55dcc",
   "children": [],
-  "text": "Support tickets",
+  "text": "Tickets",
   "componentId": "eneba-portal-settings-sidebar",
   "componentKey": "k34",
   "componentRootId": "7959d3f9",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {},
   "attrs": {}
 }

@@ -1,0 +1,20 @@
+{
+  "id": "61a0fb20",
+  "name": "Feature Panels",
+  "tag": "div",
+  "parentId": "1628ad00",
+  "children": [
+    "d1f000ad",
+    "2bd3440f",
+    "b1ff1b65"
+  ],
+  "text": "",
+  "styles": {
+    "width": "1200px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "50px",
+    "padding": "50px 0"
+  },
+  "attrs": {}
+}

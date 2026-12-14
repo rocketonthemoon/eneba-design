@@ -6,11 +6,12 @@
   "children": [],
   "text": "See all",
   "classes": [
-    "eneba-btn-outline",
-    "eneba-btn-outline--full"
+    "eneba-btn-outline"
   ],
   "styles": {
-    "height": "44px"
+    "height": "35px",
+    "width": "194px",
+    "alignSelf": "center"
   },
   "attrs": {
     "href": "#"

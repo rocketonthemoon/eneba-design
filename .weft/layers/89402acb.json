@@ -1,0 +1,23 @@
+{
+  "id": "89402acb",
+  "name": "◆",
+  "tag": "div",
+  "parentId": "4300a8a4",
+  "children": [],
+  "text": "◆ ",
+  "styles": {
+    "position": "absolute",
+    "left": "115px",
+    "top": "70px",
+    "width": "116px",
+    "height": "116px",
+    "borderRadius": "50%",
+    "border": "1.5px dashed var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "44px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

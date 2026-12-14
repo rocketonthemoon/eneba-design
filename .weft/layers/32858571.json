@@ -1,0 +1,13 @@
+{
+  "id": "32858571",
+  "name": "Strategy",
+  "tag": "span",
+  "parentId": "2f944839",
+  "children": [],
+  "text": "Strategy",
+  "styles": {
+    "fontSize": "var(--fs-12)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

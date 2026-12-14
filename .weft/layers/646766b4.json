@@ -1,0 +1,19 @@
+{
+  "id": "646766b4",
+  "name": "Good Deals Box",
+  "tag": "div",
+  "parentId": "8f1fe289",
+  "children": [
+    "ef075a38",
+    "1becaff2"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-6)",
+    "alignItems": "flex-start",
+    "padding": "var(--space-8) 0",
+    "borderBottom": "1px solid var(--color-border-subtle)"
+  },
+  "attrs": {}
+}

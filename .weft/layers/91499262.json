@@ -1,0 +1,17 @@
+{
+  "id": "91499262",
+  "name": "€18.29",
+  "tag": "span",
+  "parentId": "87393e10",
+  "children": [],
+  "text": "€18.29",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k11",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

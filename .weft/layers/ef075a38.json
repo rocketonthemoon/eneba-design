@@ -1,0 +1,21 @@
+{
+  "id": "ef075a38",
+  "name": "%",
+  "tag": "div",
+  "parentId": "646766b4",
+  "children": [],
+  "text": "%",
+  "styles": {
+    "width": "24px",
+    "height": "24px",
+    "flexShrink": "0",
+    "border": "1.5px dashed var(--color-lime)",
+    "color": "var(--color-lime)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "var(--fs-13)",
+    "fontWeight": "800"
+  },
+  "attrs": {}
+}

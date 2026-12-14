@@ -1,0 +1,21 @@
+{
+  "id": "b1ff1b65",
+  "name": "Enebium Games Panel",
+  "tag": "div",
+  "parentId": "61a0fb20",
+  "children": [
+    "7301e12c",
+    "8a6c164b",
+    "b8622c79",
+    "455add5f"
+  ],
+  "text": "",
+  "styles": {
+    "backgroundColor": "var(--color-bg-card)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "padding": "var(--space-20) 100px"
+  },
+  "attrs": {}
+}

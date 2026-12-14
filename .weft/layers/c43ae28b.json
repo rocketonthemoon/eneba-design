@@ -1,0 +1,22 @@
+{
+  "id": "c43ae28b",
+  "name": "Mobile Top Games",
+  "tag": "section",
+  "parentId": "5df49243",
+  "children": [
+    "d02a52fe",
+    "eb263a4b",
+    "0334cce1",
+    "a820d890"
+  ],
+  "text": "",
+  "styles": {
+    "width": "390px",
+    "padding": "var(--space-10)",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-8)",
+    "backgroundColor": "var(--color-bg-section-alt)"
+  },
+  "attrs": {}
+}

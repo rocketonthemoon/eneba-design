@@ -1,0 +1,23 @@
+{
+  "id": "4300a8a4",
+  "name": "Chest Illustration",
+  "tag": "div",
+  "parentId": "ae7a32f9",
+  "children": [
+    "bf96c744",
+    "5fbaa0d5",
+    "ae0c490b",
+    "17a4e7f9",
+    "89402acb",
+    "9add3d03",
+    "4570a116",
+    "cad22f6c"
+  ],
+  "text": "",
+  "styles": {
+    "position": "relative",
+    "width": "680px",
+    "height": "516px"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,23 @@
+{
+  "id": "9add3d03",
+  "name": "◆",
+  "tag": "div",
+  "parentId": "4300a8a4",
+  "children": [],
+  "text": "◆ ",
+  "styles": {
+    "position": "absolute",
+    "left": "560px",
+    "top": "240px",
+    "width": "150px",
+    "height": "150px",
+    "borderRadius": "50%",
+    "border": "1.5px dashed var(--color-cashback)",
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "fontSize": "56px",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}

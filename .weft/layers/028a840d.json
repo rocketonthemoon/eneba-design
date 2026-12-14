@@ -1,0 +1,13 @@
+{
+  "id": "028a840d",
+  "name": "Details",
+  "tag": "span",
+  "parentId": "f13e1b0d",
+  "children": [],
+  "text": "Details",
+  "styles": {
+    "textAlign": "right",
+    "color": "var(--color-portal-purple)"
+  },
+  "attrs": {}
+}

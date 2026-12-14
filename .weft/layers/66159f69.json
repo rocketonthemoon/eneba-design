@@ -4,7 +4,7 @@
   "tag": "a",
   "parentId": "2ad5a84e",
   "children": [],
-  "text": "Account overview",
+  "text": "Wallet overview",
   "classes": [
     "eneba-portal-subnav-item",
     "eneba-portal-subnav-item--active"
@@ -12,6 +12,9 @@
   "componentId": "eneba-portal-sidebar",
   "componentKey": "sub-overview",
   "componentRootId": "ccc3a4d4",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {},
   "attrs": {
     "href": "#overview"

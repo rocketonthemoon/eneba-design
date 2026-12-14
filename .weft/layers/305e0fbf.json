@@ -1,0 +1,15 @@
+{
+  "id": "305e0fbf",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "d8eaf19c",
+  "children": [],
+  "text": "",
+  "styles": {
+    "width": "120px",
+    "height": "140px",
+    "backgroundColor": "#d9893a",
+    "clipPath": "polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)"
+  },
+  "attrs": {}
+}

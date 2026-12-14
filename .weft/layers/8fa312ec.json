@@ -1,0 +1,21 @@
+{
+  "id": "8fa312ec",
+  "name": "cart",
+  "tag": "svg",
+  "parentId": "80961ec2",
+  "children": [
+    "a9d3c2af",
+    "78889e7c",
+    "9a4cbdcc"
+  ],
+  "text": "",
+  "styles": {
+    "width": "16px",
+    "height": "16px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 24 24"
+  }
+}

@@ -6,9 +6,10 @@
   "children": [],
   "text": "Add products to Wishlist and they will appear here.",
   "styles": {
-    "fontSize": "var(--fs-15)",
+    "fontSize": "var(--fs-19)",
     "fontWeight": "800",
-    "color": "var(--color-text)"
+    "color": "var(--color-text)",
+    "lineHeight": "28px"
   },
   "attrs": {}
 }

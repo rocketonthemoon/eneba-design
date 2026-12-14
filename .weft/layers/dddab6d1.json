@@ -1,0 +1,15 @@
+{
+  "id": "dddab6d1",
+  "name": "Complete achievements",
+  "tag": "span",
+  "parentId": "0d1f6436",
+  "children": [],
+  "text": "Complete achievements",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)",
+    "marginTop": "var(--space-10)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,14 @@
+{
+  "id": "7301e12c",
+  "name": "Enebium Games",
+  "tag": "span",
+  "parentId": "b1ff1b65",
+  "children": [],
+  "text": "Enebium Games",
+  "styles": {
+    "fontSize": "52px",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

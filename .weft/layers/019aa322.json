@@ -1,0 +1,14 @@
+{
+  "id": "019aa322",
+  "name": "Earn Enebium",
+  "tag": "span",
+  "parentId": "6bdceebf",
+  "children": [],
+  "text": "Earn Enebium",
+  "styles": {
+    "fontSize": "52px",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

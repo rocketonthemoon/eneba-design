@@ -1,0 +1,15 @@
+{
+  "id": "69438304",
+  "name": "Categories",
+  "tag": "h2",
+  "parentId": "8150b4d8",
+  "children": [],
+  "text": "Categories",
+  "styles": {
+    "margin": "0",
+    "fontSize": "var(--fs-24)",
+    "fontWeight": "800",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

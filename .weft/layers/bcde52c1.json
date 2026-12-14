@@ -1,0 +1,20 @@
+{
+  "id": "bcde52c1",
+  "name": "Column",
+  "tag": "div",
+  "parentId": "3653a68a",
+  "children": [
+    "90859365",
+    "333f8f4e",
+    "e4dd1f0e"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-3)",
+    "fontSize": "var(--fs-18)",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

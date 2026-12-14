@@ -4,11 +4,12 @@
   "tag": "button",
   "parentId": "e56c5f10",
   "children": [],
-  "text": "Account overview",
+  "text": "Wallet overview",
   "componentId": "eneba-portal-balance-card",
   "componentKey": "overview-link",
   "componentRootId": "ef239285",
   "componentOverrides": {
+    "text": true,
     "styles": [
       "display"
     ]

@@ -1,0 +1,15 @@
+{
+  "id": "0fb67afa",
+  "name": "€15.27",
+  "tag": "span",
+  "parentId": "79d0c8b3",
+  "children": [],
+  "text": "€15.27",
+  "styles": {
+    "textAlign": "right",
+    "fontSize": "var(--fs-16)",
+    "fontWeight": "700",
+    "color": "var(--color-portal-muted)"
+  },
+  "attrs": {}
+}

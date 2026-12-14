@@ -1,0 +1,20 @@
+{
+  "id": "4bab54cd",
+  "name": "Image",
+  "tag": "img",
+  "parentId": "46d128db",
+  "children": [],
+  "text": "",
+  "componentId": "eneba-mobile-product-card",
+  "componentKey": "k2",
+  "componentRootId": "eb263a4b",
+  "styles": {
+    "width": "82px",
+    "height": "112px",
+    "objectFit": "cover"
+  },
+  "attrs": {
+    "src": "http://127.0.0.1:3000/api/assets/61b5e001.jpg",
+    "alt": "Roblox 2000"
+  }
+}

@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "84fabfab",
   "children": [],
-  "text": "TOP-UP BALANCE",
+  "text": "GIFT CARD BALANCE",
   "componentId": "eneba-portal-balance-card",
   "componentKey": "k7",
   "componentRootId": "205a550e",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-12)",
     "fontWeight": "800",

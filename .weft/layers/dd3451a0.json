@@ -1,0 +1,13 @@
+{
+  "id": "dd3451a0",
+  "name": "🛡",
+  "tag": "span",
+  "parentId": "d3ed6ac1",
+  "children": [],
+  "text": "🛡",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "filter": "grayscale(1) brightness(3)"
+  },
+  "attrs": {}
+}

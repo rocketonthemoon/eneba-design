@@ -1,0 +1,22 @@
+{
+  "id": "d5bad2f6",
+  "name": "Frame",
+  "tag": "div",
+  "parentId": "0a5db787",
+  "children": [
+    "12b0433e",
+    "bbce7628"
+  ],
+  "text": "",
+  "classes": [
+    "eneba-chip-btn"
+  ],
+  "styles": {
+    "justifyContent": "space-between",
+    "height": "60px",
+    "padding": "0 var(--space-10)",
+    "backgroundColor": "var(--color-bg-tile)",
+    "border": "none"
+  },
+  "attrs": {}
+}

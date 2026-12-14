@@ -1,0 +1,22 @@
+{
+  "id": "913ef413",
+  "name": "Join Banner",
+  "tag": "div",
+  "parentId": "1628ad00",
+  "children": [
+    "f3f22da3",
+    "abc70d6c",
+    "29697d2e"
+  ],
+  "text": "",
+  "styles": {
+    "width": "100%",
+    "backgroundColor": "var(--color-bg-section-alt)",
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "gap": "var(--space-10)",
+    "padding": "110px 0"
+  },
+  "attrs": {}
+}

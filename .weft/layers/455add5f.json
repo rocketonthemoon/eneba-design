@@ -1,0 +1,13 @@
+{
+  "id": "455add5f",
+  "name": "...and much more available so…",
+  "tag": "span",
+  "parentId": "b1ff1b65",
+  "children": [],
+  "text": "...and much more available soon...",
+  "styles": {
+    "fontSize": "var(--fs-16)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "81b16f63",
+  "name": "Mobile Media Strip",
+  "tag": "div",
+  "parentId": "8f1fe289",
+  "children": [
+    "8d315933",
+    "55918cca"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "gap": "var(--space-4)",
+    "overflow": "hidden",
+    "width": "350px"
+  },
+  "attrs": {}
+}

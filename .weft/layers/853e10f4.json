@@ -1,0 +1,13 @@
+{
+  "id": "853e10f4",
+  "name": "🏃",
+  "tag": "span",
+  "parentId": "6151b9dd",
+  "children": [],
+  "text": "🏃",
+  "styles": {
+    "fontSize": "var(--fs-24)",
+    "filter": "grayscale(1) brightness(3)"
+  },
+  "attrs": {}
+}

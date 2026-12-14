@@ -1,0 +1,25 @@
+{
+  "id": "0a5db787",
+  "name": "FAQ",
+  "tag": "div",
+  "parentId": "1628ad00",
+  "children": [
+    "4d5314e5",
+    "42c0223c",
+    "68cb1592",
+    "bf8e5927",
+    "22f19a45",
+    "d5bad2f6",
+    "83090ee0",
+    "aa1122d9"
+  ],
+  "text": "",
+  "styles": {
+    "width": "800px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-5)",
+    "paddingBottom": "50px"
+  },
+  "attrs": {}
+}

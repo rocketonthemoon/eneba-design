@@ -1,0 +1,19 @@
+{
+  "id": "a820d890",
+  "name": "See all",
+  "tag": "a",
+  "parentId": "c43ae28b",
+  "children": [],
+  "text": "Show all",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "height": "35px",
+    "width": "194px",
+    "alignSelf": "center"
+  },
+  "attrs": {
+    "href": "#"
+  }
+}

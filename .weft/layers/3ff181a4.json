@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "5243b8f3",
   "children": [],
-  "text": "More convenient with the app!",
+  "text": "For the best experience, download the Eneba App",
   "componentId": "eneba-portal-footer",
   "componentKey": "k2",
   "componentRootId": "b9c22a63",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "800",

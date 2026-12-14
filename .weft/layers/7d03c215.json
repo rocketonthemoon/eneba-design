@@ -1,0 +1,28 @@
+{
+  "id": "7d03c215",
+  "name": "Table Head",
+  "tag": "div",
+  "parentId": "9b44da68",
+  "children": [
+    "f29ef511",
+    "9eb5b4da",
+    "dde19e5b",
+    "b125403f",
+    "26e516be",
+    "35884285",
+    "06e51b7f"
+  ],
+  "text": "",
+  "styles": {
+    "display": "grid",
+    "gridTemplateColumns": "157px 157px 157px 157px 200px 1fr 80px",
+    "padding": "0 20px",
+    "height": "34px",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-portal-divider)",
+    "fontSize": "var(--fs-11)",
+    "fontWeight": "800",
+    "letterSpacing": "0.8px"
+  },
+  "attrs": {}
+}

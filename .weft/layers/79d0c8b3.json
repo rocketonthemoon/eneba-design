@@ -1,0 +1,25 @@
+{
+  "id": "79d0c8b3",
+  "name": "Order Row 1",
+  "tag": "div",
+  "parentId": "9b44da68",
+  "children": [
+    "4cb89fe3",
+    "b308ea28",
+    "140f92e3",
+    "a45dc3db",
+    "6e81f3ca",
+    "0fb67afa",
+    "1a37567d"
+  ],
+  "text": "",
+  "styles": {
+    "display": "grid",
+    "gridTemplateColumns": "157px 157px 157px 157px 200px 1fr 80px",
+    "padding": "14px 20px",
+    "minHeight": "50px",
+    "alignItems": "center",
+    "backgroundColor": "var(--color-portal-card)"
+  },
+  "attrs": {}
+}

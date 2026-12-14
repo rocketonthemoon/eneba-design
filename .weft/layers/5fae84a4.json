@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "00c5f656",
   "children": [],
-  "text": "Valve",
+  "text": "Xbox Game Studios",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "k26",
   "componentRootId": "51895a04",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-13)",
     "fontWeight": "600",

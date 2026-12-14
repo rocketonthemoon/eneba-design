@@ -6,8 +6,9 @@
   "children": [],
   "text": "You don’t have wishlisted products yet.",
   "styles": {
-    "fontSize": "var(--fs-14)",
-    "color": "var(--color-text-secondary)"
+    "fontSize": "var(--fs-19)",
+    "color": "var(--color-text-secondary)",
+    "lineHeight": "28px"
   },
   "attrs": {}
 }

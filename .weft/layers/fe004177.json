@@ -4,10 +4,13 @@
   "tag": "span",
   "parentId": "44c0b1ca",
   "children": [],
-  "text": "Steam Wallet Gift Card 20 EUR",
+  "text": "Minecraft: Java \u0026 Bedrock Edition (PC)",
   "componentId": "eneba-pdp-details-tabs",
   "componentKey": "desc-heading",
   "componentRootId": "51895a04",
+  "componentOverrides": {
+    "text": true
+  },
   "styles": {
     "fontSize": "var(--fs-16)",
     "fontWeight": "800",

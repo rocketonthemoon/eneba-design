@@ -1,0 +1,20 @@
+{
+  "id": "c93b64f8",
+  "name": "cashback-plus",
+  "tag": "svg",
+  "parentId": "25b0936e",
+  "children": [
+    "1d391af9",
+    "da0ca2e4"
+  ],
+  "text": "",
+  "styles": {
+    "width": "14px",
+    "height": "14px",
+    "color": "var(--color-text-dark)"
+  },
+  "attrs": {
+    "fill": "none",
+    "viewBox": "0 0 16 16"
+  }
+}

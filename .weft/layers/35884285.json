@@ -1,0 +1,12 @@
+{
+  "id": "35884285",
+  "name": "TOTAL AMOUNT",
+  "tag": "span",
+  "parentId": "7d03c215",
+  "children": [],
+  "text": "TOTAL AMOUNT",
+  "styles": {
+    "textAlign": "right"
+  },
+  "attrs": {}
+}

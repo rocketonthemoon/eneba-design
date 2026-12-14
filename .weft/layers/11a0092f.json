@@ -1,0 +1,13 @@
+{
+  "id": "11a0092f",
+  "name": "Complete achievements \u0026 earn …",
+  "tag": "span",
+  "parentId": "8f33a15d",
+  "children": [],
+  "text": "Complete achievements \u0026 earn more!",
+  "styles": {
+    "fontSize": "var(--fs-18)",
+    "color": "var(--color-text-muted)"
+  },
+  "attrs": {}
+}

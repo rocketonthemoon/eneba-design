@@ -1,0 +1,17 @@
+{
+  "id": "17a4e7f9",
+  "name": "+50",
+  "tag": "span",
+  "parentId": "4300a8a4",
+  "children": [],
+  "text": "+50 ",
+  "styles": {
+    "position": "absolute",
+    "left": "60px",
+    "top": "420px",
+    "fontSize": "var(--fs-19)",
+    "fontStyle": "italic",
+    "color": "var(--color-cashback)"
+  },
+  "attrs": {}
+}
