@@ -1044,7 +1044,6 @@
       },
       {
         "selector": ".anim-enter",
-        "startingStyle": true,
         "styles": {
           "opacity": "0",
           "transform": "translateY(18px)"
@@ -1221,107 +1220,6 @@
           "animation": "none",
           "transition": "none"
         }
-      }
-    ],
-    "keyframes": [
-      {
-        "name": "enebaDrawerPop",
-        "steps": [
-          {
-            "offset": "0%",
-            "styles": {
-              "opacity": "0",
-              "transform": "translateY(34px)"
-            }
-          },
-          {
-            "offset": "100%",
-            "styles": {
-              "opacity": "1",
-              "transform": "translateY(0)"
-            }
-          }
-        ]
-      },
-      {
-        "name": "enebaCardBodyLift",
-        "steps": [
-          {
-            "offset": "0%",
-            "styles": {
-              "transform": "translateY(24px)",
-              "opacity": "0.72"
-            }
-          },
-          {
-            "offset": "100%",
-            "styles": {
-              "transform": "translateY(0)",
-              "opacity": "1"
-            }
-          }
-        ]
-      },
-      {
-        "name": "enebaWishlistPop",
-        "steps": [
-          {
-            "offset": "0%",
-            "styles": {
-              "opacity": "0",
-              "transform": "scale(0.7) translateY(-6px)"
-            }
-          },
-          {
-            "offset": "100%",
-            "styles": {
-              "opacity": "1",
-              "transform": "scale(1) translateY(0)"
-            }
-          }
-        ]
-      },
-      {
-        "name": "enebaSpin",
-        "steps": [
-          {
-            "offset": "from",
-            "styles": {
-              "transform": "rotate(0deg)"
-            }
-          },
-          {
-            "offset": "to",
-            "styles": {
-              "transform": "rotate(360deg)"
-            }
-          }
-        ]
-      },
-      {
-        "name": "enebaSkeletonPulse",
-        "steps": [
-          {
-            "offset": "0%, 100%",
-            "styles": {
-              "opacity": "0.45"
-            }
-          },
-          {
-            "offset": "50%",
-            "styles": {
-              "opacity": "0.92"
-            }
-          }
-        ]
-      }
-    ],
-    "properties": [
-      {
-        "name": "--ring-angle",
-        "syntax": "\"\u003cangle\u003e\"",
-        "inherits": false,
-        "initialValue": "0deg"
       }
     ],
     "vars": {

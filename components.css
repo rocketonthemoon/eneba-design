@@ -1,55 +1,4 @@
 /* Root CSS: shared classes */
-@keyframes enebaDrawerPop {
-  0% {
-    opacity: 0;
-    transform: translateY(34px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@keyframes enebaCardBodyLift {
-  0% {
-    transform: translateY(24px);
-    opacity: 0.72;
-  }
-  100% {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-@keyframes enebaWishlistPop {
-  0% {
-    opacity: 0;
-    transform: scale(0.7) translateY(-6px);
-  }
-  100% {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
-}
-
-@keyframes enebaSpin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@keyframes enebaSkeletonPulse {
-  0%, 100% {
-    opacity: 0.45;
-  }
-  50% {
-    opacity: 0.92;
-  }
-}
-
 .eneba-page {
   font-family: var(--font-sans);
   background-color: var(--color-bg-primary);
@@ -805,6 +754,11 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-10);
+}
+
+.anim-enter {
+  opacity: 0;
+  transform: translateY(18px);
 }
 
 .eneba-card-cover-img {
@@ -7202,13 +7156,6 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-portal-subnav-item:hover {
   color: var(--color-text);
-}
-
-@starting-style {
-  .anim-enter {
-    opacity: 0;
-    transform: translateY(18px);
-  }
 }
 
 .cta-primary:hover {

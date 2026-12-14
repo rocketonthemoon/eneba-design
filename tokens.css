@@ -22,12 +22,6 @@
 }
 
 /* Root CSS variables */
-@property --ring-angle {
-  syntax: "<angle>";
-  inherits: false;
-  initial-value: 0deg;
-}
-
 :root {
   --font-sans: 'Metropolis', system-ui, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, monospace;
