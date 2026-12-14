@@ -11,8 +11,7 @@
   "text": "",
   "classes": [
     "eneba-card",
-    "eneba-card--cashback",
-    "eneba-card--store"
+    "eneba-card--cashback"
   ],
   "componentId": "eneba-product-card",
   "componentKey": "root",

@@ -10,9 +10,9 @@
   ],
   "text": "",
   "styles": {
-    "fontSize": "56px",
+    "fontSize": "88px",
     "fontWeight": "800",
-    "lineHeight": "64px",
+    "lineHeight": "92px",
     "color": "var(--color-text)"
   },
   "attrs": {}

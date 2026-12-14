@@ -1,0 +1,22 @@
+{
+  "id": "7467e75f",
+  "name": "Wishlist Bookmark",
+  "tag": "svg",
+  "parentId": "f0dd27e6",
+  "children": [
+    "d4cafc7f",
+    "3c569e72"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "top": "0",
+    "right": "8px",
+    "width": "34px",
+    "height": "40px"
+  },
+  "attrs": {
+    "viewBox": "0 0 34 40",
+    "fill": "none"
+  }
+}

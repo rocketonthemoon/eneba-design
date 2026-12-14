@@ -1,0 +1,22 @@
+{
+  "id": "4cfd560b",
+  "name": "Ghost Purple",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "291d0cc4",
+    "03e7960d",
+    "807dabaf"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "840px",
+    "top": "520px",
+    "width": "58px",
+    "height": "72px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

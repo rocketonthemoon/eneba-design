@@ -1,0 +1,22 @@
+{
+  "id": "274caeff",
+  "name": "Ghost Green",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "d26611f2",
+    "c517399b",
+    "15d8ec5d"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "215px",
+    "top": "520px",
+    "width": "58px",
+    "height": "72px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

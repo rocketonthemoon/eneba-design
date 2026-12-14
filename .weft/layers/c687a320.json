@@ -9,10 +9,11 @@
   ],
   "text": "",
   "styles": {
-    "width": "540px",
+    "width": "640px",
     "display": "flex",
     "flexDirection": "column",
-    "gap": "var(--space-8)"
+    "gap": "var(--space-8)",
+    "paddingLeft": "125px"
   },
   "attrs": {}
 }

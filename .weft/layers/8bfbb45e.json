@@ -1,0 +1,16 @@
+{
+  "id": "8bfbb45e",
+  "name": "Continue browsing",
+  "tag": "button",
+  "parentId": "ade42e17",
+  "children": [],
+  "text": "Continue browsing",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "width": "220px",
+    "marginTop": "var(--space-6)"
+  },
+  "attrs": {}
+}

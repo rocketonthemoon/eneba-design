@@ -1,0 +1,22 @@
+{
+  "id": "619250ed",
+  "name": "Ghost Orange",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "8fb2d8f4",
+    "d383b8f0",
+    "a41036ed"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "630px",
+    "top": "330px",
+    "width": "46px",
+    "height": "58px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

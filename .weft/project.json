@@ -14,7 +14,7 @@
     "84dac2be",
     "e2b2d3fe"
   ],
-  "rootId": "14f53dfd",
+  "rootId": "fcaf00b7",
   "rootCss": {
     "rules": [
       {
@@ -153,7 +153,7 @@
           "color": "var(--color-text-secondary)",
           "whiteSpace": "nowrap",
           "textDecoration": "none",
-          "transition": "color var(--dur-fast) ease, background-color var(--dur-fast) ease"
+          "transition": "color 150ms ease-in-out, background-color 150ms ease-in-out"
         }
       },
       {
@@ -224,14 +224,14 @@
           "textAlign": "center",
           "whiteSpace": "nowrap",
           "textDecoration": "none",
-          "transition": "color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba)"
+          "transition": "color 250ms"
         }
       },
       {
         "selector": ".eneba-qcat-item:hover",
         "styles": {
           "color": "var(--color-yellow)",
-          "transform": "translateY(-2px)"
+          "transform": "none"
         }
       },
       {
@@ -246,7 +246,7 @@
           "overflow": "hidden",
           "position": "relative",
           "flexShrink": "0",
-          "transition": "border-color var(--dur-fast) ease, box-shadow var(--dur-hover) var(--ease-eneba), transform var(--dur-hover) var(--ease-eneba)"
+          "transition": "none"
         }
       },
       {
@@ -270,9 +270,9 @@
       {
         "selector": ".eneba-card:hover",
         "styles": {
-          "borderColor": "var(--color-yellow)",
-          "boxShadow": "var(--shadow-dropdown)",
-          "transform": "translateY(-4px)"
+          "borderColor": "var(--color-border-card)",
+          "boxShadow": "none",
+          "transform": "none"
         }
       },
       {
@@ -331,7 +331,7 @@
           "fontWeight": "800",
           "lineHeight": "11px",
           "letterSpacing": "0.3px",
-          "transition": "transform var(--dur-hover) var(--ease-eneba)"
+          "transition": "transform 300ms ease-in-out"
         }
       },
       {
@@ -346,7 +346,7 @@
           "backgroundColor": "var(--color-bg-card)",
           "position": "relative",
           "zIndex": "2",
-          "transition": "transform var(--dur-hover) var(--ease-eneba)"
+          "transition": "transform 300ms ease-in-out"
         }
       },
       {
@@ -443,14 +443,15 @@
           "alignItems": "center",
           "justifyContent": "center",
           "textDecoration": "none",
-          "transition": "background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba)"
+          "transition": "background-color 150ms ease-in-out, border-color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-btn-outline:hover",
         "styles": {
-          "backgroundColor": "rgba(255, 255, 255, 0.12)",
-          "transform": "translateY(-1px)"
+          "backgroundColor": "rgba(0, 0, 0, 0.3)",
+          "transform": "none",
+          "borderColor": "var(--color-yellow)"
         }
       },
       {
@@ -476,14 +477,14 @@
           "justifyContent": "center",
           "border": "none",
           "textDecoration": "none",
-          "transition": "background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba), box-shadow var(--dur-fast) ease"
+          "transition": "background-color 150ms ease-in-out, border-color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-btn-primary:hover",
         "styles": {
           "backgroundColor": "var(--color-yellow-hover)",
-          "transform": "translateY(-1px)"
+          "transform": "none"
         }
       },
       {
@@ -510,14 +511,14 @@
           "justifyContent": "center",
           "border": "none",
           "textDecoration": "none",
-          "transition": "background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba)"
+          "transition": "background-color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-btn-teal:hover",
         "styles": {
           "backgroundColor": "var(--color-teal)",
-          "transform": "translateY(-1px)"
+          "transform": "none"
         }
       },
       {
@@ -531,14 +532,15 @@
           "boxShadow": "var(--shadow-tile)",
           "display": "flex",
           "textDecoration": "none",
-          "transition": "transform var(--dur-hover) var(--ease-eneba), box-shadow var(--dur-hover) var(--ease-eneba)"
+          "transition": "opacity 250ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-egift-card:hover",
         "styles": {
-          "boxShadow": "0px 10px 24px rgba(0, 0, 0, 0.35)",
-          "transform": "translateY(-4px)"
+          "boxShadow": "var(--shadow-tile)",
+          "transform": "none",
+          "opacity": "0.8"
         }
       },
       {
@@ -557,15 +559,15 @@
           "color": "var(--color-text)",
           "flexShrink": "0",
           "textDecoration": "none",
-          "transition": "background-color var(--dur-fast) ease, transform var(--dur-hover) var(--ease-eneba), box-shadow var(--dur-hover) var(--ease-eneba)"
+          "transition": "background-color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-genre-tile:hover",
         "styles": {
           "backgroundColor": "var(--color-bg-tile-hover)",
-          "transform": "translateY(-4px)",
-          "boxShadow": "0px 12px 26px rgba(0, 0, 0, 0.36)"
+          "transform": "none",
+          "boxShadow": "var(--shadow-tile)"
         }
       },
       {
@@ -599,13 +601,14 @@
           "fontWeight": "400",
           "lineHeight": "24px",
           "color": "var(--color-text-secondary)",
-          "textDecoration": "none"
+          "textDecoration": "none",
+          "transition": "color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-footer-link:hover",
         "styles": {
-          "color": "var(--color-text)"
+          "color": "var(--color-yellow)"
         }
       },
       {
@@ -618,7 +621,8 @@
           "backgroundColor": "transparent",
           "color": "var(--color-text)",
           "textDecoration": "none",
-          "padding": "0"
+          "padding": "0",
+          "transition": "color 150ms ease-in-out"
         }
       },
       {
@@ -655,15 +659,15 @@
           "alignItems": "center",
           "justifyContent": "space-between",
           "gap": "var(--space-10)",
-          "transition": "background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba)"
+          "transition": "none"
         }
       },
       {
         "selector": ".eneba-offer-row:hover",
         "styles": {
-          "backgroundColor": "var(--color-bg-offer-hover)",
-          "borderColor": "var(--color-yellow)",
-          "transform": "translateX(3px)"
+          "backgroundColor": "var(--color-bg-section-alt)",
+          "borderColor": "var(--color-border-subtle)",
+          "transform": "none"
         }
       },
       {
@@ -838,14 +842,14 @@
           "display": "inline-flex",
           "alignItems": "center",
           "justifyContent": "center",
-          "transition": "border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba)"
+          "transition": "border-color 150ms ease-in-out, background-color 150ms ease-in-out"
         }
       },
       {
         "selector": ".eneba-chip-btn:hover",
         "styles": {
           "borderColor": "var(--color-yellow)",
-          "transform": "translateY(-1px)"
+          "transform": "none"
         }
       },
       {
@@ -1104,7 +1108,7 @@
         "styles": {
           "opacity": "1",
           "pointerEvents": "auto",
-          "animation": "enebaDrawerPop var(--dur-drawer) var(--ease-eneba) both",
+          "animation": "none",
           "height": "auto",
           "padding": "var(--space-4) 15px 14px 15px",
           "display": "flex"
@@ -1114,13 +1118,14 @@
         "selector": ".eneba-card:hover .eneba-card-wishlist",
         "styles": {
           "opacity": "1",
-          "animation": "enebaWishlistPop var(--dur-hover) var(--ease-pop) both"
+          "animation": "none"
         }
       },
       {
         "selector": ".eneba-card:hover .eneba-card-cover-img",
         "styles": {
-          "transform": "scale(1.06)"
+          "transform": "none",
+          "opacity": "0.8"
         }
       },
       {
@@ -1146,7 +1151,7 @@
       {
         "selector": ".eneba-card-cover-img",
         "styles": {
-          "transition": "transform 360ms var(--ease-eneba)"
+          "transition": "opacity 150ms ease-in-out"
         }
       },
       {
@@ -1164,7 +1169,7 @@
           "zIndex": "3",
           "opacity": "0",
           "pointerEvents": "none",
-          "transition": "opacity var(--dur-fast) ease",
+          "transition": "opacity 250ms ease-in-out",
           "height": "0",
           "overflow": "hidden"
         }
@@ -1174,31 +1179,32 @@
         "styles": {
           "opacity": "0",
           "zIndex": "4",
-          "transition": "opacity var(--dur-fast) ease"
+          "transition": "none"
         }
       },
       {
         "selector": ".eneba-hover-body",
         "styles": {
-          "animation": "enebaCardBodyLift 420ms var(--ease-eneba) both"
+          "animation": "enebaCardBodyLift 300ms ease-in-out both"
         }
       },
       {
         "selector": ".eneba-hover-price-group",
         "styles": {
-          "animation": "enebaDrawerPop 460ms var(--ease-eneba) 60ms both"
+          "animation": "enebaDrawerPop 300ms ease-in-out both"
         }
       },
       {
         "selector": ".eneba-hover-drawer",
         "styles": {
-          "animation": "enebaDrawerPop 500ms var(--ease-eneba) 120ms both"
+          "animation": "enebaDrawerPop 250ms ease-in-out both"
         }
       },
       {
         "selector": ".eneba-hover-wishlist",
         "styles": {
-          "animation": "enebaWishlistPop 360ms var(--ease-pop) 160ms both"
+          "animation": "none",
+          "opacity": "1"
         }
       },
       {
@@ -1256,6 +1262,26 @@
         "selector": ".eneba-card--store .eneba-btn-outline",
         "styles": {
           "width": "100%"
+        }
+      },
+      {
+        "selector": ".eneba-card--cashback:hover",
+        "styles": {
+          "borderColor": "var(--color-border-cashback)"
+        }
+      },
+      {
+        "selector": ".eneba-offer-row .eneba-btn-outline",
+        "styles": {
+          "transition": "background-color 200ms ease-in-out, border-color 200ms ease-in-out, color 200ms ease-in-out"
+        }
+      },
+      {
+        "selector": ".eneba-offer-row:hover .eneba-btn-outline",
+        "styles": {
+          "backgroundColor": "var(--color-yellow)",
+          "borderColor": "transparent",
+          "color": "var(--color-text-black)"
         }
       }
     ],
@@ -1343,13 +1369,13 @@
       "--color-portal-amber-text": "#593b00",
       "--color-portal-popover": "#4b19ad",
       "--shadow-portal-card": "0px 2px 8px rgba(31, 10, 77, 0.08)",
-      "--dur-fast": "160ms",
-      "--dur-hover": "280ms",
-      "--dur-drawer": "340ms",
+      "--dur-fast": "150ms",
+      "--dur-hover": "300ms",
+      "--dur-drawer": "250ms",
       "--dur-spin": "900ms",
       "--dur-pulse": "1600ms",
-      "--ease-eneba": "cubic-bezier(0.22, 1, 0.36, 1)",
-      "--ease-pop": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "--ease-eneba": "ease-in-out",
+      "--ease-pop": "ease-in-out",
       "--color-text-primary": "var(--color-text)"
     }
   },

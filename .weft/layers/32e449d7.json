@@ -1,0 +1,14 @@
+{
+  "id": "32e449d7",
+  "name": "We're pretty sure something w…",
+  "tag": "span",
+  "parentId": "ade42e17",
+  "children": [],
+  "text": "We're pretty sure something went horribly wrong",
+  "styles": {
+    "fontSize": "var(--fs-22)",
+    "fontWeight": "400",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a0348461",
+  "name": "Ghost Yellow",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "f2323349",
+    "ce91cfc6",
+    "26ce66aa"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "820px",
+    "top": "405px",
+    "width": "30px",
+    "height": "38px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

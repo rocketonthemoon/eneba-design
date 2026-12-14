@@ -1,0 +1,18 @@
+{
+  "id": "7b455eb8",
+  "name": "Results \u0026 Filter",
+  "tag": "div",
+  "parentId": "df6f11b8",
+  "children": [
+    "c4aa5963",
+    "8e4b8337"
+  ],
+  "text": "",
+  "styles": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-10)",
+    "alignItems": "flex-start"
+  },
+  "attrs": {}
+}

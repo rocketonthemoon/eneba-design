@@ -1,0 +1,20 @@
+{
+  "id": "b6760cd5",
+  "name": "Add to cart",
+  "tag": "button",
+  "parentId": "4ff01ae5",
+  "children": [],
+  "text": "+🛒",
+  "classes": [
+    "eneba-btn-outline"
+  ],
+  "styles": {
+    "position": "absolute",
+    "right": "8px",
+    "bottom": "10px",
+    "width": "50px",
+    "height": "38px",
+    "fontSize": "var(--fs-18)"
+  },
+  "attrs": {}
+}

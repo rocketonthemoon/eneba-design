@@ -1,0 +1,15 @@
+{
+  "id": "783da2d2",
+  "name": "Highscore! 404",
+  "tag": "span",
+  "parentId": "ade42e17",
+  "children": [],
+  "text": "Highscore! 404",
+  "styles": {
+    "fontSize": "64px",
+    "fontWeight": "800",
+    "lineHeight": "72px",
+    "color": "var(--color-text)"
+  },
+  "attrs": {}
+}

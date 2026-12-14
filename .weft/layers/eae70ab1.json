@@ -1,0 +1,13 @@
+{
+  "id": "eae70ab1",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "a5c6b16b",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "d": "M10 0C4.5 0 0 4.5 0 10V20L3.3 17L6.7 20L10 17L13.3 20L16.7 17L20 20V10C20 4.5 15.5 0 10 0Z",
+    "fill": "#8ec8f5"
+  }
+}

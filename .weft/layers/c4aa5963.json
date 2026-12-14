@@ -1,0 +1,13 @@
+{
+  "id": "c4aa5963",
+  "name": "Results found: 1000+",
+  "tag": "span",
+  "parentId": "7b455eb8",
+  "children": [],
+  "text": "Results found: 1000+",
+  "styles": {
+    "fontSize": "var(--fs-14)",
+    "color": "var(--color-text-secondary)"
+  },
+  "attrs": {}
+}

@@ -1,0 +1,22 @@
+{
+  "id": "a533926d",
+  "name": "Ghost Pink",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "f753e472",
+    "90e866bf",
+    "744f0c5b"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "700px",
+    "top": "490px",
+    "width": "42px",
+    "height": "52px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

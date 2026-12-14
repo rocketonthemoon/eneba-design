@@ -1,0 +1,22 @@
+{
+  "id": "303fb154",
+  "name": "Ghost Red",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "b7a49425",
+    "8b9f7fad",
+    "79e59f0f"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "395px",
+    "top": "390px",
+    "width": "70px",
+    "height": "88px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

@@ -107,7 +107,7 @@
   color: var(--color-text-secondary);
   white-space: nowrap;
   text-decoration: none;
-  transition: color var(--dur-fast) ease, background-color var(--dur-fast) ease;
+  transition: color 150ms ease-in-out, background-color 150ms ease-in-out;
 }
 
 .eneba-nav-link--active {
@@ -159,7 +159,7 @@
   text-align: center;
   white-space: nowrap;
   text-decoration: none;
-  transition: color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba);
+  transition: color 250ms;
 }
 
 .eneba-card {
@@ -172,7 +172,7 @@
   overflow: hidden;
   position: relative;
   flex-shrink: 0;
-  transition: border-color var(--dur-fast) ease, box-shadow var(--dur-hover) var(--ease-eneba), transform var(--dur-hover) var(--ease-eneba);
+  transition: none;
 }
 
 .eneba-card--cashback {
@@ -235,7 +235,7 @@
   font-weight: 800;
   line-height: 11px;
   letter-spacing: 0.3px;
-  transition: transform var(--dur-hover) var(--ease-eneba);
+  transition: transform 300ms ease-in-out;
 }
 
 .eneba-card-body {
@@ -248,7 +248,7 @@
   background-color: var(--color-bg-card);
   position: relative;
   z-index: 2;
-  transition: transform var(--dur-hover) var(--ease-eneba);
+  transition: transform 300ms ease-in-out;
 }
 
 .eneba-card-title {
@@ -327,7 +327,7 @@
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba);
+  transition: background-color 150ms ease-in-out, border-color 150ms ease-in-out;
 }
 
 .eneba-btn-outline--full {
@@ -349,7 +349,7 @@
   justify-content: center;
   border: none;
   text-decoration: none;
-  transition: background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba), box-shadow var(--dur-fast) ease;
+  transition: background-color 150ms ease-in-out, border-color 150ms ease-in-out;
 }
 
 .eneba-btn-primary--muted {
@@ -372,7 +372,7 @@
   justify-content: center;
   border: none;
   text-decoration: none;
-  transition: background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba);
+  transition: background-color 150ms ease-in-out;
 }
 
 .eneba-egift-card {
@@ -384,7 +384,7 @@
   box-shadow: var(--shadow-tile);
   display: flex;
   text-decoration: none;
-  transition: transform var(--dur-hover) var(--ease-eneba), box-shadow var(--dur-hover) var(--ease-eneba);
+  transition: opacity 250ms ease-in-out;
 }
 
 .eneba-genre-tile {
@@ -401,7 +401,7 @@
   color: var(--color-text);
   flex-shrink: 0;
   text-decoration: none;
-  transition: background-color var(--dur-fast) ease, transform var(--dur-hover) var(--ease-eneba), box-shadow var(--dur-hover) var(--ease-eneba);
+  transition: background-color 150ms ease-in-out;
 }
 
 .eneba-footer {
@@ -430,6 +430,7 @@
   line-height: 24px;
   color: var(--color-text-secondary);
   text-decoration: none;
+  transition: color 150ms ease-in-out;
 }
 
 .eneba-icon-btn {
@@ -441,6 +442,7 @@
   color: var(--color-text);
   text-decoration: none;
   padding: 0;
+  transition: color 150ms ease-in-out;
 }
 
 .eneba-badge-deal {
@@ -467,7 +469,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--space-10);
-  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba);
+  transition: none;
 }
 
 .eneba-featured-box {
@@ -599,7 +601,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: border-color var(--dur-fast) ease, background-color var(--dur-fast) ease, transform var(--dur-fast) var(--ease-eneba);
+  transition: border-color 150ms ease-in-out, background-color 150ms ease-in-out;
 }
 
 .eneba-chip-btn--active {
@@ -762,7 +764,7 @@
 }
 
 .eneba-card-cover-img {
-  transition: transform 360ms var(--ease-eneba);
+  transition: opacity 150ms ease-in-out;
 }
 
 .eneba-card-actions {
@@ -778,7 +780,7 @@
   z-index: 3;
   opacity: 0;
   pointer-events: none;
-  transition: opacity var(--dur-fast) ease;
+  transition: opacity 250ms ease-in-out;
   height: 0;
   overflow: hidden;
 }
@@ -786,23 +788,24 @@
 .eneba-card-wishlist {
   opacity: 0;
   z-index: 4;
-  transition: opacity var(--dur-fast) ease;
+  transition: none;
 }
 
 .eneba-hover-body {
-  animation: enebaCardBodyLift 420ms var(--ease-eneba) both;
+  animation: enebaCardBodyLift 300ms ease-in-out both;
 }
 
 .eneba-hover-price-group {
-  animation: enebaDrawerPop 460ms var(--ease-eneba) 60ms both;
+  animation: enebaDrawerPop 300ms ease-in-out both;
 }
 
 .eneba-hover-drawer {
-  animation: enebaDrawerPop 500ms var(--ease-eneba) 120ms both;
+  animation: enebaDrawerPop 250ms ease-in-out both;
 }
 
 .eneba-hover-wishlist {
-  animation: enebaWishlistPop 360ms var(--ease-pop) 160ms both;
+  animation: none;
+  opacity: 1;
 }
 
 .eneba-spinner-ring {
@@ -4658,13 +4661,25 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 1200px;
 }
 
-.row-99 {
-  width: 350px;
-  background-color: var(--color-bg-card);
-  border: 1px solid var(--color-border-cashback);
-  padding: var(--space-6);
+.results-filter {
   display: flex;
-  gap: var(--space-6);
+  flex-direction: column;
+  gap: var(--space-10);
+  align-items: flex-start;
+}
+
+.sort-and-filter {
+  height: 38px;
+  padding: 0 var(--space-8);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-bg-card);
+  border: none;
+  color: var(--color-text);
+  font-size: var(--fs-15);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
 }
 
 .image-24 {
@@ -4680,6 +4695,24 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  padding-right: 44px;
+}
+
+.wishlist-bookmark {
+  position: absolute;
+  top: 0;
+  right: 8px;
+  width: 34px;
+  height: 40px;
+}
+
+.add-to-cart-3 {
+  position: absolute;
+  right: 8px;
+  bottom: 10px;
+  width: 50px;
+  height: 38px;
+  font-size: var(--fs-18);
 }
 
 .mobile-drawer-overlay {
@@ -4706,7 +4739,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   overflow: hidden;
 }
 
-.row-100 {
+.row-99 {
   display: flex;
   justify-content: flex-end;
   gap: var(--space-4);
@@ -4763,22 +4796,24 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 }
 
 .auth-hero-copy {
-  width: 540px;
+  width: 640px;
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
+  padding-left: 125px;
 }
 
 .frame-31 {
-  font-size: 56px;
+  font-size: 88px;
   font-weight: 800;
-  line-height: 64px;
+  line-height: 92px;
   color: var(--color-text);
 }
 
 .sign-in-to-access-your-game-k {
   font-size: var(--fs-16);
   color: var(--color-text-secondary);
+  display: none;
 }
 
 .login-card {
@@ -4806,7 +4841,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 100%;
   height: 42px;
   border: none;
-  background-color: #3b5998;
+  background-color: #5468ff;
   color: var(--color-text);
   font-size: var(--fs-13);
   font-weight: 800;
@@ -4953,7 +4988,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-12);
 }
 
-.row-101 {
+.row-100 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -4984,7 +5019,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
 }
 
-.row-102 {
+.row-101 {
   background-color: var(--color-bg-tile);
   padding: var(--space-5) var(--space-10);
   box-shadow: var(--shadow-tile);
@@ -5025,7 +5060,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   width: 1200px;
 }
 
-.row-103 {
+.row-102 {
   background-color: var(--color-bg-section-alt);
   border: 1px solid var(--color-border-subtle);
   padding: var(--space-10);
@@ -5071,7 +5106,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-size: var(--fs-13);
 }
 
-.row-104 {
+.row-103 {
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
   padding: var(--space-6);
@@ -5178,7 +5213,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-10);
 }
 
-.row-105 {
+.row-104 {
   padding: var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5222,7 +5257,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   white-space: nowrap;
 }
 
-.row-106 {
+.row-105 {
   padding: var(--space-10) var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5238,7 +5273,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-107 {
+.row-106 {
   display: flex;
   align-items: center;
   gap: var(--space-8);
@@ -5251,7 +5286,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-108 {
+.row-107 {
   padding: var(--space-10) var(--space-12);
   display: flex;
   align-items: center;
@@ -5301,7 +5336,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-109 {
+.row-108 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -5332,7 +5367,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-weight: 600;
 }
 
-.row-110 {
+.row-109 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -5366,7 +5401,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-purple);
 }
 
-.row-111 {
+.row-110 {
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -5437,7 +5472,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-text);
 }
 
-.row-112 {
+.row-111 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -5458,7 +5493,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   text-decoration: none;
 }
 
-.row-113 {
+.row-112 {
   display: flex;
   justify-content: space-between;
   gap: var(--space-10);
@@ -5500,7 +5535,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   min-width: 120px;
 }
 
-.row-114 {
+.row-113 {
   display: flex;
   gap: var(--space-4);
   font-size: var(--fs-13);
@@ -5707,7 +5742,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-muted);
 }
 
-.row-115 {
+.row-114 {
   display: flex;
   align-items: flex-start;
   gap: var(--space-20);
@@ -5738,7 +5773,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-muted);
 }
 
-.row-116 {
+.row-115 {
   display: flex;
   gap: var(--space-20);
   flex-wrap: wrap;
@@ -5769,7 +5804,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.row-117 {
+.row-116 {
   display: flex;
   align-items: center;
   gap: var(--space-8);
@@ -5799,7 +5834,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   height: 44px;
 }
 
-.row-118 {
+.row-117 {
   padding: var(--space-8) var(--space-12);
   display: flex;
   align-items: center;
@@ -5950,7 +5985,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   letter-spacing: 0.3px;
 }
 
-.row-119 {
+.row-118 {
   padding: var(--space-10) var(--space-12);
   border-bottom: 1px solid var(--color-portal-divider);
   display: flex;
@@ -5972,7 +6007,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.row-120 {
+.row-119 {
   padding: var(--space-10) var(--space-12);
   display: flex;
   align-items: center;
@@ -5987,7 +6022,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex: 1;
 }
 
-.row-121 {
+.row-120 {
   width: 100%;
   height: 8px;
   background-color: var(--color-portal-divider);
@@ -6119,7 +6154,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text);
 }
 
-.row-122 {
+.row-121 {
   width: 100%;
   height: 7px;
   background-color: rgba(255,255,255,0.2);
@@ -6219,7 +6254,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-6);
 }
 
-.row-123 {
+.row-122 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -6233,7 +6268,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-portal-balance);
 }
 
-.row-124 {
+.row-123 {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -6291,7 +6326,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-direction: column;
 }
 
-.row-125 {
+.row-124 {
   height: 60px;
   padding: 0 var(--space-10);
   display: flex;
@@ -6313,7 +6348,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: center;
 }
 
-.row-126 {
+.row-125 {
   padding: var(--space-10);
   display: flex;
   align-items: center;
@@ -6403,7 +6438,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   font-weight: 600;
 }
 
-.row-127 {
+.row-126 {
   display: flex;
   align-items: center;
   width: 1200px;
@@ -6426,7 +6461,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-128 {
+.row-127 {
   height: 38px;
   background-color: var(--color-bg-primary);
   border: 1px solid var(--color-border-subtle);
@@ -6436,7 +6471,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: space-between;
 }
 
-.row-129 {
+.row-128 {
   display: flex;
   align-items: center;
   justify-content: flex-start;
@@ -6479,7 +6514,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: 20px;
 }
 
-.row-130 {
+.row-129 {
   display: flex;
   align-items: flex-start;
   gap: 24px;
@@ -6496,7 +6531,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-shrink: 0;
 }
 
-.row-131 {
+.row-130 {
   height: 38px;
   background-color: var(--color-bg-primary);
   border: 1px solid rgba(255,255,255,0.28);
@@ -6523,7 +6558,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: 18px;
 }
 
-.row-132 {
+.row-131 {
   width: 66px;
   height: 86px;
   background-color: var(--color-bg-tile);
@@ -6570,7 +6605,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-4);
 }
 
-.row-133 {
+.row-132 {
   width: 350px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-cashback);
@@ -6708,7 +6743,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-color: var(--color-border-subtle);
 }
 
-.row-134 {
+.row-133 {
   width: 100%;
   height: 252px;
   background-color: var(--color-bg-section-alt);
@@ -6787,7 +6822,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   background-color: var(--color-bg-tile);
 }
 
-.row-135 {
+.row-134 {
   width: 100%;
   height: 108px;
   background-color: var(--color-bg-card);
@@ -6852,6 +6887,105 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-16);
 }
 
+.layer-404-not-found {
+  position: relative;
+  width: 100%;
+  height: 620px;
+  overflow: hidden;
+}
+
+.layer-404-copy {
+  position: absolute;
+  left: 0;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  z-index: 2;
+}
+
+.highscore-404 {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 72px;
+  color: var(--color-text);
+}
+
+.we-re-pretty-sure-something-w {
+  font-size: var(--fs-22);
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.continue-browsing {
+  width: 220px;
+  margin-top: var(--space-6);
+}
+
+.ghost-red {
+  position: absolute;
+  left: 395px;
+  top: 390px;
+  width: 70px;
+  height: 88px;
+}
+
+.ghost-orange {
+  position: absolute;
+  left: 630px;
+  top: 330px;
+  width: 46px;
+  height: 58px;
+}
+
+.ghost-green {
+  position: absolute;
+  left: 215px;
+  top: 520px;
+  width: 58px;
+  height: 72px;
+}
+
+.ghost-pink {
+  position: absolute;
+  left: 700px;
+  top: 490px;
+  width: 42px;
+  height: 52px;
+}
+
+.ghost-blue {
+  position: absolute;
+  left: 540px;
+  top: 490px;
+  width: 86px;
+  height: 108px;
+}
+
+.ghost-yellow {
+  position: absolute;
+  left: 820px;
+  top: 405px;
+  width: 30px;
+  height: 38px;
+}
+
+.ghost-purple {
+  position: absolute;
+  left: 840px;
+  top: 520px;
+  width: 58px;
+  height: 72px;
+}
+
+.ghost-sky {
+  position: absolute;
+  left: 1065px;
+  top: 500px;
+  width: 58px;
+  height: 72px;
+}
+
 .primary-error-slot {
   width: 100%;
   display: flex;
@@ -6868,7 +7002,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   border-color: var(--color-danger);
 }
 
-.row-136 {
+.row-135 {
   width: 64px;
   height: 64px;
   background-color: var(--color-bg-section-alt);
@@ -6908,7 +7042,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   max-width: 420px;
 }
 
-.row-137 {
+.row-136 {
   display: flex;
   gap: var(--space-6);
   flex-wrap: wrap;
@@ -6935,7 +7069,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   flex-wrap: wrap;
 }
 
-.row-138 {
+.row-137 {
   display: flex;
   align-items: center;
   gap: var(--space-6);
@@ -6964,7 +7098,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-danger-bright);
 }
 
-.row-139 {
+.row-138 {
   width: 100%;
   background-color: var(--color-portal-card);
   border: 1px solid var(--color-danger-dark);
@@ -7018,12 +7152,19 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: center;
 }
 
-.row-140 {
+.row-139 {
   width: 1200px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-16);
+}
+
+.column-77 {
+  width: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
 }
 
 .enebium-club {
@@ -7067,7 +7208,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-6);
 }
 
-.row-141 {
+.row-140 {
   width: 88px;
   height: 88px;
   border-radius: var(--radius-pill);
@@ -7089,14 +7230,14 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   background-color: var(--color-bg-primary);
 }
 
-.row-142 {
+.row-141 {
   width: 1200px;
   display: flex;
   justify-content: space-between;
   gap: var(--space-12);
 }
 
-.column-77 {
+.column-78 {
   flex: 1;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-subtle);
@@ -7108,7 +7249,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-5);
 }
 
-.row-143 {
+.row-142 {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-pill);
@@ -7130,7 +7271,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-text-secondary);
 }
 
-.row-144 {
+.row-143 {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-pill);
@@ -7141,7 +7282,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   color: var(--color-yellow);
 }
 
-.column-78 {
+.column-79 {
   width: 800px;
   display: flex;
   flex-direction: column;
@@ -7156,7 +7297,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   margin-bottom: var(--space-4);
 }
 
-.row-145 {
+.row-144 {
   height: 56px;
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-subtle);
@@ -7166,7 +7307,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   justify-content: space-between;
 }
 
-.row-146 {
+.row-145 {
   width: 1200px;
   background-color: var(--color-bg-tile);
   padding: var(--space-16);
@@ -7190,7 +7331,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   gap: var(--space-8);
 }
 
-.column-79 {
+.column-80 {
   width: 100%;
   height: 150px;
   background-color: var(--color-bg-card);
@@ -7243,7 +7384,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
   background-color: var(--color-bg-primary);
 }
 
-.column-80 {
+.column-81 {
   background-color: var(--color-bg-card);
   border: 1px solid var(--color-border-subtle);
   padding: var(--space-10);
@@ -7264,43 +7405,45 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-qcat-item:hover {
   color: var(--color-yellow);
-  transform: translateY(-2px);
+  transform: none;
 }
 
 .eneba-card:hover {
-  border-color: var(--color-yellow);
-  box-shadow: var(--shadow-dropdown);
-  transform: translateY(-4px);
+  border-color: var(--color-border-card);
+  box-shadow: none;
+  transform: none;
 }
 
 .eneba-btn-outline:hover {
-  background-color: rgba(255, 255, 255, 0.12);
-  transform: translateY(-1px);
+  background-color: rgba(0, 0, 0, 0.3);
+  transform: none;
+  border-color: var(--color-yellow);
 }
 
 .eneba-btn-primary:hover {
   background-color: var(--color-yellow-hover);
-  transform: translateY(-1px);
+  transform: none;
 }
 
 .eneba-btn-teal:hover {
   background-color: var(--color-teal);
-  transform: translateY(-1px);
+  transform: none;
 }
 
 .eneba-egift-card:hover {
-  box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.35);
-  transform: translateY(-4px);
+  box-shadow: var(--shadow-tile);
+  transform: none;
+  opacity: 0.8;
 }
 
 .eneba-genre-tile:hover {
   background-color: var(--color-bg-tile-hover);
-  transform: translateY(-4px);
-  box-shadow: 0px 12px 26px rgba(0, 0, 0, 0.36);
+  transform: none;
+  box-shadow: var(--shadow-tile);
 }
 
 .eneba-footer-link:hover {
-  color: var(--color-text);
+  color: var(--color-yellow);
 }
 
 .eneba-icon-btn:hover {
@@ -7308,9 +7451,9 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 }
 
 .eneba-offer-row:hover {
-  background-color: var(--color-bg-offer-hover);
-  border-color: var(--color-yellow);
-  transform: translateX(3px);
+  background-color: var(--color-bg-section-alt);
+  border-color: var(--color-border-subtle);
+  transform: none;
 }
 
 .eneba-payment-option:hover {
@@ -7328,7 +7471,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-chip-btn:hover {
   border-color: var(--color-yellow);
-  transform: translateY(-1px);
+  transform: none;
 }
 
 .eneba-portal-nav-item:hover {
@@ -7378,7 +7521,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 .eneba-card:hover .eneba-card-actions {
   opacity: 1;
   pointer-events: auto;
-  animation: enebaDrawerPop var(--dur-drawer) var(--ease-eneba) both;
+  animation: none;
   height: auto;
   padding: var(--space-4) 15px 14px 15px;
   display: flex;
@@ -7386,11 +7529,12 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-card:hover .eneba-card-wishlist {
   opacity: 1;
-  animation: enebaWishlistPop var(--dur-hover) var(--ease-pop) both;
+  animation: none;
 }
 
 .eneba-card:hover .eneba-card-cover-img {
-  transform: scale(1.06);
+  transform: none;
+  opacity: 0.8;
 }
 
 .eneba-card--disabled:hover {
@@ -7439,4 +7583,18 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, san
 
 .eneba-card--store .eneba-btn-outline {
   width: 100%;
+}
+
+.eneba-card--cashback:hover {
+  border-color: var(--color-border-cashback);
+}
+
+.eneba-offer-row .eneba-btn-outline {
+  transition: background-color 200ms ease-in-out, border-color 200ms ease-in-out, color 200ms ease-in-out;
+}
+
+.eneba-offer-row:hover .eneba-btn-outline {
+  background-color: var(--color-yellow);
+  border-color: transparent;
+  color: var(--color-text-black);
 }

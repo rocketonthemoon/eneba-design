@@ -1,0 +1,22 @@
+{
+  "id": "ade42e17",
+  "name": "404 Copy",
+  "tag": "div",
+  "parentId": "ab4b2bce",
+  "children": [
+    "783da2d2",
+    "32e449d7",
+    "8bfbb45e"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "0",
+    "top": "90px",
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "var(--space-16)",
+    "zIndex": "2"
+  },
+  "attrs": {}
+}

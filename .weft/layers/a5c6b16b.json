@@ -1,0 +1,22 @@
+{
+  "id": "a5c6b16b",
+  "name": "Ghost Blue",
+  "tag": "svg",
+  "parentId": "ab4b2bce",
+  "children": [
+    "eae70ab1",
+    "06ef6a42",
+    "bbd97c97"
+  ],
+  "text": "",
+  "styles": {
+    "position": "absolute",
+    "left": "540px",
+    "top": "490px",
+    "width": "86px",
+    "height": "108px"
+  },
+  "attrs": {
+    "viewBox": "0 0 20 20"
+  }
+}

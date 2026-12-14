@@ -1,0 +1,12 @@
+{
+  "id": "368c3ff1",
+  "name": "Path",
+  "tag": "path",
+  "parentId": "ef6a55ff",
+  "children": [],
+  "text": "",
+  "styles": {},
+  "attrs": {
+    "d": "M2 5h16M2 10h16M2 15h16"
+  }
+}
